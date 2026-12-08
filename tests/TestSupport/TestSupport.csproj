@@ -3,7 +3,6 @@
   <PropertyGroup>
     <RootNamespace>Microsoft.eShopWeb.TestSupport</RootNamespace>
     <IsPackable>false</IsPackable>
-    <IsTestProject>true</IsTestProject>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
