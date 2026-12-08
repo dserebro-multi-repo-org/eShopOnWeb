@@ -1,5 +1,4 @@
-﻿using System.Diagnostics;
-using System.Net.Http;
+﻿using System.Net.Http;
 using Microsoft.Playwright;
 using Xunit;
 
@@ -9,7 +8,6 @@ public sealed class BrowserFixture : IAsyncLifetime
 {
     private readonly HttpClient _httpClient;
     private string _solutionRoot = string.Empty;
-    private Process? _webProcess;
     private IPlaywright? _playwright;
 
     public IBrowser Browser { get; private set; } = default!;
@@ -33,7 +31,9 @@ public sealed class BrowserFixture : IAsyncLifetime
         ArtifactsRootPath = Path.Combine(_solutionRoot, "TestResults", "PlaywrightArtifacts");
         Directory.CreateDirectory(ArtifactsRootPath);
 
-        BaseUrl = await StartWebAppAsync(_solutionRoot);
+        // The lifecycle starts the app and exports WEB_BASE_URL; the tests only consume it.
+        BaseUrl = ReadBaseUrl();
+        await WaitForServerAsync(BaseUrl, TimeSpan.FromSeconds(30));
 
         _playwright = await Microsoft.Playwright.Playwright.CreateAsync();
         Browser = await _playwright.Chromium.LaunchAsync(new BrowserTypeLaunchOptions
@@ -94,36 +94,19 @@ public sealed class BrowserFixture : IAsyncLifetime
         _playwright?.Dispose();
 
         _httpClient.Dispose();
-
-        if (_webProcess is { HasExited: false })
-        {
-            _webProcess.Kill(entireProcessTree: true);
-            await _webProcess.WaitForExitAsync();
-        }
     }
 
-    private async Task<string> StartWebAppAsync(string solutionRoot)
+    private static string ReadBaseUrl()
     {
-        const string baseUrl = "https://localhost:5001";
-        string webProject = Path.Combine(solutionRoot, "src", "Web", "Web.csproj");
-
-        var startInfo = new ProcessStartInfo
+        string? value = Environment.GetEnvironmentVariable("WEB_BASE_URL");
+        if (string.IsNullOrWhiteSpace(value))
         {
-            FileName = "dotnet",
-            Arguments = $"run --no-build --project \"{webProject}\"",
-            WorkingDirectory = solutionRoot,
-            UseShellExecute = false,
-            RedirectStandardOutput = true,
-            RedirectStandardError = true
-        };
-        // Use the in-memory database so the site doesn't need SQL Server
-        // (these tests start Web directly, not through the Aspire AppHost).
-        startInfo.Environment["UseOnlyInMemoryDatabase"] = "true";
+            throw new InvalidOperationException(
+                "WEB_BASE_URL is not set. The end-to-end tests do not start the Web app; " +
+                "start it through the lifecycle and export WEB_BASE_URL (e.g. http://localhost:5010).");
+        }
 
-        _webProcess = Process.Start(startInfo) ?? throw new InvalidOperationException("Failed to start Web app process.");
-
-        await WaitForServerAsync(baseUrl, TimeSpan.FromSeconds(90));
-        return baseUrl;
+        return value.TrimEnd('/');
     }
 
     private async Task WaitForServerAsync(string baseUrl, TimeSpan timeout)
@@ -134,12 +117,6 @@ public sealed class BrowserFixture : IAsyncLifetime
         {
             try
             {
-                if (_webProcess is { HasExited: true })
-                {
-                    string errorOutput = await _webProcess.StandardError.ReadToEndAsync();
-                    throw new InvalidOperationException($"Web app exited during startup. {errorOutput}".Trim());
-                }
-
                 using HttpResponseMessage response = await _httpClient.GetAsync(baseUrl);
                 if ((int)response.StatusCode > 0)
                 {
@@ -148,19 +125,15 @@ public sealed class BrowserFixture : IAsyncLifetime
             }
             catch
             {
-                // App is still starting.
+                // App is not answering yet.
             }
 
             await Task.Delay(250);
         }
 
-        if (_webProcess is { HasExited: false })
-        {
-            _webProcess.Kill(entireProcessTree: true);
-            await _webProcess.WaitForExitAsync();
-        }
-
-        throw new TimeoutException($"Web app did not start within {timeout.TotalSeconds} seconds.");
+        throw new TimeoutException(
+            $"Web app at {baseUrl} (WEB_BASE_URL) did not answer within {timeout.TotalSeconds} seconds. " +
+            "The tests never start the app; make sure the lifecycle started it.");
     }
 
     private static string SanitizePathSegment(string value)
