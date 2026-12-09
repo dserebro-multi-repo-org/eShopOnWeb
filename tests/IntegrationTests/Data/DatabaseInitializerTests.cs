@@ -105,15 +105,15 @@ public class DatabaseInitializerTests
     [InlineData("Development", null, true)]
     [InlineData("Docker", null, true)]
     [InlineData("Testing", null, true)]
-    public void ShouldSeedDemoUsersRequiresLocalDevelopmentOrExplicitOptIn(string environmentName, string? setting, bool expected)
+    public void ShouldSeedDemoUsersRequiresLocalDevelopmentOrExplicitOptIn(string environmentName, string setting, bool expected)
     {
-        var values = new Dictionary<string, string?> { [AppIdentityDbContextSeed.SEED_DEMO_USERS_CONFIG_NAME] = setting };
+        var values = new Dictionary<string, string> { [AppIdentityDbContextSeed.SEED_DEMO_USERS_CONFIG_NAME] = setting };
 
         Assert.Equal(expected, BuildEnvironment(environmentName).ShouldSeedDemoUsers(BuildConfiguration(values)));
     }
 
-    private static IConfiguration BuildConfiguration(Dictionary<string, string?>? values = null) =>
-        new ConfigurationBuilder().AddInMemoryCollection(values ?? []).Build();
+    private static IConfiguration BuildConfiguration(Dictionary<string, string>? values = null) =>
+        new ConfigurationBuilder().AddInMemoryCollection(values ?? new Dictionary<string, string>()).Build();
 
     private static IHostEnvironment BuildEnvironment(string name)
     {
