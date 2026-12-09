@@ -1,0 +1,53 @@
+version = 1
+
+[env]
+file = ".witness/.env"
+required = []
+
+# App services (run-web, run-api, migration) come from the workspace config; none are declared here.
+
+# tests/EndToEndTests: browser tests against WEB_BASE_URL (lifecycle-started app)
+[[suite]]
+name = "endtoendtests"
+kind = "ui"
+adapter = "dotnet"
+cwd = "."
+setup = "dotnet build tests/EndToEndTests/EndToEndTests.csproj && pwsh tests/EndToEndTests/bin/Debug/net11.0/playwright.ps1 install --only-shell chromium"
+cmd = "dotnet test --project tests/EndToEndTests/EndToEndTests.csproj"
+timeout = "20m"
+
+# tests/FunctionalTests: WebApplicationFactory tests start the app themselves
+[[suite]]
+name = "functionaltests"
+kind = "api"
+adapter = "dotnet"
+cwd = "."
+cmd = "dotnet test --project tests/FunctionalTests/FunctionalTests.csproj"
+service = []
+timeout = "20m"
+
+# tests/PublicApiIntegrationTests: start the app themselves; DependencyTests.cs excluded (doesn't drive the app)
+[[suite]]
+name = "publicapiintegrationtests"
+kind = "api"
+adapter = "dotnet"
+cwd = "."
+cmd = "dotnet test --project tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj --filter 'FullyQualifiedName!~PublicApiIntegrationTests.DependencyTests'"
+service = []
+timeout = "20m"
+
+[[suite]]
+name = "frontend-tests-playwright"
+kind = "ui"
+adapter = "playwright"
+cwd = ".mcode/frontend-tests"
+setup = "npm ci && npx playwright install --only-shell chromium"
+cmd = "npx playwright test"
+timeout = "20m"
+
+# Excluded: tests/AppHostTests, tests/IntegrationTests (need DB/Docker, not app-driving), tests/UnitTests, tests/PublicApiUnitTests, tests/TestSupport (unit)
+
+[run]
+stall_timeout = "5m"
+heartbeat = "60s"
+keep_runs = 10
