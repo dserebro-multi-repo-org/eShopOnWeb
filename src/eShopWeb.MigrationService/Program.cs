@@ -1,25 +1,39 @@
+using Microsoft.AspNetCore.Identity;
 using Microsoft.eShopWeb.Infrastructure;
+using Microsoft.eShopWeb.Infrastructure.Identity;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
+using NimblePros.Metronome;
 
-// Skeleton: reads the same connection string names Web and PublicApi read
-// (ConnectionStrings__CatalogConnection / ConnectionStrings__IdentityConnection), logs, and exits 0.
-// It does not migrate or seed yet.
+// Config-only console app: reads ConnectionStrings__CatalogConnection / ConnectionStrings__IdentityConnection
+// (or UseOnlyInMemoryDatabase), migrates and seeds both databases, and exits 0 on success, 1 on failure.
+// No Aspire-specific code: AppHost, docker-compose and the lifecycle all just pass configuration.
 HostApplicationBuilder builder = Host.CreateApplicationBuilder(args);
+
+builder.Services.AddMetronome();
+builder.Services.ConfigureLocalDatabaseContexts(builder.Configuration);
+builder.Services.AddIdentityCore<ApplicationUser>()
+    .AddRoles<IdentityRole>()
+    .AddEntityFrameworkStores<AppIdentityDbContext>();
 
 using IHost host = builder.Build();
 
 ILogger logger = host.Services.GetRequiredService<ILoggerFactory>().CreateLogger("MigrationService");
 IConfiguration configuration = host.Services.GetRequiredService<IConfiguration>();
 
-logger.LogInformation(
-    "Migration service starting. {Catalog} configured: {CatalogConfigured}; {Identity} configured: {IdentityConfigured}",
-    Dependencies.CATALOG_CONNECTION_NAME,
-    !string.IsNullOrEmpty(configuration.GetConnectionString(Dependencies.CATALOG_CONNECTION_NAME)),
-    Dependencies.IDENTITY_CONNECTION_NAME,
-    !string.IsNullOrEmpty(configuration.GetConnectionString(Dependencies.IDENTITY_CONNECTION_NAME)));
-logger.LogInformation("Migration service skeleton: nothing to migrate yet. Exiting.");
+// Demo users share a publicly known password, so only seed them in local development or when explicitly enabled.
+bool seedDemoUsers = builder.Environment.ShouldSeedDemoUsers(configuration);
 
-return 0;
+try
+{
+    await DatabaseInitializer.MigrateAndSeedAsync(host.Services, logger, seedDemoUsers);
+    logger.LogInformation("Migration and seeding completed.");
+    return 0;
+}
+catch (Exception ex)
+{
+    logger.LogError(ex, "Migration service failed.");
+    return 1;
+}

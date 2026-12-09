@@ -75,7 +75,6 @@ public sealed class AppIdentityDbContextSeedTests : IDisposable
 
     private Task SeedAsync(bool seedDemoUsers) =>
         AppIdentityDbContextSeed.SeedAsync(
-            _scope.ServiceProvider.GetRequiredService<AppIdentityDbContext>(),
             UserManager,
             RoleManager,
             seedDemoUsers);

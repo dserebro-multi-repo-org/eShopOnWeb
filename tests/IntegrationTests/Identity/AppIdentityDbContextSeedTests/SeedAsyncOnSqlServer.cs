@@ -1,6 +1,7 @@
 ﻿using System.Threading.Tasks;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.eShopWeb.Infrastructure;
 using Microsoft.eShopWeb.Infrastructure.Identity;
 using Microsoft.eShopWeb.IntegrationTests.Fixtures;
 using Microsoft.Extensions.DependencyInjection;
@@ -12,9 +13,9 @@ namespace Microsoft.eShopWeb.IntegrationTests.Identity.AppIdentityDbContextSeedT
 public class SeedAsyncOnSqlServer(SqlServerFixture sqlServer)
 {
     [Fact]
-    public async Task MigratesAndSeedsRolesInAnEmptyDatabase()
+    public async Task SeedsRolesInAMigratedDatabase()
     {
-        // This is the app's startup path: on SQL Server, SeedAsync applies migrations first.
+        // This is the app's startup path: the migration service migrates first; the seed itself only inserts data.
         var cancellationToken = TestContext.Current.CancellationToken;
         await using var context = await sqlServer.CreateIdentityContext();
         await using var provider = BuildIdentityServices(context);
@@ -22,7 +23,8 @@ public class SeedAsyncOnSqlServer(SqlServerFixture sqlServer)
         var userManager = scope.ServiceProvider.GetRequiredService<UserManager<ApplicationUser>>();
         var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole>>();
 
-        await AppIdentityDbContextSeed.SeedAsync(context, userManager, roleManager, seedDemoUsers: false);
+        await DatabaseInitializer.MigrateAsync(context, cancellationToken);
+        await AppIdentityDbContextSeed.SeedAsync(userManager, roleManager, seedDemoUsers: false);
 
         Assert.Empty(await context.Database.GetPendingMigrationsAsync(cancellationToken));
         Assert.True(await roleManager.RoleExistsAsync(Roles.ADMINISTRATORS));

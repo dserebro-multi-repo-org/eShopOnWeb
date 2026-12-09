@@ -22,10 +22,17 @@ var jwtSigningKey = builder.AddParameter("jwt-signing-key",
     persist: true);
 const string JwtSigningKeyEnvironmentVariable = "Authentication__Jwt__SigningKey";
 
-// The apps read their databases from the "CatalogConnection" and "IdentityConnection" connection strings.
-// Web applies the EF Core migrations and seeds both databases before it starts listening, so its /alive
-// endpoint only reports healthy once that's done. PublicApi waits for it, so the two apps never seed the
-// same empty database at the same time (which would duplicate the catalog data).
+// eShopWeb.MigrationService applies the EF Core migrations and seeds both databases, then exits. Web and
+// PublicApi wait for it to complete, so neither app touches the schema and the two never seed concurrently.
+// Connection strings are passed as configuration (ConnectionStrings__CatalogConnection etc.), the same way
+// docker-compose and the lifecycle supply them.
+var migrations = builder
+    .AddProject<Projects.eShopWeb_MigrationService>("migrationservice")
+        .WithReference(catalogDb, "CatalogConnection")
+        .WithReference(identityDb, "IdentityConnection")
+        .WaitFor(catalogDb)
+        .WaitFor(identityDb);
+
 var web = builder
     .AddProject<Projects.Web>(nameof(Projects.Web).ToLower())
         .WithReference(seq)
@@ -34,8 +41,7 @@ var web = builder
         .WithEnvironment(JwtSigningKeyEnvironmentVariable, jwtSigningKey)
         .WithHttpHealthCheck("/alive")
         .WaitFor(seq)
-        .WaitFor(catalogDb)
-        .WaitFor(identityDb);
+        .WaitForCompletion(migrations);
 
 builder
     .AddProject<Projects.PublicApi>(nameof(Projects.PublicApi).ToLower())
@@ -44,6 +50,6 @@ builder
         .WithReference(identityDb, "IdentityConnection")
         .WithEnvironment(JwtSigningKeyEnvironmentVariable, jwtSigningKey)
         .WaitFor(seq)
-        .WaitFor(web);
+        .WaitForCompletion(migrations);
 
 builder.Build().Run();

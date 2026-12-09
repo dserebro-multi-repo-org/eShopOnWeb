@@ -1,20 +1,35 @@
 version: '3.4'
 
 services:
+  migrationservice:
+    image: ${DOCKER_REGISTRY-}eshopmigrationservice
+    build:
+      context: .
+      dockerfile: src/eShopWeb.MigrationService/Dockerfile
+    environment:
+      - ConnectionStrings__CatalogConnection=Server=sqlserver,1433;Integrated Security=true;Initial Catalog=Microsoft.eShopOnWeb.CatalogDb;User Id=sa;Password=@someThingComplicated1234;Trusted_Connection=false;TrustServerCertificate=true;
+      - ConnectionStrings__IdentityConnection=Server=sqlserver,1433;Integrated Security=true;Initial Catalog=Microsoft.eShopOnWeb.Identity;User Id=sa;Password=@someThingComplicated1234;Trusted_Connection=false;TrustServerCertificate=true;
+      - SeedDemoUsers=true
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+    restart: "no"
   eshopwebmvc:
     image: ${DOCKER_REGISTRY-}eshopwebmvc
     build:
       context: .
       dockerfile: src/Web/Dockerfile
     depends_on:
-      - "sqlserver"
+      migrationservice:
+        condition: service_completed_successfully
   eshoppublicapi:
     image: ${DOCKER_REGISTRY-}eshoppublicapi
     build:
       context: .
       dockerfile: src/PublicApi/Dockerfile
     depends_on:
-      - "sqlserver"
+      migrationservice:
+        condition: service_completed_successfully
   sqlserver:
     image: mcr.microsoft.com/mssql/server:2022-latest
     ports:
@@ -22,4 +37,10 @@ services:
     environment:
       - SA_PASSWORD=@someThingComplicated1234
       - ACCEPT_EULA=Y
+    healthcheck:
+      test: /opt/mssql-tools18/bin/sqlcmd -C -S localhost -U sa -P "$$SA_PASSWORD" -Q "SELECT 1" || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
 
