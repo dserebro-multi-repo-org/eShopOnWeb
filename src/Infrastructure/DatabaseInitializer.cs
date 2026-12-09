@@ -20,9 +20,24 @@ public static class DatabaseInitializer
     /// <summary>Applies pending migrations for relational providers; a no-op for the in-memory provider.</summary>
     public static async Task MigrateAsync(DbContext context, CancellationToken cancellationToken = default)
     {
-        if (context.Database.IsRelational())
+        if (!context.Database.IsRelational())
         {
-            await context.Database.MigrateAsync(cancellationToken);
+            return;
+        }
+
+        // SQL Server may still be starting; retry like the seed's former Migrate() call did.
+        const int maxAttempts = 10;
+        for (var attempt = 1; ; attempt++)
+        {
+            try
+            {
+                await context.Database.MigrateAsync(cancellationToken);
+                return;
+            }
+            catch (Exception) when (attempt < maxAttempts && !cancellationToken.IsCancellationRequested)
+            {
+                await Task.Delay(TimeSpan.FromSeconds(Math.Min(attempt * 2, 10)), cancellationToken);
+            }
         }
     }
 
