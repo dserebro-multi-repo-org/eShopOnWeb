@@ -2,6 +2,7 @@
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.eShopWeb.Infrastructure;
 using Microsoft.eShopWeb.Infrastructure.Data;
 using Microsoft.eShopWeb.Infrastructure.Identity;
@@ -17,15 +18,16 @@ public static class WebApplicationExtensions
     {
         // With SQL Server, eShopWeb.MigrationService owns migrations and seeding; the apps never touch the schema.
         // Only the in-memory database (no migration service to run) is seeded here.
-        if (!app.Configuration.GetValue<bool>("UseOnlyInMemoryDatabase"))
+        using var scope = app.Services.CreateScope();
+        var scopedProvider = scope.ServiceProvider;
+        if (!app.Configuration.GetValue<bool>("UseOnlyInMemoryDatabase")
+            && !scopedProvider.GetRequiredService<CatalogContext>().Database.IsInMemory())
         {
             return;
         }
 
         app.Logger.LogInformation("Seeding in-memory database...");
 
-        using var scope = app.Services.CreateScope();
-        var scopedProvider = scope.ServiceProvider;
         try
         {
             var catalogContext = scopedProvider.GetRequiredService<CatalogContext>();
