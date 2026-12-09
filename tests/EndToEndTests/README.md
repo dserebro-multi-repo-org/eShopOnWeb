@@ -4,7 +4,7 @@ This project contains browser-based end-to-end tests using Playwright for .NET.
 
 ## What this covers
 
-- Run browser tests against the real app URL (`https://localhost:5001`) started by the fixture.
+- Run browser tests against the real app URL given by the `WEB_BASE_URL` environment variable. The lifecycle starts the app (with the in-memory database override) and exports the URL; the tests never start, build or configure the app.
 - Keep tests readable with role/text/test-id locators and page helpers.
 - Use Playwright codegen as a draft, then refactor for maintainability.
 
@@ -22,13 +22,13 @@ This project contains browser-based end-to-end tests using Playwright for .NET.
 
 dotnet test tests/EndToEndTests/EndToEndTests.csproj
 
-The smoke test starts the Web app automatically using its normal launch profile (<https://localhost:5001>), loads the home page, and validates seeded catalog data is rendered.
+The app must already be running: the lifecycle starts it, waits for its healthcheck and exports `WEB_BASE_URL` (for example `http://localhost:5010`). Without `WEB_BASE_URL` the suite fails fast with a clear message. The smoke test loads the home page and validates seeded catalog data is rendered.
 
 ## Track 1: Codegen to cleaned test workflow
 
 1. Generate a first draft test:
 
-   pwsh tests/EndToEndTests/bin/Debug/net11.0/playwright.ps1 codegen <https://localhost:5001>
+   pwsh tests/EndToEndTests/bin/Debug/net11.0/playwright.ps1 codegen $WEB_BASE_URL
 
 2. Paste the generated code into a test file as a draft.
 
@@ -55,7 +55,7 @@ Use this walkthrough when teaching the full authoring loop. It intentionally end
 
 2. Generate a draft with Playwright codegen:
 
-   pwsh tests/EndToEndTests/bin/Debug/net11.0/playwright.ps1 codegen <https://localhost:5001>
+   pwsh tests/EndToEndTests/bin/Debug/net11.0/playwright.ps1 codegen $WEB_BASE_URL
 
 3. In the codegen browser, perform this short flow:
 

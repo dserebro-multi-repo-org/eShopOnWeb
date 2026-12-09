@@ -16,6 +16,7 @@
     <Project Path="src/Infrastructure/Infrastructure.csproj" />
     <Project Path="src/PublicApi/PublicApi.csproj" />
     <Project Path="src/Web/Web.csproj" />
+    <Project Path="src/eShopWeb.MigrationService/eShopWeb.MigrationService.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <File Path="CodeCoverage.runsettings" />
@@ -25,7 +26,8 @@
     <Project Path="tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj" />
     <Project Path="tests/PublicApiUnitTests/PublicApiUnitTests.csproj" />
     <Project Path="tests/UnitTests/UnitTests.csproj" />
-      <Project Path="tests/EndToEndTests/EndToEndTests.csproj" />
+    <Project Path="tests/EndToEndTests/EndToEndTests.csproj" />
+    <Project Path="tests/TestSupport/TestSupport.csproj" />
   </Folder>
   <Project Path="docker-compose.dcproj">
     <Build />
