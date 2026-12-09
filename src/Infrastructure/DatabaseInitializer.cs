@@ -57,7 +57,7 @@ public static class DatabaseInitializer
         logger.LogInformation("Migrating identity database...");
         await MigrateAsync(identityContext, cancellationToken);
         logger.LogInformation("Seeding identity database...");
-        await AppIdentityDbContextSeed.SeedAsync(identityContext,
+        await AppIdentityDbContextSeed.SeedAsync(
             provider.GetRequiredService<UserManager<ApplicationUser>>(),
             provider.GetRequiredService<RoleManager<IdentityRole>>(),
             seedDemoUsers);

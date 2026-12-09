@@ -24,7 +24,7 @@ public class SeedAsyncOnSqlServer(SqlServerFixture sqlServer)
         var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole>>();
 
         await DatabaseInitializer.MigrateAsync(context, cancellationToken);
-        await AppIdentityDbContextSeed.SeedAsync(context, userManager, roleManager, seedDemoUsers: false);
+        await AppIdentityDbContextSeed.SeedAsync(userManager, roleManager, seedDemoUsers: false);
 
         Assert.Empty(await context.Database.GetPendingMigrationsAsync(cancellationToken));
         Assert.True(await roleManager.RoleExistsAsync(Roles.ADMINISTRATORS));

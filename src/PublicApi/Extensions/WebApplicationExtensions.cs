@@ -35,10 +35,9 @@ public static class WebApplicationExtensions
 
             var userManager = scopedProvider.GetRequiredService<UserManager<ApplicationUser>>();
             var roleManager = scopedProvider.GetRequiredService<RoleManager<IdentityRole>>();
-            var identityContext = scopedProvider.GetRequiredService<AppIdentityDbContext>();
             var seedDemoUsers = app.Environment.IsLocalDevelopment()
                 || app.Configuration.GetValue<bool>(AppIdentityDbContextSeed.SEED_DEMO_USERS_CONFIG_NAME);
-            await AppIdentityDbContextSeed.SeedAsync(identityContext, userManager, roleManager, seedDemoUsers);
+            await AppIdentityDbContextSeed.SeedAsync(userManager, roleManager, seedDemoUsers);
         }
         // A missing connection string is a setup problem, not a seeding hiccup: let it stop startup.
         catch (Exception ex) when (ex is not DatabaseNotConfiguredException)
