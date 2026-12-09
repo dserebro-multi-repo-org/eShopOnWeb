@@ -89,7 +89,7 @@ public class SqlServerResourceTests
 
         var wait = Assert.Single(GetProject(builder, projectName).Annotations.OfType<WaitAnnotation>(),
             a => a.Resource.Name == "migrationservice");
-        Assert.Equal(WaitType.WaitUntilCompleted, wait.WaitType);
+        Assert.Equal(WaitType.WaitForCompletion, wait.WaitType);
     }
 
     [Fact]
