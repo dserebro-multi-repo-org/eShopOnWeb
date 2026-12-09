@@ -14,7 +14,14 @@ public static class WebApplicationExtensions
 {
     public static async Task SeedDatabaseAsync(this WebApplication app)
     {
-        app.Logger.LogInformation("Seeding Database...");
+        // With SQL Server, eShopWeb.MigrationService owns migrations and seeding; the apps never touch the schema.
+        // Only the in-memory database (no migration service to run) is seeded here.
+        if (!app.Configuration.GetValue<bool>("UseOnlyInMemoryDatabase"))
+        {
+            return;
+        }
+
+        app.Logger.LogInformation("Seeding in-memory database...");
 
         using var scope = app.Services.CreateScope();
         var scopedProvider = scope.ServiceProvider;

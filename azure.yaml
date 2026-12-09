@@ -6,3 +6,13 @@ services:
     project: ./src/Web
     language: csharp
     host: appservice
+# The same built migration service used by AppHost, docker-compose and the lifecycle runs before the app
+# is deployed. Connection strings are supplied as environment variables.
+hooks:
+  predeploy:
+    posix:
+      shell: sh
+      run: |
+        export ConnectionStrings__CatalogConnection="$AZURE_SQL_CATALOG_CONNECTION_STRING"
+        export ConnectionStrings__IdentityConnection="$AZURE_SQL_IDENTITY_CONNECTION_STRING"
+        dotnet run --project ./src/eShopWeb.MigrationService -c Release

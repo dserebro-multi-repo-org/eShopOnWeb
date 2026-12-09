@@ -61,26 +61,43 @@ public class SqlServerResourceTests
     }
 
     [Fact]
-    public async Task WebWaitsForBothDatabases()
+    public async Task MigrationServiceGetsConnectionStringsAndWaitsForBothDatabases()
     {
         await using var builder = await CreateAppHostBuilderAsync();
+        var migrations = GetProject(builder, "migrationservice");
 
-        var waitsFor = GetWaitDependencies(GetProject(builder, "web"));
+        var configuration = await ExecutionConfigurationBuilder.Create(migrations)
+            .WithEnvironmentVariablesConfig()
+            .BuildAsync(new DistributedApplicationExecutionContext(DistributedApplicationOperation.Publish),
+                NullLogger.Instance,
+                TestContext.Current.CancellationToken);
+        var environment = configuration.EnvironmentVariables.ToDictionary();
 
+        Assert.Equal("{catalogdb.connectionString}", environment["ConnectionStrings__CatalogConnection"]);
+        Assert.Equal("{identitydb.connectionString}", environment["ConnectionStrings__IdentityConnection"]);
+        var waitsFor = GetWaitDependencies(migrations);
         Assert.Contains("catalogdb", waitsFor);
         Assert.Contains("identitydb", waitsFor);
     }
 
-    [Fact]
-    public async Task PublicApiWaitsForWebToMigrateAndSeedTheDatabases()
+    [Theory]
+    [InlineData("web")]
+    [InlineData("publicapi")]
+    public async Task AppsWaitForMigrationServiceToComplete(string projectName)
     {
-        // Both apps seed on startup with check-then-insert logic. If they start against an empty
-        // database at the same time, the catalog data gets inserted twice.
         await using var builder = await CreateAppHostBuilderAsync();
-        var web = GetProject(builder, "web");
 
-        Assert.Contains("web", GetWaitDependencies(GetProject(builder, "publicapi")));
-        Assert.Contains(web.Annotations.OfType<HealthCheckAnnotation>(), a => a.Key.StartsWith("web_", StringComparison.Ordinal));
+        var wait = Assert.Single(GetProject(builder, projectName).Annotations.OfType<WaitAnnotation>(),
+            a => a.Resource.Name == "migrationservice");
+        Assert.Equal(WaitType.WaitUntilCompleted, wait.WaitType);
+    }
+
+    [Fact]
+    public async Task PublicApiDoesNotWaitForWeb()
+    {
+        await using var builder = await CreateAppHostBuilderAsync();
+
+        Assert.DoesNotContain("web", GetWaitDependencies(GetProject(builder, "publicapi")));
     }
 
     private static List<string> GetWaitDependencies(ProjectResource project) =>

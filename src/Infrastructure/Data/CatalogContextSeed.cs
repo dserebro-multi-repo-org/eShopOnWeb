@@ -7,6 +7,7 @@ using Microsoft.Extensions.Logging;
 
 namespace Microsoft.eShopWeb.Infrastructure.Data;
 
+/// <summary>Pure data seeding. The context's schema must already exist (see <see cref="DatabaseInitializer"/>).</summary>
 public class CatalogContextSeed
 {
     public static async Task SeedAsync(CatalogContext catalogContext,
@@ -16,11 +17,6 @@ public class CatalogContextSeed
         var retryForAvailability = retry;
         try
         {
-            if (catalogContext.Database.IsSqlServer())
-            {
-                catalogContext.Database.Migrate();
-            }
-
             if (!await catalogContext.CatalogBrands.AnyAsync())
             {
                 await catalogContext.CatalogBrands.AddRangeAsync(

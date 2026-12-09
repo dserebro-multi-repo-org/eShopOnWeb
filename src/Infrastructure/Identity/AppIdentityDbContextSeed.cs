@@ -5,18 +5,13 @@ using Microsoft.eShopWeb.ApplicationCore;
 
 namespace Microsoft.eShopWeb.Infrastructure.Identity;
 
+/// <summary>Pure data seeding. The context's schema must already exist (see <see cref="DatabaseInitializer"/>).</summary>
 public class AppIdentityDbContextSeed
 {
     public const string SEED_DEMO_USERS_CONFIG_NAME = "SeedDemoUsers";
 
     public static async Task SeedAsync(AppIdentityDbContext identityDbContext, UserManager<ApplicationUser> userManager, RoleManager<IdentityRole> roleManager, bool seedDemoUsers)
     {
-
-        if (identityDbContext.Database.IsSqlServer())
-        {
-            identityDbContext.Database.Migrate();
-        }
-
         await roleManager.CreateAsync(new IdentityRole(BlazorShared.Authorization.Constants.Roles.ADMINISTRATORS));
         await roleManager.CreateAsync(new IdentityRole(BlazorShared.Authorization.Constants.Roles.PRODUCT_MANAGERS));
 
