@@ -5,7 +5,9 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.eShopWeb.Infrastructure.Data;
 using Microsoft.eShopWeb.Infrastructure.Identity;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 
 namespace Microsoft.eShopWeb.Infrastructure;
@@ -61,5 +63,37 @@ public static class DatabaseInitializer
             provider.GetRequiredService<UserManager<ApplicationUser>>(),
             provider.GetRequiredService<RoleManager<IdentityRole>>(),
             seedDemoUsers);
+    }
+
+    /// <summary>
+    /// Seeds the in-memory database for the web apps. With SQL Server, eShopWeb.MigrationService owns migrations and
+    /// seeding, so this is a no-op unless UseOnlyInMemoryDatabase is set or CatalogContext uses the in-memory provider.
+    /// </summary>
+    public static async Task SeedInMemoryIfNeededAsync(IServiceProvider services, IConfiguration configuration,
+        IHostEnvironment environment, ILogger logger)
+    {
+        using var scope = services.CreateScope();
+        var provider = scope.ServiceProvider;
+        if (!configuration.GetValue<bool>("UseOnlyInMemoryDatabase")
+            && !provider.GetRequiredService<CatalogContext>().Database.IsInMemory())
+        {
+            return;
+        }
+
+        logger.LogInformation("Seeding in-memory database...");
+
+        try
+        {
+            await CatalogContextSeed.SeedAsync(provider.GetRequiredService<CatalogContext>(), logger);
+            await AppIdentityDbContextSeed.SeedAsync(
+                provider.GetRequiredService<UserManager<ApplicationUser>>(),
+                provider.GetRequiredService<RoleManager<IdentityRole>>(),
+                environment.ShouldSeedDemoUsers(configuration));
+        }
+        // A missing connection string is a setup problem, not a seeding hiccup: let it stop startup.
+        catch (Exception ex) when (ex is not DatabaseNotConfiguredException)
+        {
+            logger.LogError(ex, "An error occurred seeding the DB.");
+        }
     }
 }

@@ -24,8 +24,7 @@ ILogger logger = host.Services.GetRequiredService<ILoggerFactory>().CreateLogger
 IConfiguration configuration = host.Services.GetRequiredService<IConfiguration>();
 
 // Demo users share a publicly known password, so only seed them in local development or when explicitly enabled.
-bool seedDemoUsers = builder.Environment.IsLocalDevelopment()
-    || configuration.GetValue<bool>(AppIdentityDbContextSeed.SEED_DEMO_USERS_CONFIG_NAME);
+bool seedDemoUsers = builder.Environment.ShouldSeedDemoUsers(configuration);
 
 try
 {
