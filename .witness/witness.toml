@@ -6,15 +6,16 @@ required = []
 
 # App services (run-web, run-api, migration) come from the workspace config; none are declared here.
 
-# tests/EndToEndTests: browser tests against WEB_BASE_URL (lifecycle-started app)
+# tests/EndToEndTests (BasketTests excluded: intentionally skipped failure demo): browser tests against WEB_BASE_URL (lifecycle-started app)
 [[suite]]
 name = "endtoendtests"
 kind = "ui"
 adapter = "dotnet"
 cwd = "."
-setup = "dotnet build tests/EndToEndTests/EndToEndTests.csproj && pwsh tests/EndToEndTests/bin/Debug/net11.0/playwright.ps1 install --only-shell chromium"
-cmd = "dotnet test --project tests/EndToEndTests/EndToEndTests.csproj"
+setup = "activate-env target-app && dotnet build tests/EndToEndTests/EndToEndTests.csproj && D=tests/EndToEndTests/bin/Debug/net11.0/.playwright && $(ls -d $D/node/*/node | head -1) $D/package/cli.js install --only-shell chromium"
+cmd = "activate-env target-app && dotnet test --project tests/EndToEndTests/EndToEndTests.csproj --filter 'FullyQualifiedName!~BasketTests'"
 timeout = "20m"
+env = { WEB_BASE_URL = "http://localhost:5010" }
 
 # tests/FunctionalTests: WebApplicationFactory tests start the app themselves
 [[suite]]
@@ -22,7 +23,7 @@ name = "functionaltests"
 kind = "api"
 adapter = "dotnet"
 cwd = "."
-cmd = "dotnet test --project tests/FunctionalTests/FunctionalTests.csproj"
+cmd = "activate-env target-app && dotnet test --project tests/FunctionalTests/FunctionalTests.csproj"
 service = []
 timeout = "20m"
 
@@ -32,7 +33,7 @@ name = "publicapiintegrationtests"
 kind = "api"
 adapter = "dotnet"
 cwd = "."
-cmd = "dotnet test --project tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj --filter 'FullyQualifiedName!~PublicApiIntegrationTests.DependencyTests'"
+cmd = "activate-env target-app && dotnet test --project tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj --filter 'FullyQualifiedName!~PublicApiIntegrationTests.DependencyTests'"
 service = []
 timeout = "20m"
 
