@@ -1,4 +1,16 @@
-import { test, expect } from "@playwright/test";
+import { test, expect, type Page } from "@playwright/test";
+
+async function filterBrandAndType(page: Page, brand: string, type: string) {
+  await page.selectOption("select#CatalogModel_BrandFilterApplied", { label: brand });
+  await page.selectOption("select#CatalogModel_TypesFilterApplied", { label: type });
+  await page.locator(".esh-catalog-send").click();
+}
+
+async function submitLogin(page: Page, email: string, password = "Pass@word1") {
+  await page.locator("#Input_Email").fill(email);
+  await page.locator("#Input_Password").fill(password);
+  await page.locator("#Input_Password").press("Enter");
+}
 
 test.describe("Catalog home", () => {
   test("shows first page of seeded products", async ({ page }) => {
@@ -45,9 +57,7 @@ test.describe("Pagination", () => {
 test.describe("Filter", () => {
   test("brand .NET and type Mug yields one product", async ({ page }) => {
     await page.goto("/");
-    await page.selectOption("select#CatalogModel_BrandFilterApplied", { label: ".NET" });
-    await page.selectOption("select#CatalogModel_TypesFilterApplied", { label: "Mug" });
-    await page.locator(".esh-catalog-send").click();
+    await filterBrandAndType(page, ".NET", "Mug");
     await expect(page).toHaveURL(/BrandFilterApplied=2/);
     await expect(page.getByText("Showing 1 of 1 products - Page 1 - 1").first()).toBeVisible();
     const items = page.locator(".esh-catalog-item");
@@ -60,9 +70,7 @@ test.describe("Filter", () => {
 test.describe("Basket", () => {
   test("add filtered mug to basket", async ({ page }) => {
     await page.goto("/");
-    await page.selectOption("select#CatalogModel_BrandFilterApplied", { label: ".NET" });
-    await page.selectOption("select#CatalogModel_TypesFilterApplied", { label: "Mug" });
-    await page.locator(".esh-catalog-send").click();
+    await filterBrandAndType(page, ".NET", "Mug");
     await page.getByRole("button", { name: /ADD TO BASKET/i }).click();
     await expect(page).toHaveURL(/\/Basket/);
     for (const h of ["Product", "Price", "Quantity", "Cost"]) {
@@ -89,9 +97,7 @@ test.describe("Login", () => {
 
   test("demo user can log in", async ({ page }) => {
     await page.goto("/Identity/Account/Login");
-    await page.locator("#Input_Email").fill("demouser@eshop.test");
-    await page.locator("#Input_Password").fill("Pass@word1");
-    await page.locator("#Input_Password").press("Enter");
+    await submitLogin(page, "demouser@eshop.test");
     await expect(page.getByText(/LOG OUT/i)).toBeVisible();
     await expect(page.getByText(/MY ORDERS/i)).toBeVisible();
     await expect(page.getByText("demouser@eshop.test").first()).toBeVisible();
@@ -100,9 +106,7 @@ test.describe("Login", () => {
   test("admin login shows ADMIN link and /admin redirects when anonymous", async ({ page }) => {
     await page.goto("/admin");
     await expect(page).toHaveURL(/Identity\/Account\/Login\?returnUrl=%2[fF]admin/);
-    await page.locator("#Input_Email").fill("admin@eshop.test");
-    await page.locator("#Input_Password").fill("Pass@word1");
-    await page.locator("#Input_Password").press("Enter");
+    await submitLogin(page, "admin@eshop.test");
     await expect(page.getByRole("heading", { name: /Manage Product Catalog/i })).toBeVisible({ timeout: 20000 });
     await expect(page.getByRole("button", { name: /Create New/i })).toBeVisible();
   });
