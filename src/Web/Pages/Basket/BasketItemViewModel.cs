@@ -17,5 +17,5 @@ public class BasketItemViewModel
     public string? PictureUrl { get; set; }
 
     /// <summary>What this line costs after a promo code's <paramref name="discount"/> (0.10 for 10% off).</summary>
-    public decimal LineTotal(decimal discount) => Math.Round(UnitPrice * (1 - discount), 2);
+    public decimal LineTotal(decimal discount) => Math.Round(UnitPrice * Quantity * (1 - discount), 2);
 }
