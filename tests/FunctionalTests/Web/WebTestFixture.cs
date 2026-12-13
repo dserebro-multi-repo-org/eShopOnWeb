@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
+using Microsoft.AspNetCore.Mvc.Testing.Handlers;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.eShopWeb.Infrastructure.Data;
 using Microsoft.eShopWeb.Infrastructure.Identity;
@@ -28,12 +29,20 @@ public class TestApplication : WebApplicationFactory<IBasketViewModelService>
         ClientOptions.BaseAddress = HttpsBaseAddress;
     }
 
-    public HttpClient CreateClient(bool allowAutoRedirect) =>
-        CreateClient(new WebApplicationFactoryClientOptions
+    public new HttpClient CreateClient() => CreateClient(allowAutoRedirect: true);
+
+    /// <summary>A client with cookies, as CreateClient(options) builds it, that also records each exchange as Verdict evidence.</summary>
+    public HttpClient CreateClient(bool allowAutoRedirect)
+    {
+        var handlers = new List<DelegatingHandler>();
+        if (allowAutoRedirect)
         {
-            AllowAutoRedirect = allowAutoRedirect,
-            BaseAddress = HttpsBaseAddress
-        });
+            handlers.Add(new RedirectHandler());
+        }
+        handlers.Add(new CookieContainerHandler());
+        handlers.Add(new EvidenceHandler());
+        return CreateDefaultClient(HttpsBaseAddress, handlers.ToArray());
+    }
 
     protected override void ConfigureClient(HttpClient client)
     {

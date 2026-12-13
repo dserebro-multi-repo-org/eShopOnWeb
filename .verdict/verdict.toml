@@ -1,0 +1,56 @@
+# eShopOnWeb functional suites: in-process HTML (functional), in-process API (publicapi), Playwright against the running Web app (e2e).
+version = 1
+
+[env]
+file = ".verdict/.env"
+required = []
+
+# sqlserver: not needed, UseOnlyInMemoryDatabase=true (the seed runs at startup)
+# publicapi service: not started, the publicapi suite hosts PublicApi in-process
+[[service]]
+name = "web"
+cwd = "."
+setup = "dotnet build src/Web/Web.csproj"
+start = "dotnet run --no-build --no-launch-profile --project src/Web/Web.csproj --urls http://localhost:${PORT}"
+url = "http://localhost:${PORT}"   # the basket cookie is Secure; browsers accept it from http://localhost only
+env = { UseOnlyInMemoryDatabase = "true", ASPNETCORE_ENVIRONMENT = "Development" }
+ready = { http = "${self.url}/home_page_health_check", timeout = "180s" }
+
+[[suite]]
+name = "functional"
+kind = "api"
+adapter = "dotnet"
+cwd = "."
+cmd = "dotnet test --project tests/FunctionalTests/FunctionalTests.csproj"
+service = []                 # WebApplicationFactory hosts the app in the test process
+timeout = "20m"
+
+# tests/PublicApiIntegrationTests/DependencyTests.cs: left out, checks assembly references, not the app
+[[suite]]
+name = "publicapi"
+kind = "api"
+adapter = "dotnet"
+cwd = "."
+cmd = "dotnet test --project tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj --filter 'FullyQualifiedName!~PublicApiIntegrationTests.DependencyTests'"
+service = []                 # WebApplicationFactory hosts PublicApi in the test process
+timeout = "20m"
+
+# workaround: BasketTests#Cart_AddItem_ShowsExpectedTotal is a permanently skipped failure demo; verdict check picks it as its capture probe and errors
+[[suite]]
+name = "e2e"
+kind = "ui"
+adapter = "dotnet"
+cwd = "."
+setup = "dotnet build tests/EndToEndTests/EndToEndTests.csproj && pwsh tests/EndToEndTests/bin/Debug/net11.0/playwright.ps1 install --only-shell chromium"
+cmd = "dotnet test --project tests/EndToEndTests/EndToEndTests.csproj --filter 'FullyQualifiedName!~BasketTests.Cart_AddItem_ShowsExpectedTotal'"
+service = ["web"]
+env = { E2E_BASE_URL = "${web.url}" }
+timeout = "15m"
+
+# tests/AppHostTests: left out, inspects the Aspire app model without starting the app
+# tests/IntegrationTests, tests/UnitTests, tests/PublicApiUnitTests: unit and integration, run by the project's own build
+
+[run]
+stall_timeout = "5m"
+heartbeat = "60s"
+keep_runs = 30

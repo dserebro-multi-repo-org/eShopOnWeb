@@ -1,5 +1,7 @@
 ﻿using System.Diagnostics;
 using System.Net.Http;
+using System.Text.Json;
+using System.Text.RegularExpressions;
 using Microsoft.Playwright;
 using Xunit;
 
@@ -33,13 +35,68 @@ public sealed class BrowserFixture : IAsyncLifetime
         ArtifactsRootPath = Path.Combine(_solutionRoot, "TestResults", "PlaywrightArtifacts");
         Directory.CreateDirectory(ArtifactsRootPath);
 
-        BaseUrl = await StartWebAppAsync(_solutionRoot);
+        string? externalBaseUrl = Environment.GetEnvironmentVariable("E2E_BASE_URL");
+        BaseUrl = string.IsNullOrEmpty(externalBaseUrl)
+            ? await StartWebAppAsync(_solutionRoot)
+            : externalBaseUrl.TrimEnd('/');
 
         _playwright = await Microsoft.Playwright.Playwright.CreateAsync();
         Browser = await _playwright.Chromium.LaunchAsync(new BrowserTypeLaunchOptions
         {
             Headless = true
         });
+    }
+
+    /// <summary>A new browser context; under Verdict it records a video into the running test's evidence folder.</summary>
+    public Task<IBrowserContext> NewContextAsync() =>
+        Browser.NewContextAsync(new BrowserNewContextOptions
+        {
+            IgnoreHTTPSErrors = true,
+            RecordVideoDir = EvidenceDirectory()
+        });
+
+    /// <summary>Records a screenshot and a ui observation for a step of the running test. Does nothing outside Verdict.</summary>
+    public async Task RecordStepAsync(IPage page, string step, string action, string? target = null, string? value = null)
+    {
+        string? directory = EvidenceDirectory();
+        if (directory is null)
+        {
+            return;
+        }
+
+        string slug = Regex.Replace(step, @"[^\w]+", "-").Trim('-').ToLowerInvariant();
+        string screenshot = $"{Directory.GetFiles(directory, "*.png").Length + 1:D2}-{slug}.png";
+        await page.ScreenshotAsync(new PageScreenshotOptions { Path = Path.Combine(directory, screenshot) });
+
+        string line = JsonSerializer.Serialize(new
+        {
+            v = 1,
+            kind = "ui",
+            step,
+            files = new[] { screenshot },
+            t = DateTime.UtcNow.ToString("o"),
+            data = new { action, target, value, url = page.Url }
+        });
+        await File.AppendAllTextAsync(Path.Combine(directory, "evidence.jsonl"), line + "\n");
+    }
+
+    /// <summary>$VERDICT_ARTIFACTS/&lt;Class#Method&gt;/ during a Verdict run, otherwise null.</summary>
+    private static string? EvidenceDirectory()
+    {
+        string? root = Environment.GetEnvironmentVariable("VERDICT_ARTIFACTS");
+        ITestContext test = TestContext.Current;
+        if (string.IsNullOrEmpty(Environment.GetEnvironmentVariable("VERDICT_EVIDENCE"))
+            || string.IsNullOrEmpty(root)
+            || test.TestClass is null
+            || test.TestMethod is null)
+        {
+            return null;
+        }
+
+        string directory = Path.Combine(root,
+            Regex.Replace($"{test.TestClass.TestClassName}#{test.TestMethod.MethodName}", @"[^\w.@-]", "_"));
+        Directory.CreateDirectory(directory);
+        return directory;
     }
 
     public async Task<(IBrowserContext Context, string OutputDirectory)> CreateDebugContextAsync(string testName)

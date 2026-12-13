@@ -8,14 +8,12 @@ public sealed class SmokeTests(BrowserFixture browserFixture) : IClassFixture<Br
     [Fact]
     public async Task HomePage_ShowsExpectedProductData()
     {
-        await using IBrowserContext context = await browserFixture.Browser.NewContextAsync(new BrowserNewContextOptions
-        {
-            IgnoreHTTPSErrors = true
-        });
+        await using IBrowserContext context = await browserFixture.NewContextAsync();
         IPage page = await context.NewPageAsync();
 
         await page.GotoAsync($"{browserFixture.BaseUrl}/");
         await page.WaitForLoadStateAsync(LoadState.DOMContentLoaded);
+        await browserFixture.RecordStepAsync(page, "open the home page", "navigate", value: browserFixture.BaseUrl);
 
         string pageText = await page.InnerTextAsync("body");
         Assert.Contains("SQL Server", pageText);
