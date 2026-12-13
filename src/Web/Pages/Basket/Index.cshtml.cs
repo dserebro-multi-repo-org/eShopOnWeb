@@ -38,6 +38,20 @@ public partial class IndexModel : PageModel
 
     public const string UpdateFailedMessage = "Your basket could not be updated. Please try again.";
 
+    public const string PromoCodeCookieName = "eShop.PromoCode";
+
+    public const string ExpiredPromoCodeMessage = "This promo code has expired.";
+
+    public const string UnknownPromoCodeMessage = "Unknown promo code.";
+
+    private sealed record PromoCode(decimal Discount, DateOnly? ExpiresOn);
+
+    private static readonly Dictionary<string, PromoCode> PromoCodes = new(StringComparer.OrdinalIgnoreCase)
+    {
+        ["SAVE10"] = new(0.10m, ExpiresOn: null),
+        ["EXPIRED20"] = new(0.20m, ExpiresOn: new DateOnly(2026, 6, 30)),
+    };
+
     public BasketViewModel BasketModel { get; set; } = new BasketViewModel();
 
     [TempData]
@@ -54,9 +68,33 @@ public partial class IndexModel : PageModel
     /// </summary>
     public IReadOnlyDictionary<int, string> QuantityErrors { get; private set; } = new Dictionary<int, string>();
 
+    /// <summary>Why the promo code the shopper just entered was not applied, or null.</summary>
+    public string? PromoCodeError { get; private set; }
+
     public async Task OnGet()
     {
-        BasketModel = await _basketViewModelService.GetOrCreateBasketForUser(GetOrSetBasketCookieAndUserName());
+        BasketModel = WithPromoCode(await _basketViewModelService.GetOrCreateBasketForUser(GetOrSetBasketCookieAndUserName()));
+    }
+
+    public async Task<IActionResult> OnPostApplyPromo(string? promoCode)
+    {
+        var code = promoCode?.Trim() ?? string.Empty;
+        if (!PromoCodes.TryGetValue(code, out var promo))
+        {
+            PromoCodeError = UnknownPromoCodeMessage;
+        }
+        else if (IsExpired(promo))
+        {
+            PromoCodeError = ExpiredPromoCodeMessage;
+        }
+        else
+        {
+            Response.Cookies.Append(PromoCodeCookieName, code.ToUpperInvariant(), BasketCookie.CreateOptions());
+            return RedirectToPage();
+        }
+
+        BasketModel = WithPromoCode(await _basketViewModelService.GetOrCreateBasketForUser(GetOrSetBasketCookieAndUserName()));
+        return Page();
     }
 
     public async Task<IActionResult> OnPost(CatalogItemViewModel productDetails)
@@ -92,7 +130,7 @@ public partial class IndexModel : PageModel
         if (!ModelState.IsValid)
         {
             // Show the basket as it is, alongside the validation errors and the values the shopper typed.
-            BasketModel = basketView;
+            BasketModel = WithPromoCode(basketView);
             CapturePostedQuantities(basketView);
             return;
         }
@@ -101,15 +139,29 @@ public partial class IndexModel : PageModel
         // rather than guess which of the quantities the shopper meant.
         if (items.GroupBy(item => item.Id).Any(lines => lines.Count() > 1))
         {
-            BasketModel = basketView;
+            BasketModel = WithPromoCode(basketView);
             ModelState.AddModelError(string.Empty, UpdateFailedMessage);
             return;
         }
 
         var updateModel = items.ToDictionary(b => b.Id.ToString(), b => b.Quantity);
         var basket = await _basketService.SetQuantities(basketView.Id, updateModel);
-        BasketModel = await _basketViewModelService.Map(basket);
+        BasketModel = WithPromoCode(await _basketViewModelService.Map(basket));
     }
+
+    private BasketViewModel WithPromoCode(BasketViewModel basket)
+    {
+        var code = Request.Cookies[PromoCodeCookieName];
+        if (code != null && PromoCodes.TryGetValue(code, out var promo) && !IsExpired(promo))
+        {
+            basket.PromoCode = code.ToUpperInvariant();
+            basket.Discount = promo.Discount;
+        }
+        return basket;
+    }
+
+    private static bool IsExpired(PromoCode promo) =>
+        promo.ExpiresOn < DateOnly.FromDateTime(DateTime.UtcNow);
 
     private void CapturePostedQuantities(BasketViewModel basket)
     {
