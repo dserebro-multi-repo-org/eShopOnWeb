@@ -1,0 +1,262 @@
+{
+  "schema": "verdict.summary/v1",
+  "verdict_version": "0.0.0-dev+d300e22cd14d",
+  "run_id": "r-20261213-122107-3608",
+  "label": "verify-2",
+  "source": "local",
+  "outcome": "passed",
+  "scope": "full",
+  "selected": null,
+  "started_at": "2026-12-13T20:21:07.532Z",
+  "finished_at": "2026-12-13T20:22:10.817Z",
+  "verdict": "All 253 tests pass with the same result as the base.",
+  "against": {
+    "ref": "demo-base",
+    "outcome": "passed"
+  },
+  "repos": [
+    {
+      "name": "eShopOnWeb",
+      "path": ".",
+      "commit": "49bf07ecc14972455740d1962763814e1ba3525c",
+      "branch": "promo-codes",
+      "dirty": false,
+      "against": {
+        "ref": "demo-base",
+        "commit": "ea5a234fcb9406ed589772d456acc6ca0119ab09"
+      },
+      "change": {
+        "base": "ea5a234fcb9406ed589772d456acc6ca0119ab09",
+        "base_label": "demo-base",
+        "commits": 2,
+        "files": 7
+      }
+    }
+  ],
+  "counts": {
+    "tests": {
+      "total": 253,
+      "passed": 253,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0
+    },
+    "parity": {
+      "same": 249,
+      "differs": 0,
+      "not_comparable": 0,
+      "origin_only": 0,
+      "target_only": 4
+    },
+    "plan": {
+      "total": 4,
+      "proven": 4,
+      "failed": 0,
+      "missing": 0,
+      "skipped": 0,
+      "not_run": 0
+    }
+  },
+  "suites": [
+    {
+      "name": "functional",
+      "repo": null,
+      "side": "target",
+      "kind": "api",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 90,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 8750
+    },
+    {
+      "name": "publicapi",
+      "repo": null,
+      "side": "target",
+      "kind": "api",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 160,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 7672
+    },
+    {
+      "name": "e2e",
+      "repo": null,
+      "side": "target",
+      "kind": "ui",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 9608
+    },
+    {
+      "name": "functional",
+      "repo": null,
+      "side": "origin",
+      "kind": "api",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 87,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 9234
+    },
+    {
+      "name": "publicapi",
+      "repo": null,
+      "side": "origin",
+      "kind": "api",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 160,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 8256
+    },
+    {
+      "name": "e2e",
+      "repo": null,
+      "side": "origin",
+      "kind": "ui",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 10683
+    }
+  ],
+  "plan": {
+    "version": 1,
+    "source": "user request: 'Add promo codes to the basket: a valid code takes a percentage off, an expired or unknown code shows an error.'",
+    "items": [
+      {
+        "id": "P1",
+        "kind": "new",
+        "behavior": "Applying a valid promo code on the basket page lowers the total",
+        "expect": "With one .NET Black & White Mug ($8.50) and code SAVE10, the basket page shows subtotal $ 8.50, a promo line for SAVE10 and total $ 7.65; the code stays applied when the basket is reloaded",
+        "state": "proven",
+        "base": "new",
+        "repos": [],
+        "tests": {
+          "total": 2,
+          "passed": 2,
+          "failed": 0,
+          "missing": 0,
+          "skipped": 0
+        },
+        "refs": [
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+          "e2e:dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal"
+        ],
+        "source": "user request: 'a valid code takes a percentage off'"
+      },
+      {
+        "id": "P2",
+        "kind": "new",
+        "behavior": "An expired promo code is rejected with a message",
+        "expect": "Posting EXPIRED20 shows 'This promo code has expired.' and the total stays $ 8.50",
+        "state": "proven",
+        "base": "new",
+        "repos": [],
+        "tests": {
+          "total": 1,
+          "passed": 1,
+          "failed": 0,
+          "missing": 0,
+          "skipped": 0
+        },
+        "refs": [
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode"
+        ],
+        "source": "user request: 'an expired or unknown code shows an error'"
+      },
+      {
+        "id": "P3",
+        "kind": "new",
+        "behavior": "An unknown promo code shows an error",
+        "expect": "Posting a code the shop doesn't have shows 'Unknown promo code.' and the total stays $ 8.50",
+        "state": "proven",
+        "base": "new",
+        "repos": [],
+        "tests": {
+          "total": 1,
+          "passed": 1,
+          "failed": 0,
+          "missing": 0,
+          "skipped": 0
+        },
+        "refs": [
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode"
+        ],
+        "source": "user request: 'an expired or unknown code shows an error'"
+      },
+      {
+        "id": "P4",
+        "kind": "parity",
+        "behavior": "Without a promo code, basket totals and quantity updates behave as on the base",
+        "expect": "Adding items and updating quantities (to 49, to 0, to the maximum) show the same quantities and totals as before, e.g. 49 mugs cost $ 416.50",
+        "state": "proven",
+        "base": "same",
+        "repos": [],
+        "tests": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "missing": 0,
+          "skipped": 0
+        },
+        "refs": [
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo50Successfully",
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddsItemToBasketGivenCatalogItemId",
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#IncrementsQuantityGivenSameItemAddedTwice",
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo0EmptyBasket",
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateToMaxQuantitySucceeds"
+        ],
+        "source": null
+      }
+    ]
+  },
+  "plan_warnings": [],
+  "needs_person": {
+    "total": 0,
+    "items": []
+  },
+  "diagnosis": null
+}

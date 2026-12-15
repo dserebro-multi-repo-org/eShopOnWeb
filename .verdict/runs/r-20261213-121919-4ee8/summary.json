@@ -1,0 +1,215 @@
+{
+  "schema": "verdict.summary/v1",
+  "verdict_version": "0.0.0-dev+d300e22cd14d",
+  "run_id": "r-20261213-121919-4ee8",
+  "label": "without-change",
+  "source": "local",
+  "outcome": "failed",
+  "scope": "selected",
+  "selected": {
+    "suites": null,
+    "tests": [
+      "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+      "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+      "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+      "e2e:dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal"
+    ]
+  },
+  "started_at": "2026-12-13T20:19:19.057Z",
+  "finished_at": "2026-12-13T20:19:42.641Z",
+  "verdict": "4 tests fail.",
+  "against": null,
+  "repos": [
+    {
+      "name": "eShopOnWeb",
+      "path": ".",
+      "commit": "691363fa9b65dccf6296666bb46e66219eb76843",
+      "branch": "promo-codes",
+      "dirty": true,
+      "against": null,
+      "change": {
+        "base": "79f36d3a25d6de53f4b93a6ede49a4b2d5f4315d",
+        "base_label": "origin/main",
+        "commits": 2,
+        "files": 12
+      }
+    }
+  ],
+  "counts": {
+    "tests": {
+      "total": 4,
+      "passed": 0,
+      "failed": 4,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0
+    },
+    "parity": null,
+    "plan": {
+      "total": 4,
+      "proven": 0,
+      "failed": 3,
+      "missing": 0,
+      "skipped": 0,
+      "not_run": 1
+    }
+  },
+  "suites": [
+    {
+      "name": "functional",
+      "repo": null,
+      "side": "target",
+      "kind": "api",
+      "adapter": "dotnet",
+      "state": "failed",
+      "passed": 0,
+      "failed": 3,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 2,
+      "cause": null,
+      "note": null,
+      "duration_ms": 5859
+    },
+    {
+      "name": "e2e",
+      "repo": null,
+      "side": "target",
+      "kind": "ui",
+      "adapter": "dotnet",
+      "state": "failed",
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 2,
+      "cause": null,
+      "note": null,
+      "duration_ms": 14092
+    }
+  ],
+  "plan": {
+    "version": 1,
+    "source": "user request: 'Add promo codes to the basket: a valid code takes a percentage off, an expired or unknown code shows an error.'",
+    "items": [
+      {
+        "id": "P1",
+        "kind": "new",
+        "behavior": "Applying a valid promo code on the basket page lowers the total",
+        "expect": "With one .NET Black & White Mug ($8.50) and code SAVE10, the basket page shows subtotal $ 8.50, a promo line for SAVE10 and total $ 7.65; the code stays applied when the basket is reloaded",
+        "state": "failed",
+        "base": null,
+        "repos": [],
+        "tests": {
+          "total": 2,
+          "passed": 0,
+          "failed": 2,
+          "missing": 0,
+          "skipped": 0
+        },
+        "refs": [
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+          "e2e:dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal"
+        ],
+        "source": "user request: 'a valid code takes a percentage off'"
+      },
+      {
+        "id": "P2",
+        "kind": "new",
+        "behavior": "An expired promo code is rejected with a message",
+        "expect": "Posting EXPIRED20 shows 'This promo code has expired.' and the total stays $ 8.50",
+        "state": "failed",
+        "base": null,
+        "repos": [],
+        "tests": {
+          "total": 1,
+          "passed": 0,
+          "failed": 1,
+          "missing": 0,
+          "skipped": 0
+        },
+        "refs": [
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode"
+        ],
+        "source": "user request: 'an expired or unknown code shows an error'"
+      },
+      {
+        "id": "P3",
+        "kind": "new",
+        "behavior": "An unknown promo code shows an error",
+        "expect": "Posting a code the shop doesn't have shows 'Unknown promo code.' and the total stays $ 8.50",
+        "state": "failed",
+        "base": null,
+        "repos": [],
+        "tests": {
+          "total": 1,
+          "passed": 0,
+          "failed": 1,
+          "missing": 0,
+          "skipped": 0
+        },
+        "refs": [
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode"
+        ],
+        "source": "user request: 'an expired or unknown code shows an error'"
+      },
+      {
+        "id": "P4",
+        "kind": "parity",
+        "behavior": "Without a promo code, basket totals and quantity updates behave as on the base",
+        "expect": "Adding items and updating quantities (to 49, to 0, to the maximum) show the same quantities and totals as before, e.g. 49 mugs cost $ 416.50",
+        "state": "not_run",
+        "base": null,
+        "repos": [],
+        "tests": {
+          "total": 5,
+          "passed": 0,
+          "failed": 0,
+          "missing": 5,
+          "skipped": 0
+        },
+        "refs": [
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo50Successfully",
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddsItemToBasketGivenCatalogItemId",
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#IncrementsQuantityGivenSameItemAddedTwice",
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo0EmptyBasket",
+          "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateToMaxQuantitySucceeds"
+        ],
+        "source": null
+      }
+    ]
+  },
+  "plan_warnings": [],
+  "needs_person": {
+    "total": 3,
+    "items": [
+      {
+        "kind": "failing_plan_item",
+        "reason": "planned_not_met",
+        "plan_item": "P1",
+        "repo": null,
+        "test": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+        "title": "P1: PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10 fails (plan P1) (and 1 more test)"
+      },
+      {
+        "kind": "failing_plan_item",
+        "reason": "planned_not_met",
+        "plan_item": "P2",
+        "repo": null,
+        "test": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+        "title": "P2: PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode fails (plan P2)"
+      },
+      {
+        "kind": "failing_plan_item",
+        "reason": "planned_not_met",
+        "plan_item": "P3",
+        "repo": null,
+        "test": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+        "title": "P3: PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode fails (plan P3)"
+      }
+    ]
+  },
+  "diagnosis": null
+}

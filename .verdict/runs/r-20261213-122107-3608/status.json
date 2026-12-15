@@ -1,0 +1,76 @@
+{
+  "run_id": "r-20261213-122107-3608",
+  "phase": "finished",
+  "started_at": "2026-12-13T20:21:07.532Z",
+  "suites": [
+    {
+      "name": "functional",
+      "state": "passed",
+      "passed": 90,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "duration_ms": 8750,
+      "kind": "api",
+      "services": []
+    },
+    {
+      "name": "publicapi",
+      "state": "passed",
+      "passed": 160,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "duration_ms": 7672,
+      "kind": "api",
+      "services": []
+    },
+    {
+      "name": "e2e",
+      "state": "passed",
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "duration_ms": 9608,
+      "kind": "ui",
+      "services": [
+        "web"
+      ]
+    }
+  ],
+  "last_event": "finished: passed",
+  "pid": 21791,
+  "commit": "49bf07ecc14972455740d1962763814e1ba3525c",
+  "branch": "promo-codes",
+  "dirty": false,
+  "label": "verify-2",
+  "outcome": "passed",
+  "against": {
+    "ref": "demo-base",
+    "commit": "ea5a234fcb9406ed589772d456acc6ca0119ab09",
+    "outcome": "passed",
+    "parity": {
+      "same": 249,
+      "differs": 0,
+      "not_comparable": 0,
+      "origin_only": 0,
+      "target_only": 4
+    }
+  },
+  "summary": {
+    "tests": 253,
+    "passed": 253,
+    "failed": 0,
+    "skipped": 0,
+    "pending": 0,
+    "other": 0
+  },
+  "finished_at": "2026-12-13T20:22:10.817Z"
+}

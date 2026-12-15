@@ -1,0 +1,102 @@
+{
+  "selected": true,
+  "change": {
+    "base": "79f36d3a25d6de53f4b93a6ede49a4b2d5f4315d",
+    "baseLabel": "origin/main",
+    "commits": [
+      {
+        "sha": "ea5a234",
+        "subject": "Set up verdict: web service in-memory, suites functional, publicapi and e2e",
+        "body": "- e2e targets a running app through E2E_BASE_URL\n- under VERDICT_EVIDENCE, e2e records a video and step screenshots, and functional tests record each HTTP exchange\n- PublicApiIntegrationTests references Microsoft.Testing.Extensions.TrxReport so its results can be read"
+      },
+      {
+        "sha": "691363f",
+        "subject": "Add promo codes to the basket",
+        "body": "A promo code box on the basket page. SAVE10 takes 10% off; EXPIRED20 has\nexpired and shows \"This promo code has expired.\"; any other code shows\n\"Unknown promo code.\" The applied code is kept in a cookie, and the page\nshows the subtotal, the promo line and the total.\n\nTests: 3 functional tests (PromoCodeTest) and an e2e test (PromoCodeTests),\nplus the verdict test plan."
+      }
+    ],
+    "files": [
+      {
+        "path": ".verdict/.gitignore",
+        "added": 8,
+        "deleted": 0,
+        "role": "verdict"
+      },
+      {
+        "path": ".verdict/plan.yaml",
+        "added": 35,
+        "deleted": 0,
+        "role": "verdict"
+      },
+      {
+        "path": ".verdict/verdict.toml",
+        "added": 56,
+        "deleted": 0,
+        "role": "verdict"
+      },
+      {
+        "path": "Directory.Packages.props",
+        "added": 1,
+        "deleted": 0,
+        "role": "app"
+      },
+      {
+        "path": "tests/EndToEndTests/Playwright/BrowserFixture.cs",
+        "added": 58,
+        "deleted": 1,
+        "role": "test"
+      },
+      {
+        "path": "tests/EndToEndTests/Playwright/CatalogTests.cs",
+        "added": 3,
+        "deleted": 4,
+        "role": "test"
+      },
+      {
+        "path": "tests/EndToEndTests/Playwright/PromoCodeTests.cs",
+        "added": 30,
+        "deleted": 0,
+        "role": "test"
+      },
+      {
+        "path": "tests/EndToEndTests/Playwright/SmokeTests.cs",
+        "added": 2,
+        "deleted": 4,
+        "role": "test"
+      },
+      {
+        "path": "tests/FunctionalTests/Web/Pages/Basket/PromoCodeTest.cs",
+        "added": 64,
+        "deleted": 0,
+        "role": "test"
+      },
+      {
+        "path": "tests/FunctionalTests/Web/VerdictEvidence.cs",
+        "added": 90,
+        "deleted": 0,
+        "role": "test"
+      },
+      {
+        "path": "tests/FunctionalTests/Web/WebTestFixture.cs",
+        "added": 14,
+        "deleted": 5,
+        "role": "test"
+      },
+      {
+        "path": "tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj",
+        "added": 1,
+        "deleted": 0,
+        "role": "app"
+      }
+    ]
+  },
+  "lint": {
+    "files": [
+      "tests/FunctionalTests/Web/Pages/Basket/PromoCodeTest.cs",
+      "tests/EndToEndTests/Playwright/PromoCodeTests.cs",
+      "tests/FunctionalTests/Web/Pages/Basket/IndexTest.cs"
+    ],
+    "tests": 21,
+    "findings": []
+  }
+}

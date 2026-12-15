@@ -1,0 +1,32 @@
+$ dotnet test --project tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj --filter 'FullyQualifiedName!~PublicApiIntegrationTests.DependencyTests' --report-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121537-f3b7/reports/publicapi
+/Users/dserebro/work/projects/eShopOnWeb/src/PublicApi/PublicApi.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj]
+/Users/dserebro/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj]
+/Users/dserebro/work/projects/eShopOnWeb/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item. [/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj]
+/Users/dserebro/work/projects/eShopOnWeb/src/PublicApi/PublicApi.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj]
+/Users/dserebro/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj]
+/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+/Users/dserebro/work/projects/eShopOnWeb/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.
+/Users/dserebro/work/projects/eShopOnWeb/src/PublicApi/PublicApi.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dserebro/work/projects/eShopOnWeb/src/PublicApi/PublicApi.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dserebro/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dserebro/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dserebro/work/projects/eShopOnWeb/src/PublicApi/RoleManagementEndpoints/UpdateRoleEndpoint.cs(47,35): warning CS8604: Possible null reference argument for parameter 'item' in 'bool ImmutableArray<string>.Contains(string item, IEqualityComparer<string>? equalityComparer)'. [/Users/dserebro/work/projects/eShopOnWeb/src/PublicApi/PublicApi.csproj]
+Running tests from /Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/bin/Debug/net11.0/PublicApiIntegrationTests.dll (net11.0|arm64)
+/Users/dserebro/work/projects/eShopOnWeb/tests/PublicApiIntegrationTests/bin/Debug/net11.0/PublicApiIntegrationTests.dll (net11.0|arm64) passed [+160/x0/?0] (2s 803ms)
+
+  In process file artifacts produced:
+    - /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121537-f3b7/reports/publicapi/PublicApiIntegrationTests_net11.0_arm64.trx
+
+Test run summary: Passed!
+  total: 160
+  failed: 0
+  succeeded: 160
+  skipped: 0
+  duration: 3s 269ms

@@ -1,0 +1,13 @@
+{"t":"2026-12-13T20:19:19.057Z","type":"run_started","label":"without-change","commit":"691363fa9b65dccf6296666bb46e66219eb76843"}
+{"t":"2026-12-13T20:19:19.166Z","type":"phase","phase":"deps"}
+{"t":"2026-12-13T20:19:19.166Z","type":"phase","phase":"boot"}
+{"t":"2026-12-13T20:19:19.262Z","type":"setup_started","service":"web","cmd":"dotnet build src/Web/Web.csproj"}
+{"t":"2026-12-13T20:19:20.705Z","type":"service_started","service":"web","pid":19832,"port":60994,"cmd":"dotnet run --no-build --no-launch-profile --project src/Web/Web.csproj --urls http://localhost:60994"}
+{"t":"2026-12-13T20:19:22.562Z","type":"service_ready","service":"web","url":"http://localhost:60994","ms":3396}
+{"t":"2026-12-13T20:19:22.563Z","type":"phase","phase":"suite"}
+{"t":"2026-12-13T20:19:22.564Z","type":"suite_started","suite":"functional","cmd":"dotnet test --project tests/FunctionalTests/FunctionalTests.csproj --filter 'FullyQualifiedName=Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.ApplyPromoTakesTenPercentOffGivenSave10|FullyQualifiedName=Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.ApplyPromoShowsExpiredMessageGivenExpiredCode|FullyQualifiedName=Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.ApplyPromoShowsErrorGivenUnknownCode' --report-xunit-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121919-4ee8/reports/functional","origin":false}
+{"t":"2026-12-13T20:19:28.423Z","type":"suite_finished","suite":"functional","state":"failed","exit_code":2,"end":"exit","passed":0,"failed":3,"ms":5859}
+{"t":"2026-12-13T20:19:32.527Z","type":"suite_started","suite":"e2e","cmd":"dotnet test --project tests/EndToEndTests/EndToEndTests.csproj --filter '(FullyQualifiedName!~BasketTests.Cart_AddItem_ShowsExpectedTotal)&(FullyQualifiedName=Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests.Basket_ApplyValidPromoCode_ShowsDiscountedTotal)' --report-xunit-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121919-4ee8/reports/e2e","origin":false}
+{"t":"2026-12-13T20:19:42.537Z","type":"suite_finished","suite":"e2e","state":"failed","exit_code":2,"end":"exit","passed":0,"failed":1,"ms":14092}
+{"t":"2026-12-13T20:19:42.641Z","type":"phase","phase":"report"}
+{"t":"2026-12-13T20:19:42.641Z","type":"run_finished","outcome":"failed","summary":{"tests":4,"passed":0,"failed":4,"skipped":0,"pending":0,"other":0}}

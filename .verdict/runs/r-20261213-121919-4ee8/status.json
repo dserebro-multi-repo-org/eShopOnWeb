@@ -1,0 +1,51 @@
+{
+  "run_id": "r-20261213-121919-4ee8",
+  "phase": "finished",
+  "started_at": "2026-12-13T20:19:19.057Z",
+  "suites": [
+    {
+      "name": "functional",
+      "state": "failed",
+      "passed": 0,
+      "failed": 3,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 2,
+      "duration_ms": 5859,
+      "kind": "api",
+      "services": []
+    },
+    {
+      "name": "e2e",
+      "state": "failed",
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 2,
+      "duration_ms": 14092,
+      "kind": "ui",
+      "services": [
+        "web"
+      ]
+    }
+  ],
+  "last_event": "finished: failed",
+  "pid": 19809,
+  "commit": "691363fa9b65dccf6296666bb46e66219eb76843",
+  "branch": "promo-codes",
+  "dirty": true,
+  "label": "without-change",
+  "outcome": "failed",
+  "summary": {
+    "tests": 4,
+    "passed": 0,
+    "failed": 4,
+    "skipped": 0,
+    "pending": 0,
+    "other": 0
+  },
+  "finished_at": "2026-12-13T20:19:42.641Z"
+}

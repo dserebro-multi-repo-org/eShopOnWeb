@@ -1,0 +1,35 @@
+version: 1
+source: "user request: 'Add promo codes to the basket: a valid code takes a percentage off, an expired or unknown code shows an error.'"
+items:
+  - id: P1
+    behavior: "Applying a valid promo code on the basket page lowers the total"
+    expect: "With one .NET Black & White Mug ($8.50) and code SAVE10, the basket page shows subtotal $ 8.50, a promo line for SAVE10 and total $ 7.65; the code stays applied when the basket is reloaded"
+    kind: new
+    source: "user request: 'a valid code takes a percentage off'"
+    tests:
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10"
+      - "e2e:dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal"
+  - id: P2
+    behavior: "An expired promo code is rejected with a message"
+    expect: "Posting EXPIRED20 shows 'This promo code has expired.' and the total stays $ 8.50"
+    kind: new
+    source: "user request: 'an expired or unknown code shows an error'"
+    tests:
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode"
+  - id: P3
+    behavior: "An unknown promo code shows an error"
+    expect: "Posting a code the shop doesn't have shows 'Unknown promo code.' and the total stays $ 8.50"
+    kind: new
+    source: "user request: 'an expired or unknown code shows an error'"
+    tests:
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode"
+  - id: P4
+    behavior: "Without a promo code, basket totals and quantity updates behave as on the base"
+    expect: "Adding items and updating quantities (to 49, to 0, to the maximum) show the same quantities and totals as before, e.g. 49 mugs cost $ 416.50"
+    kind: parity
+    tests:
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo50Successfully"
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddsItemToBasketGivenCatalogItemId"
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#IncrementsQuantityGivenSameItemAddedTwice"
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo0EmptyBasket"
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateToMaxQuantitySucceeds"

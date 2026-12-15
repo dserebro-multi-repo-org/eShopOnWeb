@@ -1,0 +1,72 @@
+{
+  "selected": false,
+  "change": {
+    "base": "ea5a234fcb9406ed589772d456acc6ca0119ab09",
+    "baseLabel": "demo-base",
+    "commits": [
+      {
+        "sha": "691363f",
+        "subject": "Add promo codes to the basket",
+        "body": "A promo code box on the basket page. SAVE10 takes 10% off; EXPIRED20 has\nexpired and shows \"This promo code has expired.\"; any other code shows\n\"Unknown promo code.\" The applied code is kept in a cookie, and the page\nshows the subtotal, the promo line and the total.\n\nTests: 3 functional tests (PromoCodeTest) and an e2e test (PromoCodeTests),\nplus the verdict test plan."
+      },
+      {
+        "sha": "49bf07e",
+        "subject": "Basket: count the quantity in each line's total",
+        "body": "LineTotal priced one unit of each line, so the line cost, the subtotal and the\ntotal ignored quantities (49 mugs showed $ 8.50). verdict caught it:\nIndexTest#OnPostUpdateTo50Successfully passed on demo-base and failed here."
+      }
+    ],
+    "files": [
+      {
+        "path": ".verdict/plan.yaml",
+        "added": 35,
+        "deleted": 0,
+        "role": "verdict"
+      },
+      {
+        "path": "src/Web/Pages/Basket/BasketItemViewModel.cs",
+        "added": 3,
+        "deleted": 0,
+        "role": "app"
+      },
+      {
+        "path": "src/Web/Pages/Basket/BasketViewModel.cs",
+        "added": 11,
+        "deleted": 4,
+        "role": "app"
+      },
+      {
+        "path": "src/Web/Pages/Basket/Index.cshtml",
+        "added": 33,
+        "deleted": 2,
+        "role": "app"
+      },
+      {
+        "path": "src/Web/Pages/Basket/Index.cshtml.cs",
+        "added": 56,
+        "deleted": 4,
+        "role": "app"
+      },
+      {
+        "path": "tests/EndToEndTests/Playwright/PromoCodeTests.cs",
+        "added": 30,
+        "deleted": 0,
+        "role": "test"
+      },
+      {
+        "path": "tests/FunctionalTests/Web/Pages/Basket/PromoCodeTest.cs",
+        "added": 64,
+        "deleted": 0,
+        "role": "test"
+      }
+    ]
+  },
+  "lint": {
+    "files": [
+      "tests/FunctionalTests/Web/Pages/Basket/PromoCodeTest.cs",
+      "tests/EndToEndTests/Playwright/PromoCodeTests.cs",
+      "tests/FunctionalTests/Web/Pages/Basket/IndexTest.cs"
+    ],
+    "tests": 21,
+    "findings": []
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Basket_ApplyValidPromoCode_ShowsDiscountedTotal/page@b70a730e02fe8cd7eab1cd5be80c15cd.webm",
+    "artifact_type": "video",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "content_type": "video/webm",
+    "size_bytes": 474173
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Basket_ApplyValidPromoCode_ShowsDiscountedTotal/01-open-the-catalog.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "content_type": "image/png",
+    "size_bytes": 881160,
+    "step_index": 1,
+    "step_label": "open the catalog"
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Basket_ApplyValidPromoCode_ShowsDiscountedTotal/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "content_type": "application/octet-stream",
+    "size_bytes": 225
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest_ApplyPromoShowsExpiredMessageGivenExpiredCode/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+    "content_type": "application/octet-stream",
+    "size_bytes": 65068
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest_ApplyPromoTakesTenPercentOffGivenSave10/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+    "content_type": "application/octet-stream",
+    "size_bytes": 65051
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest_ApplyPromoShowsErrorGivenUnknownCode/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+    "content_type": "application/octet-stream",
+    "size_bytes": 65064
+  }
+]

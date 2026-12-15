@@ -1,0 +1,13 @@
+{"t":"2026-12-13T20:18:48.754Z","type":"run_started","label":"new-tests","commit":"691363fa9b65dccf6296666bb46e66219eb76843"}
+{"t":"2026-12-13T20:18:48.879Z","type":"phase","phase":"deps"}
+{"t":"2026-12-13T20:18:48.879Z","type":"phase","phase":"boot"}
+{"t":"2026-12-13T20:18:48.970Z","type":"setup_started","service":"web","cmd":"dotnet build src/Web/Web.csproj"}
+{"t":"2026-12-13T20:18:50.812Z","type":"service_started","service":"web","pid":19301,"port":60850,"cmd":"dotnet run --no-build --no-launch-profile --project src/Web/Web.csproj --urls http://localhost:60850"}
+{"t":"2026-12-13T20:18:52.692Z","type":"service_ready","service":"web","url":"http://localhost:60850","ms":3812}
+{"t":"2026-12-13T20:18:52.693Z","type":"phase","phase":"suite"}
+{"t":"2026-12-13T20:18:52.694Z","type":"suite_started","suite":"functional","cmd":"dotnet test --project tests/FunctionalTests/FunctionalTests.csproj --filter 'FullyQualifiedName=Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.ApplyPromoTakesTenPercentOffGivenSave10|FullyQualifiedName=Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.ApplyPromoShowsExpiredMessageGivenExpiredCode|FullyQualifiedName=Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.ApplyPromoShowsErrorGivenUnknownCode' --report-xunit-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121848-15e2/reports/functional","origin":false}
+{"t":"2026-12-13T20:18:58.455Z","type":"suite_finished","suite":"functional","state":"passed","exit_code":0,"end":"exit","passed":3,"failed":0,"ms":5762}
+{"t":"2026-12-13T20:19:02.830Z","type":"suite_started","suite":"e2e","cmd":"dotnet test --project tests/EndToEndTests/EndToEndTests.csproj --filter '(FullyQualifiedName!~BasketTests.Cart_AddItem_ShowsExpectedTotal)&(FullyQualifiedName=Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests.Basket_ApplyValidPromoCode_ShowsDiscountedTotal)' --report-xunit-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121848-15e2/reports/e2e","origin":false}
+{"t":"2026-12-13T20:19:07.949Z","type":"suite_finished","suite":"e2e","state":"passed","exit_code":0,"end":"exit","passed":1,"failed":0,"ms":9476}
+{"t":"2026-12-13T20:19:08.053Z","type":"phase","phase":"report"}
+{"t":"2026-12-13T20:19:08.054Z","type":"run_finished","outcome":"passed","summary":{"tests":4,"passed":4,"failed":0,"skipped":0,"pending":0,"other":0}}

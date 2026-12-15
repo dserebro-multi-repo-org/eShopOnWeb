@@ -1,0 +1,25 @@
+{"t":"2026-12-13T20:19:50.283Z","type":"run_started","label":"verify-1","commit":"691363fa9b65dccf6296666bb46e66219eb76843"}
+{"t":"2026-12-13T20:19:50.393Z","type":"phase","phase":"deps"}
+{"t":"2026-12-13T20:19:50.393Z","type":"phase","phase":"boot"}
+{"t":"2026-12-13T20:19:50.485Z","type":"setup_started","service":"web","cmd":"dotnet build src/Web/Web.csproj"}
+{"t":"2026-12-13T20:19:52.061Z","type":"service_started","service":"web","pid":20431,"port":61142,"cmd":"dotnet run --no-build --no-launch-profile --project src/Web/Web.csproj --urls http://localhost:61142"}
+{"t":"2026-12-13T20:19:53.931Z","type":"service_ready","service":"web","url":"http://localhost:61142","ms":3538}
+{"t":"2026-12-13T20:19:53.932Z","type":"phase","phase":"suite"}
+{"t":"2026-12-13T20:19:53.933Z","type":"suite_started","suite":"functional","cmd":"dotnet test --project tests/FunctionalTests/FunctionalTests.csproj --report-xunit-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121950-fc06/reports/functional","origin":false}
+{"t":"2026-12-13T20:20:02.399Z","type":"suite_finished","suite":"functional","state":"failed","exit_code":2,"end":"exit","passed":89,"failed":1,"ms":8467}
+{"t":"2026-12-13T20:20:02.399Z","type":"suite_started","suite":"publicapi","cmd":"dotnet test --project tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj --filter 'FullyQualifiedName!~PublicApiIntegrationTests.DependencyTests' --report-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121950-fc06/reports/publicapi","origin":false}
+{"t":"2026-12-13T20:20:09.901Z","type":"suite_finished","suite":"publicapi","state":"passed","exit_code":0,"end":"exit","passed":160,"failed":0,"ms":7502}
+{"t":"2026-12-13T20:20:14.082Z","type":"suite_started","suite":"e2e","cmd":"dotnet test --project tests/EndToEndTests/EndToEndTests.csproj --filter 'FullyQualifiedName!~BasketTests.Cart_AddItem_ShowsExpectedTotal' --report-xunit-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121950-fc06/reports/e2e","origin":false}
+{"t":"2026-12-13T20:20:19.060Z","type":"suite_finished","suite":"e2e","state":"passed","exit_code":0,"end":"exit","passed":3,"failed":0,"ms":9140}
+{"t":"2026-12-13T20:20:19.169Z","type":"phase","phase":"against"}
+{"t":"2026-12-13T20:20:19.390Z","type":"setup_started","service":"web","cmd":"dotnet build src/Web/Web.csproj"}
+{"t":"2026-12-13T20:20:22.285Z","type":"service_started","service":"web","pid":20949,"port":61314,"cmd":"dotnet run --no-build --no-launch-profile --project src/Web/Web.csproj --urls http://localhost:61314"}
+{"t":"2026-12-13T20:20:24.122Z","type":"service_ready","service":"web","url":"http://localhost:61314","ms":4732}
+{"t":"2026-12-13T20:20:24.123Z","type":"suite_started","suite":"functional","cmd":"dotnet test --project tests/FunctionalTests/FunctionalTests.csproj --report-xunit-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121950-fc06/against/reports/functional","origin":true}
+{"t":"2026-12-13T20:20:33.387Z","type":"suite_finished","suite":"functional","state":"passed","exit_code":0,"end":"exit","passed":87,"failed":0,"ms":9264}
+{"t":"2026-12-13T20:20:33.387Z","type":"suite_started","suite":"publicapi","cmd":"dotnet test --project tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj --filter 'FullyQualifiedName!~PublicApiIntegrationTests.DependencyTests' --report-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121950-fc06/against/reports/publicapi","origin":true}
+{"t":"2026-12-13T20:20:41.571Z","type":"suite_finished","suite":"publicapi","state":"passed","exit_code":0,"end":"exit","passed":160,"failed":0,"ms":8184}
+{"t":"2026-12-13T20:20:47.187Z","type":"suite_started","suite":"e2e","cmd":"dotnet test --project tests/EndToEndTests/EndToEndTests.csproj --filter 'FullyQualifiedName!~BasketTests.Cart_AddItem_ShowsExpectedTotal' --report-xunit-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121950-fc06/against/reports/e2e","origin":true}
+{"t":"2026-12-13T20:20:52.128Z","type":"suite_finished","suite":"e2e","state":"passed","exit_code":0,"end":"exit","passed":2,"failed":0,"ms":10534}
+{"t":"2026-12-13T20:20:52.534Z","type":"phase","phase":"report"}
+{"t":"2026-12-13T20:20:52.535Z","type":"run_finished","outcome":"failed","summary":{"tests":253,"passed":252,"failed":1,"skipped":0,"pending":0,"other":0}}

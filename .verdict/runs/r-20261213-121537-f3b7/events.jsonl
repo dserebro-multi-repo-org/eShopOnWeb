@@ -1,0 +1,15 @@
+{"t":"2026-12-13T20:15:37.454Z","type":"run_started","label":"baseline","commit":"ea5a234fcb9406ed589772d456acc6ca0119ab09"}
+{"t":"2026-12-13T20:15:37.590Z","type":"phase","phase":"deps"}
+{"t":"2026-12-13T20:15:37.590Z","type":"phase","phase":"boot"}
+{"t":"2026-12-13T20:15:37.681Z","type":"setup_started","service":"web","cmd":"dotnet build src/Web/Web.csproj"}
+{"t":"2026-12-13T20:15:44.732Z","type":"service_started","service":"web","pid":16126,"port":60176,"cmd":"dotnet run --no-build --no-launch-profile --project src/Web/Web.csproj --urls http://localhost:60176"}
+{"t":"2026-12-13T20:15:47.589Z","type":"service_ready","service":"web","url":"http://localhost:60176","ms":9999}
+{"t":"2026-12-13T20:15:47.590Z","type":"phase","phase":"suite"}
+{"t":"2026-12-13T20:15:47.592Z","type":"suite_started","suite":"functional","cmd":"dotnet test --project tests/FunctionalTests/FunctionalTests.csproj --report-xunit-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121537-f3b7/reports/functional","origin":false}
+{"t":"2026-12-13T20:15:56.164Z","type":"suite_finished","suite":"functional","state":"passed","exit_code":0,"end":"exit","passed":87,"failed":0,"ms":8573}
+{"t":"2026-12-13T20:15:56.165Z","type":"suite_started","suite":"publicapi","cmd":"dotnet test --project tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj --filter 'FullyQualifiedName!~PublicApiIntegrationTests.DependencyTests' --report-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121537-f3b7/reports/publicapi","origin":false}
+{"t":"2026-12-13T20:16:04.291Z","type":"suite_finished","suite":"publicapi","state":"passed","exit_code":0,"end":"exit","passed":160,"failed":0,"ms":8126}
+{"t":"2026-12-13T20:16:08.831Z","type":"suite_started","suite":"e2e","cmd":"dotnet test --project tests/EndToEndTests/EndToEndTests.csproj --filter 'FullyQualifiedName!~BasketTests.Cart_AddItem_ShowsExpectedTotal' --report-xunit-trx --results-directory /Users/dserebro/work/projects/eShopOnWeb/.verdict/runs/r-20261213-121537-f3b7/reports/e2e","origin":false}
+{"t":"2026-12-13T20:16:13.593Z","type":"suite_finished","suite":"e2e","state":"passed","exit_code":0,"end":"exit","passed":2,"failed":0,"ms":9281}
+{"t":"2026-12-13T20:16:13.699Z","type":"phase","phase":"report"}
+{"t":"2026-12-13T20:16:13.700Z","type":"run_finished","outcome":"passed","summary":{"tests":249,"passed":249,"failed":0,"skipped":0,"pending":0,"other":0}}

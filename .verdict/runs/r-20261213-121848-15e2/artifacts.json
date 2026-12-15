@@ -1,0 +1,82 @@
+[
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Basket_ApplyValidPromoCode_ShowsDiscountedTotal/page@8f744503b9adfdfc7fd97be1560e2f33.webm",
+    "artifact_type": "video",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "content_type": "video/webm",
+    "size_bytes": 238749
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Basket_ApplyValidPromoCode_ShowsDiscountedTotal/04-see-the-discounted-total.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "content_type": "image/png",
+    "size_bytes": 483523,
+    "step_index": 4,
+    "step_label": "see the discounted total"
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Basket_ApplyValidPromoCode_ShowsDiscountedTotal/01-open-the-catalog.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "content_type": "image/png",
+    "size_bytes": 881160,
+    "step_index": 1,
+    "step_label": "open the catalog"
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Basket_ApplyValidPromoCode_ShowsDiscountedTotal/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "content_type": "application/octet-stream",
+    "size_bytes": 920
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Basket_ApplyValidPromoCode_ShowsDiscountedTotal/02-add-the-mug-to-the-basket.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "content_type": "image/png",
+    "size_bytes": 484716,
+    "step_index": 2,
+    "step_label": "add the mug to the basket"
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Basket_ApplyValidPromoCode_ShowsDiscountedTotal/03-type-the-promo-code.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+    "content_type": "image/png",
+    "size_bytes": 478798,
+    "step_index": 3,
+    "step_label": "type the promo code"
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest_ApplyPromoShowsExpiredMessageGivenExpiredCode/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+    "content_type": "application/octet-stream",
+    "size_bytes": 51426
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest_ApplyPromoTakesTenPercentOffGivenSave10/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+    "content_type": "application/octet-stream",
+    "size_bytes": 64257
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest_ApplyPromoShowsErrorGivenUnknownCode/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+    "content_type": "application/octet-stream",
+    "size_bytes": 51413
+  }
+]

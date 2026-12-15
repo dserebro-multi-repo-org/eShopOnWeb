@@ -1,0 +1,108 @@
+{
+  "reportFormat": "CTRF",
+  "specVersion": "0.0.0",
+  "results": {
+    "tool": {
+      "name": "verdict",
+      "version": "0.0.0-dev+d300e22cd14d",
+      "extra": {
+        "adapters": [
+          "dotnet"
+        ]
+      }
+    },
+    "summary": {
+      "tests": 4,
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1797193128878,
+      "stop": 1797193148053
+    },
+    "tests": [
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+        "status": "passed",
+        "duration": 983,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": []
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+        "status": "passed",
+        "duration": 18,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": []
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+        "status": "passed",
+        "duration": 14,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": []
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+        "status": "passed",
+        "duration": 937,
+        "suite": "e2e",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Basket_ApplyValidPromoCode_ShowsDiscountedTotal",
+            "suite": "e2e",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "ui",
+            "services": [
+              "web"
+            ]
+          }
+        }
+      }
+    ],
+    "extra": {
+      "verdict": {
+        "schema": "verdict.run/v1",
+        "version": "0.0.0-dev+d300e22cd14d",
+        "run_id": "r-20261213-121848-15e2",
+        "outcome": "passed",
+        "commit": "691363fa9b65dccf6296666bb46e66219eb76843",
+        "branch": "promo-codes",
+        "dirty": false,
+        "source": "local",
+        "started_at": "2026-12-13T20:18:48.878Z",
+        "finished_at": "2026-12-13T20:19:08.053Z",
+        "label": "new-tests"
+      }
+    }
+  }
+}

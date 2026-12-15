@@ -1,0 +1,102 @@
+{
+  "schema": "verdict.summary/v1",
+  "verdict_version": "0.0.0-dev+d300e22cd14d",
+  "run_id": "r-20261213-121537-f3b7",
+  "label": "baseline",
+  "source": "local",
+  "outcome": "passed",
+  "scope": "full",
+  "selected": null,
+  "started_at": "2026-12-13T20:15:37.454Z",
+  "finished_at": "2026-12-13T20:16:13.699Z",
+  "verdict": "All 249 tests pass.",
+  "against": null,
+  "repos": [
+    {
+      "name": "eShopOnWeb",
+      "path": ".",
+      "commit": "ea5a234fcb9406ed589772d456acc6ca0119ab09",
+      "branch": "verdict-demo",
+      "dirty": false,
+      "against": null,
+      "change": {
+        "base": "79f36d3a25d6de53f4b93a6ede49a4b2d5f4315d",
+        "base_label": "origin/main",
+        "commits": 1,
+        "files": 9
+      }
+    }
+  ],
+  "counts": {
+    "tests": {
+      "total": 249,
+      "passed": 249,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0
+    },
+    "parity": null,
+    "plan": null
+  },
+  "suites": [
+    {
+      "name": "functional",
+      "repo": null,
+      "side": "target",
+      "kind": "api",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 87,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 8573
+    },
+    {
+      "name": "publicapi",
+      "repo": null,
+      "side": "target",
+      "kind": "api",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 160,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 8126
+    },
+    {
+      "name": "e2e",
+      "repo": null,
+      "side": "target",
+      "kind": "ui",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 9281
+    }
+  ],
+  "plan": null,
+  "plan_warnings": [],
+  "needs_person": {
+    "total": 0,
+    "items": []
+  },
+  "diagnosis": null
+}
