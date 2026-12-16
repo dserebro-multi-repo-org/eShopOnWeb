@@ -5,5 +5,6 @@ namespace Microsoft.eShopWeb.ApplicationCore.Interfaces;
 
 public interface IOrderService
 {
-    Task CreateOrderAsync(int basketId, Address shippingAddress);
+    /// <summary>Places an order for the basket, taking <paramref name="discount"/> (0.10 for 10%) off each unit price.</summary>
+    Task CreateOrderAsync(int basketId, Address shippingAddress, decimal discount = 0);
 }

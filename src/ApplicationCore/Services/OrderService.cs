@@ -1,4 +1,5 @@
-﻿using System.Linq;
+﻿using System;
+using System.Linq;
 using System.Threading.Tasks;
 using Ardalis.GuardClauses;
 using Mediator;
@@ -32,7 +33,7 @@ public class OrderService : IOrderService
         _mediator = mediator;
     }
 
-    public async Task CreateOrderAsync(int basketId, Address shippingAddress)
+    public async Task CreateOrderAsync(int basketId, Address shippingAddress, decimal discount = 0)
     {
         var basketSpec = new BasketWithItemsSpecification(basketId);
         var basket = await _basketRepository.FirstOrDefaultAsync(basketSpec);
@@ -57,7 +58,7 @@ public class OrderService : IOrderService
         {
             var catalogItem = catalogItems[basketItem.CatalogItemId];
             var itemOrdered = new CatalogItemOrdered(catalogItem.Id, catalogItem.Name, _uriComposer.ComposePicUri(catalogItem.PictureUri));
-            var orderItem = new OrderItem(itemOrdered, basketItem.UnitPrice, basketItem.Quantity);
+            var orderItem = new OrderItem(itemOrdered, Math.Round(basketItem.UnitPrice * (1 - discount), 2), basketItem.Quantity);
             return orderItem;
         }).ToList();
 
