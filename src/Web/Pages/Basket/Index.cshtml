@@ -61,7 +61,7 @@
                                     <span id="@quantityErrorId" class="text-danger">@quantityError</span>
                                 }
                             </section>
-                            <section class="esh-basket-item esh-basket-item--middle esh-basket-item--mark col-xs-2">$ @Math.Round(item.Quantity * item.UnitPrice, 2).ToString("N2")</section>
+                            <section class="esh-basket-item esh-basket-item--middle esh-basket-item--mark col-xs-2">$ @item.LineTotal(0).ToString("N2")</section>
                         </div>
                         <div class="row">
 
@@ -72,12 +72,30 @@
                 <div class="container">
                     <article class="esh-basket-titles esh-basket-titles--clean row">
                         <section class="esh-basket-title col-xs-10"></section>
+                        <section class="esh-basket-title col-xs-2">Subtotal</section>
+                    </article>
+
+                    <article class="esh-basket-items row">
+                        <section class="esh-basket-item col-xs-10"></section>
+                        <section class="esh-basket-item esh-basket-item--mark col-xs-2" data-testid="basket-subtotal">$ @Model.BasketModel.Subtotal().ToString("N2")</section>
+                    </article>
+
+                    @if (Model.BasketModel.PromoCode != null)
+                    {
+                        <article class="esh-basket-items row">
+                            <section class="esh-basket-item col-xs-10" data-testid="basket-promo-code">Promo @Model.BasketModel.PromoCode (@((Model.BasketModel.Discount * 100).ToString("0"))% off)</section>
+                            <section class="esh-basket-item esh-basket-item--mark col-xs-2" data-testid="basket-promo-discount">- $ @Model.BasketModel.PromoDiscount().ToString("N2")</section>
+                        </article>
+                    }
+
+                    <article class="esh-basket-titles esh-basket-titles--clean row">
+                        <section class="esh-basket-title col-xs-10"></section>
                         <section class="esh-basket-title col-xs-2">Total</section>
                     </article>
 
                     <article class="esh-basket-items row">
                         <section class="esh-basket-item col-xs-10"></section>
-                        <section class="esh-basket-item esh-basket-item--mark col-xs-2">$ @Model.BasketModel.Total().ToString("N2")</section>
+                        <section class="esh-basket-item esh-basket-item--mark col-xs-2" data-testid="basket-total">$ @Model.BasketModel.Total().ToString("N2")</section>
                     </article>
 
                     <article class="esh-basket-items row">
@@ -98,6 +116,19 @@
                     </section>
                 </div>
             </div>
+        </form>
+
+        <form method="post" asp-page-handler="ApplyPromo" class="esh-basket-items row">
+            <section class="esh-basket-item col-xs-push-7 col-xs-4">
+                <label for="promo-code">Promo code</label>
+                <input type="text" id="promo-code" name="promoCode" class="esh-basket-input" value="@Model.BasketModel.PromoCode"
+                       aria-invalid="@(Model.PromoCodeError != null ? "true" : null)" aria-describedby="@(Model.PromoCodeError != null ? "promo-code-error" : null)" />
+                <button type="submit" class="btn esh-basket-checkout">[ Apply ]</button>
+                @if (Model.PromoCodeError != null)
+                {
+                    <span id="promo-code-error" class="text-danger" role="alert">@Model.PromoCodeError</span>
+                }
+            </section>
         </form>
     }
     else

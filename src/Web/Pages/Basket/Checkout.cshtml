@@ -39,7 +39,7 @@
                                 <input type="hidden" name="@("Items[" + i + "].Quantity")" value="@item.Quantity" />
                                 @item.Quantity
                             </section>
-                            <section class="esh-basket-item esh-basket-item--middle esh-basket-item--mark col-xs-2">$ @Math.Round(item.Quantity * item.UnitPrice, 2).ToString("N2")</section>
+                            <section class="esh-basket-item esh-basket-item--middle esh-basket-item--mark col-xs-2">$ @item.LineTotal(0).ToString("N2")</section>
                         </div>
                         <div class="row">
 
@@ -48,6 +48,14 @@
                 }
 
                 <div class="container">
+                    @if (Model.BasketModel.PromoCode != null)
+                    {
+                        <article class="esh-basket-items row">
+                            <section class="esh-basket-item col-xs-10" data-testid="checkout-promo-code">Promo @Model.BasketModel.PromoCode (@((Model.BasketModel.Discount * 100).ToString("0"))% off)</section>
+                            <section class="esh-basket-item esh-basket-item--mark col-xs-2" data-testid="checkout-promo-discount">- $ @Model.BasketModel.PromoDiscount().ToString("N2")</section>
+                        </article>
+                    }
+
                     <article class="esh-basket-titles esh-basket-titles--clean row">
                         <section class="esh-basket-title col-xs-10"></section>
                         <section class="esh-basket-title col-xs-2">Total</section>
@@ -55,7 +63,7 @@
 
                     <article class="esh-basket-items row">
                         <section class="esh-basket-item col-xs-10"></section>
-                        <section class="esh-basket-item esh-basket-item--mark col-xs-2">$ @Model.BasketModel.Total().ToString("N2")</section>
+                        <section class="esh-basket-item esh-basket-item--mark col-xs-2" data-testid="checkout-total">$ @Model.BasketModel.Total().ToString("N2")</section>
                     </article>
 
                     <article class="esh-basket-items row">

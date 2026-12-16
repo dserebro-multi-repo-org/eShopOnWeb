@@ -54,6 +54,7 @@ public class CheckoutModel : PageModel
             await _basketService.SetQuantities(BasketModel.Id, updateModel);
             await _orderService.CreateOrderAsync(BasketModel.Id, new Address("123 Main St.", "Kent", "OH", "United States", "44240"));
             await _basketService.DeleteBasketAsync(BasketModel.Id);
+            PromoCodes.Clear(Response);
         }
         catch (EmptyBasketOnCheckoutException emptyBasketOnCheckoutException)
         {
@@ -78,6 +79,6 @@ public class CheckoutModel : PageModel
         // basket always belongs to that user. Supporting guest checkout would mean reading the anonymous
         // basket id through BasketCookie, which rejects values that aren't GUIDs.
         Guard.Against.Null(User?.Identity?.Name, nameof(User.Identity.Name));
-        BasketModel = await _basketViewModelService.GetOrCreateBasketForUser(User.Identity.Name);
+        BasketModel = PromoCodes.ApplyTo(await _basketViewModelService.GetOrCreateBasketForUser(User.Identity.Name), Request);
     }
 }
