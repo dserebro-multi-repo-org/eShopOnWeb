@@ -1,9 +1,9 @@
 ﻿using System.Net.Http.Headers;
 using System.Security.Claims;
+using System.Text.Json;
 using Ardalis.GuardClauses;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.OAuth;
-using System.Text.Json;
 
 namespace Microsoft.eShopWeb.Web.Areas.Identity.Helpers;
 
