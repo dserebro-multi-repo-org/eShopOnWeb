@@ -1,0 +1,1344 @@
+[
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests_HomePage_ShowsExpectedProductData/page@7967fe174fa412f0f38a3c736c973c2c.webm",
+    "artifact_type": "video",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+    "content_type": "video/webm",
+    "size_bytes": 125467
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests_HomePage_ShowsExpectedProductData/01-open-the-home-page.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+    "content_type": "image/png",
+    "size_bytes": 881160,
+    "step_index": 1,
+    "step_label": "open the home page"
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests_HomePage_ShowsExpectedProductData/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+    "content_type": "application/octet-stream",
+    "size_bytes": 229
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests_HomePage_ShowsCatalog/02-see-the-add-to-basket-button.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "content_type": "image/png",
+    "size_bytes": 881160,
+    "step_index": 2,
+    "step_label": "see the add to basket button"
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests_HomePage_ShowsCatalog/page@7fd9503f18b0268a6f1693c2993dd4bd.webm",
+    "artifact_type": "video",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "content_type": "video/webm",
+    "size_bytes": 141679
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests_HomePage_ShowsCatalog/01-open-the-catalog.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "content_type": "image/png",
+    "size_bytes": 881160,
+    "step_index": 1,
+    "step_label": "open the catalog"
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests_HomePage_ShowsCatalog/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "content_type": "application/octet-stream",
+    "size_bytes": 464
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Checkout_WithValidPromoCode_ChargesDiscountedTotal/01-add-the-mug-to-the-basket.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "content_type": "image/png",
+    "size_bytes": 484716,
+    "step_index": 1,
+    "step_label": "add the mug to the basket"
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Checkout_WithValidPromoCode_ChargesDiscountedTotal/page@1e1595b135612f638dbb4fcbc98f54fb.webm",
+    "artifact_type": "video",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "content_type": "video/webm",
+    "size_bytes": 245690
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Checkout_WithValidPromoCode_ChargesDiscountedTotal/04-pay.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "content_type": "image/png",
+    "size_bytes": 468694,
+    "step_index": 4,
+    "step_label": "pay"
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Checkout_WithValidPromoCode_ChargesDiscountedTotal/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "content_type": "application/octet-stream",
+    "size_bytes": 1149
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Checkout_WithValidPromoCode_ChargesDiscountedTotal/03-review-the-order-at-checkout.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "content_type": "image/png",
+    "size_bytes": 486381,
+    "step_index": 3,
+    "step_label": "review the order at checkout"
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Checkout_WithValidPromoCode_ChargesDiscountedTotal/02-apply-save10.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "content_type": "image/png",
+    "size_bytes": 483640,
+    "step_index": 2,
+    "step_label": "apply save10"
+  },
+  {
+    "file": "artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests_Checkout_WithValidPromoCode_ChargesDiscountedTotal/05-open-my-orders.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+    "content_type": "image/png",
+    "size_bytes": 30750,
+    "step_index": 5,
+    "step_label": "open my orders"
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_ReturnsSuccessfulSignInOnPostWithValidCredentials/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsSuccessfulSignInOnPostWithValidCredentials",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsSuccessfulSignInOnPostWithValidCredentials",
+    "content_type": "application/octet-stream",
+    "size_bytes": 10882
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_RedirectsHomeWithoutAddingGivenUnknownCatalogItemId/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#RedirectsHomeWithoutAddingGivenUnknownCatalogItemId",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#RedirectsHomeWithoutAddingGivenUnknownCatalogItemId",
+    "content_type": "application/octet-stream",
+    "size_bytes": 59675
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest_RejectsLogoutWithInvalidAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsLogoutWithInvalidAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsLogoutWithInvalidAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 13733
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest_CheckoutSucceedsAfterDeletedItemWasRemoved/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#CheckoutSucceedsAfterDeletedItemWasRemoved",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#CheckoutSucceedsAfterDeletedItemWasRemoved",
+    "content_type": "application/octet-stream",
+    "size_bytes": 148254
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_IssuesStrictAntiforgeryCookieOnSignInPage/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#IssuesStrictAntiforgeryCookieOnSignInPage",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#IssuesStrictAntiforgeryCookieOnSignInPage",
+    "content_type": "application/octet-stream",
+    "size_bytes": 10204
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests_SetPasswordAddsPasswordForUserWithoutOne/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#SetPasswordAddsPasswordForUserWithoutOne",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#SetPasswordAddsPasswordForUserWithoutOne",
+    "content_type": "application/octet-stream",
+    "size_bytes": 32899
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest_PlacedOrderIsChargedDiscountedTotalGivenSave10/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#PlacedOrderIsChargedDiscountedTotalGivenSave10",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#PlacedOrderIsChargedDiscountedTotalGivenSave10",
+    "content_type": "application/octet-stream",
+    "size_bytes": 123712
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests_ChangingEmailLogsTheChangeWithoutTheAddress/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#ChangingEmailLogsTheChangeWithoutTheAddress",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#ChangingEmailLogsTheChangeWithoutTheAddress",
+    "content_type": "application/octet-stream",
+    "size_bytes": 21756
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest_ReturnsClaimsAndTokenGivenSignedInUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest#ReturnsClaimsAndTokenGivenSignedInUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest#ReturnsClaimsAndTokenGivenSignedInUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 12457
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateLeavesAnotherBasketUntouchedGivenItsItemId/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateLeavesAnotherBasketUntouchedGivenItsItemId",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateLeavesAnotherBasketUntouchedGivenItsItemId",
+    "content_type": "application/octet-stream",
+    "size_bytes": 101860
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateMarksInputInvalidAndEchoesValueGivenQuantityAboveMax/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksInputInvalidAndEchoesValueGivenQuantityAboveMax",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksInputInvalidAndEchoesValueGivenQuantityAboveMax",
+    "content_type": "application/octet-stream",
+    "size_bytes": 51742
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests_RemoveLoginRefusesToRemoveOnlySignInMethod/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginRefusesToRemoveOnlySignInMethod",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginRefusesToRemoveOnlySignInMethod",
+    "content_type": "application/octet-stream",
+    "size_bytes": 27157
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest_RejectsTokenIssuedBeforeSignIn/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsTokenIssuedBeforeSignIn",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsTokenIssuedBeforeSignIn",
+    "content_type": "application/octet-stream",
+    "size_bytes": 12278
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_RejectsPostWithoutAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#RejectsPostWithoutAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#RejectsPostWithoutAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 472
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_SetPasswordRedirectsToChangePasswordGivenUserWithPassword/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#SetPasswordRedirectsToChangePasswordGivenUserWithPassword",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#SetPasswordRedirectsToChangePasswordGivenUserWithPassword",
+    "content_type": "application/octet-stream",
+    "size_bytes": 11307
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest_BasketPageHidesLineGivenItsCatalogItemWasDeleted/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#BasketPageHidesLineGivenItsCatalogItemWasDeleted",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#BasketPageHidesLineGivenItsCatalogItemWasDeleted",
+    "content_type": "application/octet-stream",
+    "size_bytes": 91857
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateTo0EmptyBasket/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo0EmptyBasket",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo0EmptyBasket",
+    "content_type": "application/octet-stream",
+    "size_bytes": 44601
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateKeepsQuantityGivenNegativeQuantity/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsQuantityGivenNegativeQuantity",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsQuantityGivenNegativeQuantity",
+    "content_type": "application/octet-stream",
+    "size_bytes": 63417
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest_ApplyPromoShowsExpiredMessageGivenExpiredCode/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+    "content_type": "application/octet-stream",
+    "size_bytes": 51432
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_RejectsPostWithoutAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RejectsPostWithoutAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RejectsPostWithoutAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 11368
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_IssuesHttpOnlySecureStrictAuthCookieOnSignIn/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#IssuesHttpOnlySecureStrictAuthCookieOnSignIn",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#IssuesHttpOnlySecureStrictAuthCookieOnSignIn",
+    "content_type": "application/octet-stream",
+    "size_bytes": 10882
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet_ShowsConfirmationGivenValidCode/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet#ShowsConfirmationGivenValidCode",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet#ShowsConfirmationGivenValidCode",
+    "content_type": "application/octet-stream",
+    "size_bytes": 5076
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout_GetRedirectsToLoginIfNotAuthenticated/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout#GetRedirectsToLoginIfNotAuthenticated",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout#GetRedirectsToLoginIfNotAuthenticated",
+    "content_type": "application/octet-stream",
+    "size_bytes": 422
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateMarksInputInvalidAndEchoesValueGivenFractionalQuantity/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksInputInvalidAndEchoesValueGivenFractionalQuantity",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksInputInvalidAndEchoesValueGivenFractionalQuantity",
+    "content_type": "application/octet-stream",
+    "size_bytes": 51794
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest_ReturnsAnonymousUserInfoGivenNoSignedInUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest#ReturnsAnonymousUserInfoGivenNoSignedInUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest#ReturnsAnonymousUserInfoGivenNoSignedInUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 519
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests_RemoveLoginReportsErrorGivenLoginTheUserDoesNotHave/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginReportsErrorGivenLoginTheUserDoesNotHave",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginReportsErrorGivenLoginTheUserDoesNotHave",
+    "content_type": "application/octet-stream",
+    "size_bytes": 29195
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateToMaxQuantitySucceeds/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateToMaxQuantitySucceeds",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateToMaxQuantitySucceeds",
+    "content_type": "application/octet-stream",
+    "size_bytes": 62729
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests_EnableAuthenticatorRejectsInvalidCode/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests#EnableAuthenticatorRejectsInvalidCode",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests#EnableAuthenticatorRejectsInvalidCode",
+    "content_type": "application/octet-stream",
+    "size_bytes": 33780
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests_RemoveLoginRemovesExternalLoginGivenUserWithPassword/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginRemovesExternalLoginGivenUserWithPassword",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginRemovesExternalLoginGivenUserWithPassword",
+    "content_type": "application/octet-stream",
+    "size_bytes": 27837
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateTo50Successfully/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo50Successfully",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo50Successfully",
+    "content_type": "application/octet-stream",
+    "size_bytes": 51025
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_ReturnsPageGivenSignedInUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_ReturnsPageGivenSignedInUser",
+    "test_id": null,
+    "content_type": "application/octet-stream",
+    "size_bytes": 120245
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateKeepsQuantityAndShowsErrorGivenQuantityAboveMax/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsQuantityAndShowsErrorGivenQuantityAboveMax",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsQuantityAndShowsErrorGivenQuantityAboveMax",
+    "content_type": "application/octet-stream",
+    "size_bytes": 63421
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_AddsItemToBasketGivenCatalogItemId/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddsItemToBasketGivenCatalogItemId",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddsItemToBasketGivenCatalogItemId",
+    "content_type": "application/octet-stream",
+    "size_bytes": 39165
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest_RejectsAnonymousLogoutWithoutAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsAnonymousLogoutWithoutAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsAnonymousLogoutWithoutAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 507
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_RedirectsAnonymousUserToLogin/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_RedirectsAnonymousUserToLogin",
+    "test_id": null,
+    "content_type": "application/octet-stream",
+    "size_bytes": 4398
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest_IgnoresBasketCookieThatNamesAnotherUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#IgnoresBasketCookieThatNamesAnotherUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#IgnoresBasketCookieThatNamesAnotherUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 87737
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateMarksOnlyTheInvalidLineAndEchoesEveryPostedValue/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksOnlyTheInvalidLineAndEchoesEveryPostedValue",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksOnlyTheInvalidLineAndEchoesEveryPostedValue",
+    "content_type": "application/octet-stream",
+    "size_bytes": 108078
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_ReturnsFormWithRequestVerificationToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsFormWithRequestVerificationToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsFormWithRequestVerificationToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 10204
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest_BasketBadgeCountExcludesLineGivenItsCatalogItemWasDeleted/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#BasketBadgeCountExcludesLineGivenItsCatalogItemWasDeleted",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#BasketBadgeCountExcludesLineGivenItsCatalogItemWasDeleted",
+    "content_type": "application/octet-stream",
+    "size_bytes": 144555
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest_CheckoutRemovesDeletedItemAndRedirectsToBasketWithoutPlacingOrder/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#CheckoutRemovesDeletedItemAndRedirectsToBasketWithoutPlacingOrder",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#CheckoutRemovesDeletedItemAndRedirectsToBasketWithoutPlacingOrder",
+    "content_type": "application/octet-stream",
+    "size_bytes": 148028
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_AddingItemAlreadyAtMaxQuantityShowsMessageAndKeepsQuantity/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddingItemAlreadyAtMaxQuantityShowsMessageAndKeepsQuantity",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddingItemAlreadyAtMaxQuantityShowsMessageAndKeepsQuantity",
+    "content_type": "application/octet-stream",
+    "size_bytes": 90329
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_UpdatesPhoneNumber/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#UpdatesPhoneNumber",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#UpdatesPhoneNumber",
+    "content_type": "application/octet-stream",
+    "size_bytes": 32183
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_LabelsEachQuantityInputWithItsProductName/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#LabelsEachQuantityInputWithItsProductName",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#LabelsEachQuantityInputWithItsProductName",
+    "content_type": "application/octet-stream",
+    "size_bytes": 39165
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateKeepsFirstValueAndErrorTogetherGivenRepeatedLineId/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsFirstValueAndErrorTogetherGivenRepeatedLineId",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsFirstValueAndErrorTogetherGivenRepeatedLineId",
+    "content_type": "application/octet-stream",
+    "size_bytes": 51791
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest_EmptiesBasketAfterSuccessfulCheckout/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#EmptiesBasketAfterSuccessfulCheckout",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#EmptiesBasketAfterSuccessfulCheckout",
+    "content_type": "application/octet-stream",
+    "size_bytes": 96508
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet_ListsPlacedOrderWithWorkingDetailLink/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ListsPlacedOrderWithWorkingDetailLink",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ListsPlacedOrderWithWorkingDetailLink",
+    "content_type": "application/octet-stream",
+    "size_bytes": 109676
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_MyAccountRendersNavigationLinksToOtherManagePages/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#MyAccountRendersNavigationLinksToOtherManagePages",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#MyAccountRendersNavigationLinksToOtherManagePages",
+    "content_type": "application/octet-stream",
+    "size_bytes": 21047
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout_RedirectsToLoginIfNotAuthenticated/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout#RedirectsToLoginIfNotAuthenticated",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout#RedirectsToLoginIfNotAuthenticated",
+    "content_type": "application/octet-stream",
+    "size_bytes": 49923
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_ChangePasswordShowsErrorGivenWrongCurrentPassword/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ChangePasswordShowsErrorGivenWrongCurrentPassword",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ChangePasswordShowsErrorGivenWrongCurrentPassword",
+    "content_type": "application/octet-stream",
+    "size_bytes": 31922
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest_ApplyPromoTakesTenPercentOffGivenSave10/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+    "content_type": "application/octet-stream",
+    "size_bytes": 64266
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest_ReturnsOkGivenAnonymousUserWithAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#ReturnsOkGivenAnonymousUserWithAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#ReturnsOkGivenAnonymousUserWithAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 1358
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests_SendVerificationEmailShowsConfirmation/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#SendVerificationEmailShowsConfirmation",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#SendVerificationEmailShowsConfirmation",
+    "content_type": "application/octet-stream",
+    "size_bytes": 32439
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest_RejectsLogoutWithoutAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsLogoutWithoutAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsLogoutWithoutAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 12985
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest_ApplyPromoShowsErrorGivenUnknownCode/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+    "content_type": "application/octet-stream",
+    "size_bytes": 51415
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_IncrementsQuantityGivenSameItemAddedTwice/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#IncrementsQuantityGivenSameItemAddedTwice",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#IncrementsQuantityGivenSameItemAddedTwice",
+    "content_type": "application/octet-stream",
+    "size_bytes": 78298
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest_SucessfullyPay/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#SucessfullyPay",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#SucessfullyPay",
+    "content_type": "application/octet-stream",
+    "size_bytes": 68472
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest_SignsOutSignedInUserGivenAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#SignsOutSignedInUserGivenAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#SignsOutSignedInUserGivenAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 14405
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetAntiforgeryTokenEndpointTest_ReturnsUncachedTokenAndSetsAntiforgeryCookie/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetAntiforgeryTokenEndpointTest#ReturnsUncachedTokenAndSetsAntiforgeryCookie",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetAntiforgeryTokenEndpointTest#ReturnsUncachedTokenAndSetsAntiforgeryCookie",
+    "content_type": "application/octet-stream",
+    "size_bytes": 693
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateShowsSummaryErrorAndSavesNothingGivenRepeatedLineIdWithValidQuantities/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateShowsSummaryErrorAndSavesNothingGivenRepeatedLineIdWithValidQuantities",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateShowsSummaryErrorAndSavesNothingGivenRepeatedLineIdWithValidQuantities",
+    "content_type": "application/octet-stream",
+    "size_bytes": 62976
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests_EnablesAuthenticatorThenRegeneratesRecoveryCodesThenDisables2fa/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests#EnablesAuthenticatorThenRegeneratesRecoveryCodesThenDisables2fa",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests#EnablesAuthenticatorThenRegeneratesRecoveryCodesThenDisables2fa",
+    "content_type": "application/octet-stream",
+    "size_bytes": 67041
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_ReturnsSignInScreenOnGet/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsSignInScreenOnGet",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsSignInScreenOnGet",
+    "content_type": "application/octet-stream",
+    "size_bytes": 10205
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet_DetailReturnsBadRequestGivenAnotherUsersOrder/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#DetailReturnsBadRequestGivenAnotherUsersOrder",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#DetailReturnsBadRequestGivenAnotherUsersOrder",
+    "content_type": "application/octet-stream",
+    "size_bytes": 120663
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet_ReturnsBadRequestGivenUnknownOrder/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsBadRequestGivenUnknownOrder",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsBadRequestGivenUnknownOrder",
+    "content_type": "application/octet-stream",
+    "size_bytes": 11321
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest_IssuesHttpOnlySecureLaxCookieForAnonymousBasket/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#IssuesHttpOnlySecureLaxCookieForAnonymousBasket",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#IssuesHttpOnlySecureLaxCookieForAnonymousBasket",
+    "content_type": "application/octet-stream",
+    "size_bytes": 5243
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.HomePageOnGet_ReturnsHomePageWithProductListing/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.HomePageOnGet#ReturnsHomePageWithProductListing",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.HomePageOnGet#ReturnsHomePageWithProductListing",
+    "content_type": "application/octet-stream",
+    "size_bytes": 26962
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet_ShowsErrorGivenInvalidOrExpiredCode/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet#ShowsErrorGivenInvalidOrExpiredCode",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet#ShowsErrorGivenInvalidOrExpiredCode",
+    "content_type": "application/octet-stream",
+    "size_bytes": 4804
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_ShowRecoveryCodesRedirectsWhenNoCodesWereJustGenerated/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ShowRecoveryCodesRedirectsWhenNoCodesWereJustGenerated",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ShowRecoveryCodesRedirectsWhenNoCodesWereJustGenerated",
+    "content_type": "application/octet-stream",
+    "size_bytes": 11324
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_ShowsErrorWithoutSigningInGivenInvalidCredentials/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_ShowsErrorWithoutSigningInGivenInvalidCredentials",
+    "test_id": null,
+    "content_type": "application/octet-stream",
+    "size_bytes": 41051
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet_ReturnsOrderHistoryGivenAuthenticatedUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsOrderHistoryGivenAuthenticatedUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsOrderHistoryGivenAuthenticatedUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 18617
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest_CheckoutRedirectsToLoginGivenBasketCookieThatNamesAnotherUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#CheckoutRedirectsToLoginGivenBasketCookieThatNamesAnotherUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#CheckoutRedirectsToLoginGivenBasketCookieThatNamesAnotherUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 82916
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet_DetailReturnsRedirectGivenAnonymousUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#DetailReturnsRedirectGivenAnonymousUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#DetailReturnsRedirectGivenAnonymousUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 422
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateShowsSummaryErrorGivenInvalidLineId/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateShowsSummaryErrorGivenInvalidLineId",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateShowsSummaryErrorGivenInvalidLineId",
+    "content_type": "application/octet-stream",
+    "size_bytes": 51251
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet_ReturnsRedirectGivenAnonymousUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsRedirectGivenAnonymousUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsRedirectGivenAnonymousUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 422
+  },
+  {
+    "file": "artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest_RedirectsToBasketWithoutPlacingOrderGivenEmptyBasket/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#RedirectsToBasketWithoutPlacingOrderGivenEmptyBasket",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#RedirectsToBasketWithoutPlacingOrderGivenEmptyBasket",
+    "content_type": "application/octet-stream",
+    "size_bytes": 60946
+  },
+  {
+    "file": "against/artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests_HomePage_ShowsExpectedProductData/01-open-the-home-page.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+    "content_type": "image/png",
+    "size_bytes": 881160,
+    "step_index": 1,
+    "step_label": "open the home page"
+  },
+  {
+    "file": "against/artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests_HomePage_ShowsExpectedProductData/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+    "content_type": "application/octet-stream",
+    "size_bytes": 229
+  },
+  {
+    "file": "against/artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests_HomePage_ShowsExpectedProductData/page@eca6fc3522b4782acdc99320f0c6a5af.webm",
+    "artifact_type": "video",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+    "content_type": "video/webm",
+    "size_bytes": 122880
+  },
+  {
+    "file": "against/artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests_HomePage_ShowsCatalog/02-see-the-add-to-basket-button.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "content_type": "image/png",
+    "size_bytes": 881160,
+    "step_index": 2,
+    "step_label": "see the add to basket button"
+  },
+  {
+    "file": "against/artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests_HomePage_ShowsCatalog/01-open-the-catalog.png",
+    "artifact_type": "screenshot",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "content_type": "image/png",
+    "size_bytes": 881160,
+    "step_index": 1,
+    "step_label": "open the catalog"
+  },
+  {
+    "file": "against/artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests_HomePage_ShowsCatalog/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "content_type": "application/octet-stream",
+    "size_bytes": 464
+  },
+  {
+    "file": "against/artifacts/e2e/Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests_HomePage_ShowsCatalog/page@0ac93d0a43e18924b8bdba15e5008448.webm",
+    "artifact_type": "video",
+    "test_name": "Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "test_id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+    "content_type": "video/webm",
+    "size_bytes": 139968
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_ReturnsSuccessfulSignInOnPostWithValidCredentials/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsSuccessfulSignInOnPostWithValidCredentials",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsSuccessfulSignInOnPostWithValidCredentials",
+    "content_type": "application/octet-stream",
+    "size_bytes": 10882
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_RedirectsHomeWithoutAddingGivenUnknownCatalogItemId/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#RedirectsHomeWithoutAddingGivenUnknownCatalogItemId",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#RedirectsHomeWithoutAddingGivenUnknownCatalogItemId",
+    "content_type": "application/octet-stream",
+    "size_bytes": 59675
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest_RejectsLogoutWithInvalidAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsLogoutWithInvalidAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsLogoutWithInvalidAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 13731
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest_CheckoutSucceedsAfterDeletedItemWasRemoved/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#CheckoutSucceedsAfterDeletedItemWasRemoved",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#CheckoutSucceedsAfterDeletedItemWasRemoved",
+    "content_type": "application/octet-stream",
+    "size_bytes": 142905
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_IssuesStrictAntiforgeryCookieOnSignInPage/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#IssuesStrictAntiforgeryCookieOnSignInPage",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#IssuesStrictAntiforgeryCookieOnSignInPage",
+    "content_type": "application/octet-stream",
+    "size_bytes": 10204
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests_SetPasswordAddsPasswordForUserWithoutOne/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#SetPasswordAddsPasswordForUserWithoutOne",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#SetPasswordAddsPasswordForUserWithoutOne",
+    "content_type": "application/octet-stream",
+    "size_bytes": 32900
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests_ChangingEmailLogsTheChangeWithoutTheAddress/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#ChangingEmailLogsTheChangeWithoutTheAddress",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#ChangingEmailLogsTheChangeWithoutTheAddress",
+    "content_type": "application/octet-stream",
+    "size_bytes": 21755
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest_ReturnsClaimsAndTokenGivenSignedInUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest#ReturnsClaimsAndTokenGivenSignedInUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest#ReturnsClaimsAndTokenGivenSignedInUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 12458
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateLeavesAnotherBasketUntouchedGivenItsItemId/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateLeavesAnotherBasketUntouchedGivenItsItemId",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateLeavesAnotherBasketUntouchedGivenItsItemId",
+    "content_type": "application/octet-stream",
+    "size_bytes": 94936
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateMarksInputInvalidAndEchoesValueGivenQuantityAboveMax/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksInputInvalidAndEchoesValueGivenQuantityAboveMax",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksInputInvalidAndEchoesValueGivenQuantityAboveMax",
+    "content_type": "application/octet-stream",
+    "size_bytes": 48280
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests_RemoveLoginRefusesToRemoveOnlySignInMethod/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginRefusesToRemoveOnlySignInMethod",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginRefusesToRemoveOnlySignInMethod",
+    "content_type": "application/octet-stream",
+    "size_bytes": 27156
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest_RejectsTokenIssuedBeforeSignIn/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsTokenIssuedBeforeSignIn",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsTokenIssuedBeforeSignIn",
+    "content_type": "application/octet-stream",
+    "size_bytes": 12278
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_RejectsPostWithoutAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#RejectsPostWithoutAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#RejectsPostWithoutAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 471
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_SetPasswordRedirectsToChangePasswordGivenUserWithPassword/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#SetPasswordRedirectsToChangePasswordGivenUserWithPassword",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#SetPasswordRedirectsToChangePasswordGivenUserWithPassword",
+    "content_type": "application/octet-stream",
+    "size_bytes": 11307
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest_BasketPageHidesLineGivenItsCatalogItemWasDeleted/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#BasketPageHidesLineGivenItsCatalogItemWasDeleted",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#BasketPageHidesLineGivenItsCatalogItemWasDeleted",
+    "content_type": "application/octet-stream",
+    "size_bytes": 86663
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateTo0EmptyBasket/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo0EmptyBasket",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo0EmptyBasket",
+    "content_type": "application/octet-stream",
+    "size_bytes": 42870
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateKeepsQuantityGivenNegativeQuantity/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsQuantityGivenNegativeQuantity",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsQuantityGivenNegativeQuantity",
+    "content_type": "application/octet-stream",
+    "size_bytes": 58224
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_RejectsPostWithoutAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RejectsPostWithoutAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RejectsPostWithoutAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 11368
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_IssuesHttpOnlySecureStrictAuthCookieOnSignIn/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#IssuesHttpOnlySecureStrictAuthCookieOnSignIn",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#IssuesHttpOnlySecureStrictAuthCookieOnSignIn",
+    "content_type": "application/octet-stream",
+    "size_bytes": 10882
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet_ShowsConfirmationGivenValidCode/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet#ShowsConfirmationGivenValidCode",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet#ShowsConfirmationGivenValidCode",
+    "content_type": "application/octet-stream",
+    "size_bytes": 5076
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout_GetRedirectsToLoginIfNotAuthenticated/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout#GetRedirectsToLoginIfNotAuthenticated",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout#GetRedirectsToLoginIfNotAuthenticated",
+    "content_type": "application/octet-stream",
+    "size_bytes": 422
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateMarksInputInvalidAndEchoesValueGivenFractionalQuantity/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksInputInvalidAndEchoesValueGivenFractionalQuantity",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksInputInvalidAndEchoesValueGivenFractionalQuantity",
+    "content_type": "application/octet-stream",
+    "size_bytes": 48324
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest_ReturnsAnonymousUserInfoGivenNoSignedInUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest#ReturnsAnonymousUserInfoGivenNoSignedInUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest#ReturnsAnonymousUserInfoGivenNoSignedInUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 519
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests_RemoveLoginReportsErrorGivenLoginTheUserDoesNotHave/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginReportsErrorGivenLoginTheUserDoesNotHave",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginReportsErrorGivenLoginTheUserDoesNotHave",
+    "content_type": "application/octet-stream",
+    "size_bytes": 29196
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateToMaxQuantitySucceeds/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateToMaxQuantitySucceeds",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateToMaxQuantitySucceeds",
+    "content_type": "application/octet-stream",
+    "size_bytes": 57528
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests_EnableAuthenticatorRejectsInvalidCode/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests#EnableAuthenticatorRejectsInvalidCode",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests#EnableAuthenticatorRejectsInvalidCode",
+    "content_type": "application/octet-stream",
+    "size_bytes": 33780
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests_RemoveLoginRemovesExternalLoginGivenUserWithPassword/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginRemovesExternalLoginGivenUserWithPassword",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginRemovesExternalLoginGivenUserWithPassword",
+    "content_type": "application/octet-stream",
+    "size_bytes": 27837
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateTo50Successfully/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo50Successfully",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo50Successfully",
+    "content_type": "application/octet-stream",
+    "size_bytes": 47561
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_ReturnsPageGivenSignedInUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_ReturnsPageGivenSignedInUser",
+    "test_id": null,
+    "content_type": "application/octet-stream",
+    "size_bytes": 120104
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateKeepsQuantityAndShowsErrorGivenQuantityAboveMax/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsQuantityAndShowsErrorGivenQuantityAboveMax",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsQuantityAndShowsErrorGivenQuantityAboveMax",
+    "content_type": "application/octet-stream",
+    "size_bytes": 58228
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_AddsItemToBasketGivenCatalogItemId/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddsItemToBasketGivenCatalogItemId",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddsItemToBasketGivenCatalogItemId",
+    "content_type": "application/octet-stream",
+    "size_bytes": 37434
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest_RejectsAnonymousLogoutWithoutAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsAnonymousLogoutWithoutAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsAnonymousLogoutWithoutAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 507
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_RedirectsAnonymousUserToLogin/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_RedirectsAnonymousUserToLogin",
+    "test_id": null,
+    "content_type": "application/octet-stream",
+    "size_bytes": 4398
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest_IgnoresBasketCookieThatNamesAnotherUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#IgnoresBasketCookieThatNamesAnotherUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#IgnoresBasketCookieThatNamesAnotherUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 85963
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateMarksOnlyTheInvalidLineAndEchoesEveryPostedValue/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksOnlyTheInvalidLineAndEchoesEveryPostedValue",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksOnlyTheInvalidLineAndEchoesEveryPostedValue",
+    "content_type": "application/octet-stream",
+    "size_bytes": 101150
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_ReturnsFormWithRequestVerificationToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsFormWithRequestVerificationToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsFormWithRequestVerificationToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 10204
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest_BasketBadgeCountExcludesLineGivenItsCatalogItemWasDeleted/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#BasketBadgeCountExcludesLineGivenItsCatalogItemWasDeleted",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#BasketBadgeCountExcludesLineGivenItsCatalogItemWasDeleted",
+    "content_type": "application/octet-stream",
+    "size_bytes": 135895
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest_CheckoutRemovesDeletedItemAndRedirectsToBasketWithoutPlacingOrder/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#CheckoutRemovesDeletedItemAndRedirectsToBasketWithoutPlacingOrder",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#CheckoutRemovesDeletedItemAndRedirectsToBasketWithoutPlacingOrder",
+    "content_type": "application/octet-stream",
+    "size_bytes": 142709
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_AddingItemAlreadyAtMaxQuantityShowsMessageAndKeepsQuantity/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddingItemAlreadyAtMaxQuantityShowsMessageAndKeepsQuantity",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddingItemAlreadyAtMaxQuantityShowsMessageAndKeepsQuantity",
+    "content_type": "application/octet-stream",
+    "size_bytes": 85128
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_UpdatesPhoneNumber/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#UpdatesPhoneNumber",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#UpdatesPhoneNumber",
+    "content_type": "application/octet-stream",
+    "size_bytes": 32183
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_LabelsEachQuantityInputWithItsProductName/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#LabelsEachQuantityInputWithItsProductName",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#LabelsEachQuantityInputWithItsProductName",
+    "content_type": "application/octet-stream",
+    "size_bytes": 37434
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateKeepsFirstValueAndErrorTogetherGivenRepeatedLineId/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsFirstValueAndErrorTogetherGivenRepeatedLineId",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsFirstValueAndErrorTogetherGivenRepeatedLineId",
+    "content_type": "application/octet-stream",
+    "size_bytes": 48329
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest_EmptiesBasketAfterSuccessfulCheckout/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#EmptiesBasketAfterSuccessfulCheckout",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#EmptiesBasketAfterSuccessfulCheckout",
+    "content_type": "application/octet-stream",
+    "size_bytes": 94709
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet_ListsPlacedOrderWithWorkingDetailLink/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ListsPlacedOrderWithWorkingDetailLink",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ListsPlacedOrderWithWorkingDetailLink",
+    "content_type": "application/octet-stream",
+    "size_bytes": 106278
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_MyAccountRendersNavigationLinksToOtherManagePages/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#MyAccountRendersNavigationLinksToOtherManagePages",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#MyAccountRendersNavigationLinksToOtherManagePages",
+    "content_type": "application/octet-stream",
+    "size_bytes": 21047
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout_RedirectsToLoginIfNotAuthenticated/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout#RedirectsToLoginIfNotAuthenticated",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout#RedirectsToLoginIfNotAuthenticated",
+    "content_type": "application/octet-stream",
+    "size_bytes": 48192
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_ChangePasswordShowsErrorGivenWrongCurrentPassword/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ChangePasswordShowsErrorGivenWrongCurrentPassword",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ChangePasswordShowsErrorGivenWrongCurrentPassword",
+    "content_type": "application/octet-stream",
+    "size_bytes": 31922
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest_ReturnsOkGivenAnonymousUserWithAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#ReturnsOkGivenAnonymousUserWithAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#ReturnsOkGivenAnonymousUserWithAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 1358
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests_SendVerificationEmailShowsConfirmation/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#SendVerificationEmailShowsConfirmation",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#SendVerificationEmailShowsConfirmation",
+    "content_type": "application/octet-stream",
+    "size_bytes": 32440
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest_RejectsLogoutWithoutAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsLogoutWithoutAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsLogoutWithoutAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 12985
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_IncrementsQuantityGivenSameItemAddedTwice/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#IncrementsQuantityGivenSameItemAddedTwice",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#IncrementsQuantityGivenSameItemAddedTwice",
+    "content_type": "application/octet-stream",
+    "size_bytes": 74835
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest_SucessfullyPay/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#SucessfullyPay",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#SucessfullyPay",
+    "content_type": "application/octet-stream",
+    "size_bytes": 66674
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest_SignsOutSignedInUserGivenAntiforgeryToken/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#SignsOutSignedInUserGivenAntiforgeryToken",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#SignsOutSignedInUserGivenAntiforgeryToken",
+    "content_type": "application/octet-stream",
+    "size_bytes": 14405
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetAntiforgeryTokenEndpointTest_ReturnsUncachedTokenAndSetsAntiforgeryCookie/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetAntiforgeryTokenEndpointTest#ReturnsUncachedTokenAndSetsAntiforgeryCookie",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetAntiforgeryTokenEndpointTest#ReturnsUncachedTokenAndSetsAntiforgeryCookie",
+    "content_type": "application/octet-stream",
+    "size_bytes": 694
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateShowsSummaryErrorAndSavesNothingGivenRepeatedLineIdWithValidQuantities/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateShowsSummaryErrorAndSavesNothingGivenRepeatedLineIdWithValidQuantities",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateShowsSummaryErrorAndSavesNothingGivenRepeatedLineIdWithValidQuantities",
+    "content_type": "application/octet-stream",
+    "size_bytes": 57783
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests_EnablesAuthenticatorThenRegeneratesRecoveryCodesThenDisables2fa/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests#EnablesAuthenticatorThenRegeneratesRecoveryCodesThenDisables2fa",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests#EnablesAuthenticatorThenRegeneratesRecoveryCodesThenDisables2fa",
+    "content_type": "application/octet-stream",
+    "size_bytes": 67041
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_ReturnsSignInScreenOnGet/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsSignInScreenOnGet",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsSignInScreenOnGet",
+    "content_type": "application/octet-stream",
+    "size_bytes": 10204
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet_DetailReturnsBadRequestGivenAnotherUsersOrder/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#DetailReturnsBadRequestGivenAnotherUsersOrder",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#DetailReturnsBadRequestGivenAnotherUsersOrder",
+    "content_type": "application/octet-stream",
+    "size_bytes": 118862
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet_ReturnsBadRequestGivenUnknownOrder/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsBadRequestGivenUnknownOrder",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsBadRequestGivenUnknownOrder",
+    "content_type": "application/octet-stream",
+    "size_bytes": 11321
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest_IssuesHttpOnlySecureLaxCookieForAnonymousBasket/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#IssuesHttpOnlySecureLaxCookieForAnonymousBasket",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#IssuesHttpOnlySecureLaxCookieForAnonymousBasket",
+    "content_type": "application/octet-stream",
+    "size_bytes": 5243
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.HomePageOnGet_ReturnsHomePageWithProductListing/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.HomePageOnGet#ReturnsHomePageWithProductListing",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.HomePageOnGet#ReturnsHomePageWithProductListing",
+    "content_type": "application/octet-stream",
+    "size_bytes": 26962
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet_ShowsErrorGivenInvalidOrExpiredCode/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet#ShowsErrorGivenInvalidOrExpiredCode",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet#ShowsErrorGivenInvalidOrExpiredCode",
+    "content_type": "application/octet-stream",
+    "size_bytes": 4804
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests_ShowRecoveryCodesRedirectsWhenNoCodesWereJustGenerated/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ShowRecoveryCodesRedirectsWhenNoCodesWereJustGenerated",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ShowRecoveryCodesRedirectsWhenNoCodesWereJustGenerated",
+    "content_type": "application/octet-stream",
+    "size_bytes": 11324
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_ShowsErrorWithoutSigningInGivenInvalidCredentials/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn_ShowsErrorWithoutSigningInGivenInvalidCredentials",
+    "test_id": null,
+    "content_type": "application/octet-stream",
+    "size_bytes": 41051
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet_ReturnsOrderHistoryGivenAuthenticatedUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsOrderHistoryGivenAuthenticatedUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsOrderHistoryGivenAuthenticatedUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 17817
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest_CheckoutRedirectsToLoginGivenBasketCookieThatNamesAnotherUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#CheckoutRedirectsToLoginGivenBasketCookieThatNamesAnotherUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#CheckoutRedirectsToLoginGivenBasketCookieThatNamesAnotherUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 81142
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet_DetailReturnsRedirectGivenAnonymousUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#DetailReturnsRedirectGivenAnonymousUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#DetailReturnsRedirectGivenAnonymousUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 422
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest_OnPostUpdateShowsSummaryErrorGivenInvalidLineId/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateShowsSummaryErrorGivenInvalidLineId",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateShowsSummaryErrorGivenInvalidLineId",
+    "content_type": "application/octet-stream",
+    "size_bytes": 47789
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet_ReturnsRedirectGivenAnonymousUser/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsRedirectGivenAnonymousUser",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsRedirectGivenAnonymousUser",
+    "content_type": "application/octet-stream",
+    "size_bytes": 422
+  },
+  {
+    "file": "against/artifacts/functional/Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest_RedirectsToBasketWithoutPlacingOrderGivenEmptyBasket/evidence.jsonl",
+    "artifact_type": "evidence",
+    "test_name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#RedirectsToBasketWithoutPlacingOrderGivenEmptyBasket",
+    "test_id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#RedirectsToBasketWithoutPlacingOrderGivenEmptyBasket",
+    "content_type": "application/octet-stream",
+    "size_bytes": 60946
+  }
+]

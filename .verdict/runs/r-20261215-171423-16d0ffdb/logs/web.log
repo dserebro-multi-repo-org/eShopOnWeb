@@ -1,0 +1,636 @@
+$ dotnet build src/Web/Web.csproj
+  Determining projects to restore...
+/Users/dev/work/projects/eShopOnWeb/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item. [/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr [/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+  All projects are up-to-date for restore.
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+/Users/dev/work/projects/eShopOnWeb/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.
+  eShopWeb.AspireServiceDefaults -> /Users/dev/work/projects/eShopOnWeb/src/eShopWeb.AspireServiceDefaults/bin/Debug/net11.0/eShopWeb.AspireServiceDefaults.dll
+  BlazorShared -> /Users/dev/work/projects/eShopOnWeb/src/BlazorShared/bin/Debug/net11.0/BlazorShared.dll
+  ApplicationCore -> /Users/dev/work/projects/eShopOnWeb/src/ApplicationCore/bin/Debug/net11.0/ApplicationCore.dll
+  Infrastructure -> /Users/dev/work/projects/eShopOnWeb/src/Infrastructure/bin/Debug/net11.0/Infrastructure.dll
+  BlazorAdmin -> /Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/bin/Debug/net11.0/BlazorAdmin.dll
+  BlazorAdmin (Blazor output) -> /Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/bin/Debug/net11.0/wwwroot
+/Users/dev/work/projects/eShopOnWeb/src/Web/Extensions/WebApplicationExtensions.cs(70,13): warning ASPDEPR011: 'WebAssemblyNetDebugProxyAppBuilderExtensions.UseWebAssemblyDebugging(IApplicationBuilder)' is obsolete: 'UseWebAssemblyDebugging is obsolete and should be removed along with any inspectUri configurations. Blazor WebAssembly debugging is now launched directly by Visual Studio and Visual Studio Code.' (https://aka.ms/aspnet/deprecate/011) [/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj]
+  Web -> /Users/dev/work/projects/eShopOnWeb/src/Web/bin/Debug/net11.0/Web.dll
+
+Build succeeded.
+
+/Users/dev/work/projects/eShopOnWeb/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item. [/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr [/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+/Users/dev/work/projects/eShopOnWeb/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.
+/Users/dev/work/projects/eShopOnWeb/src/Web/Extensions/WebApplicationExtensions.cs(70,13): warning ASPDEPR011: 'WebAssemblyNetDebugProxyAppBuilderExtensions.UseWebAssemblyDebugging(IApplicationBuilder)' is obsolete: 'UseWebAssemblyDebugging is obsolete and should be removed along with any inspectUri configurations. Blazor WebAssembly debugging is now launched directly by Visual Studio and Visual Studio Code.' (https://aka.ms/aspnet/deprecate/011) [/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj]
+    15 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.77
+$ dotnet run --no-build --no-launch-profile --project src/Web/Web.csproj --urls http://localhost:55768
+info: Web[0]
+      App created...
+info: Web[0]
+      Seeding Database...
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 5 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 4 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 12 entities to in-memory store.
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '/Users/dev/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 2 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 2 entities to in-memory store.
+info: Web[0]
+      Adding Development middleware...
+info: FastEndpoints.StartupTimer[1]
+      Registered 3 endpoints in 573 milliseconds.
+info: Web[0]
+      LAUNCHING
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:55768
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /Users/dev/work/projects/eShopOnWeb/src/Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/home_page_health_check - - -
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Health checks'
+info: System.Net.Http.HttpClient.Default.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:55768/
+dbug: Polly[1]
+      Resilience pipeline executing. Source: '-standard/', Operation Key: '(null)'
+info: System.Net.Http.HttpClient.Default.ClientHandler[100]
+      Sending HTTP request GET http://localhost:55768/
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/ - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint '/Index'
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[103]
+      Route matched with {page = "/Index", area = ""}. Executing page /Index
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[105]
+      Executing handler method Microsoft.eShopWeb.Web.Pages.IndexModel.OnGet - ModelState is Valid
+info: Microsoft.eShopWeb.Web.Services.CatalogViewModelService[0]
+      GetCatalogItems called.
+info: Microsoft.eShopWeb.Web.Services.CatalogViewModelService[0]
+      GetBrands called.
+info: Microsoft.eShopWeb.Web.Services.CatalogViewModelService[0]
+      GetTypes called.
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[108]
+      Executed handler method OnGet, returned result .
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[107]
+      Executing an implicit handler method - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[109]
+      Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[104]
+      Executed page /Index in 104.6402ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint '/Index'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/ - 200 - text/html;+charset=utf-8 116.9673ms
+info: System.Net.Http.HttpClient.Default.ClientHandler[101]
+      Received HTTP response headers after 130.737ms - 200
+info: Polly[3]
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 143.3801ms
+dbug: Polly[2]
+      Resilience pipeline executed. Source: '-standard/', Operation Key: '', Result: '200', Execution Time: 151.9547ms
+info: System.Net.Http.HttpClient.Default.LogicalHandler[101]
+      End processing HTTP request after 161.0157ms - 200
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Health checks'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/home_page_health_check - 200 - text/plain 208.8811ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/home_page_health_check - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Health checks'
+info: System.Net.Http.HttpClient.Default.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:55768/
+dbug: Polly[1]
+      Resilience pipeline executing. Source: '-standard/', Operation Key: '(null)'
+info: System.Net.Http.HttpClient.Default.ClientHandler[100]
+      Sending HTTP request GET http://localhost:55768/
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/ - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint '/Index'
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[103]
+      Route matched with {page = "/Index", area = ""}. Executing page /Index
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[105]
+      Executing handler method Microsoft.eShopWeb.Web.Pages.IndexModel.OnGet - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[108]
+      Executed handler method OnGet, returned result .
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[107]
+      Executing an implicit handler method - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[109]
+      Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[104]
+      Executed page /Index in 14.8537ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint '/Index'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/ - 200 - text/html;+charset=utf-8 15.3962ms
+info: System.Net.Http.HttpClient.Default.ClientHandler[101]
+      Received HTTP response headers after 16.2927ms - 200
+info: Polly[3]
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 16.5168ms
+dbug: Polly[2]
+      Resilience pipeline executed. Source: '-standard/', Operation Key: '', Result: '200', Execution Time: 16.6638ms
+info: System.Net.Http.HttpClient.Default.LogicalHandler[101]
+      End processing HTTP request after 16.7614ms - 200
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Health checks'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/home_page_health_check - 200 - text/plain 19.8971ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/home_page_health_check - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Health checks'
+info: System.Net.Http.HttpClient.Default.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:55768/
+dbug: Polly[1]
+      Resilience pipeline executing. Source: '-standard/', Operation Key: '(null)'
+info: System.Net.Http.HttpClient.Default.ClientHandler[100]
+      Sending HTTP request GET http://localhost:55768/
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/ - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint '/Index'
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[103]
+      Route matched with {page = "/Index", area = ""}. Executing page /Index
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[105]
+      Executing handler method Microsoft.eShopWeb.Web.Pages.IndexModel.OnGet - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[108]
+      Executed handler method OnGet, returned result .
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[107]
+      Executing an implicit handler method - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[109]
+      Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[104]
+      Executed page /Index in 11.8569ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint '/Index'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/ - 200 - text/html;+charset=utf-8 12.0668ms
+info: System.Net.Http.HttpClient.Default.ClientHandler[101]
+      Received HTTP response headers after 12.3229ms - 200
+info: Polly[3]
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 12.422ms
+dbug: Polly[2]
+      Resilience pipeline executed. Source: '-standard/', Operation Key: '', Result: '200', Execution Time: 12.4771ms
+info: System.Net.Http.HttpClient.Default.LogicalHandler[101]
+      End processing HTTP request after 12.5317ms - 200
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Health checks'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/home_page_health_check - 200 - text/plain 13.1022ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/ - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/ - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint '/Index'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint '/Index'
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[103]
+      Route matched with {page = "/Index", area = ""}. Executing page /Index
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[103]
+      Route matched with {page = "/Index", area = ""}. Executing page /Index
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[105]
+      Executing handler method Microsoft.eShopWeb.Web.Pages.IndexModel.OnGet - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[105]
+      Executing handler method Microsoft.eShopWeb.Web.Pages.IndexModel.OnGet - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[108]
+      Executed handler method OnGet, returned result .
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[108]
+      Executed handler method OnGet, returned result .
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[107]
+      Executing an implicit handler method - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[107]
+      Executing an implicit handler method - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[109]
+      Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[109]
+      Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[104]
+      Executed page /Index in 7.3883ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint '/Index'
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[104]
+      Executed page /Index in 7.4471ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint '/Index'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/ - 200 - text/html;+charset=utf-8 7.7268ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/ - 200 - text/html;+charset=utf-8 7.7338ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/lib/bootstrap/dist/css/bootstrap.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/lib/bootstrap/dist/css/bootstrap.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/app.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/app.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/app.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/app.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/shared/components/header/header.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/shared/components/header/header.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/shared/components/identity/identity.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/shared/components/identity/identity.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/shared/components/pager/pager.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/shared/components/pager/pager.css - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/app.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/app.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/shared/components/identity/identity.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/shared/components/identity/identity.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/lib/bootstrap/dist/css/bootstrap.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/app.component.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/app.component.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/shared/components/header/header.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/shared/components/header/header.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/shared/components/pager/pager.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/shared/components/pager/pager.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/shared/components/identity/identity.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/shared/components/identity/identity.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/app.component.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/app.component.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/shared/components/header/header.css - 200 318 text/css 2.8155ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/shared/components/identity/identity.css - 200 877 text/css 2.7636ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/shared/components/identity/identity.css - 200 877 text/css 2.6780ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/app.component.css - 200 405 text/css 3.4594ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/shared/components/header/header.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/shared/components/header/header.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/app.component.css - 200 405 text/css 2.9851ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/shared/components/header/header.css - 200 318 text/css 2.9948ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/shared/components/pager/pager.css - 200 513 text/css 2.5169ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/shared/components/pager/pager.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/shared/components/pager/pager.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/lib/bootstrap/dist/css/bootstrap.css - 200 145933 text/css 3.6869ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/shared/components/pager/pager.css - 200 513 text/css 2.4755ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/app.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/app.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/app.css - 200 1638 text/css 3.2595ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/app.css - 200 1638 text/css 3.7330ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/basket/basket-status/basket-status.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/basket/basket.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/basket/basket.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/basket/basket-status/basket-status.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/orders/orders.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/catalog/catalog.component.css - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/basket/basket-status/basket-status.component.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/basket/basket-status/basket-status.component.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/catalog/catalog.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/basket/basket-status/basket-status.component.css - 200 1028 text/css 0.3496ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/basket/basket-status/basket-status.component.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/basket/basket-status/basket-status.component.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/brand.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/brand.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/basket/basket.component.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/basket/basket.component.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/css/orders/orders.component.css - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/basket/basket.component.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/basket/basket.component.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/basket/basket.component.css - 200 1348 text/css 0.4486ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/basket/basket.component.css - 200 1348 text/css 0.7283ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/basket/basket-status/basket-status.component.css - 200 1028 text/css 0.7293ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/cart.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/catalog/catalog.component.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/catalog/catalog.component.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/orders/orders.component.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/orders/orders.component.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/catalog/catalog.component.css - 200 2519 text/css 0.5781ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/lib/jquery/jquery.js - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/orders/orders.component.css - 200 1365 text/css 0.4832ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/cart.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/catalog/catalog.component.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/catalog/catalog.component.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/catalog/catalog.component.css - 200 2519 text/css 0.6778ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/main_banner_text.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/lib/bootstrap/dist/css/bootstrap.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/lib/bootstrap/dist/css/bootstrap.css - 200 145933 text/css 5.5402ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/brand.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/brand.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/cart.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/cart.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/cart.png - 200 1532 image/png 0.9452ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/brand.png - 200 3535 image/png 0.9346ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/brand.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/brand.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/brand.png - 200 3535 image/png 0.9697ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/cart.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/cart.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/cart.png - 200 1532 image/png 0.5188ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/lib/jquery/jquery.js - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/orders/orders.component.css'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/css/orders/orders.component.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/css/orders/orders.component.css - 200 1365 text/css 1.5085ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/5.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/main_banner_text.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/main_banner_text.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/arrow-right.svg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/main_banner_text.png - 200 7034 image/png 0.9260ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/arrow-right.svg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/main_banner_text.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/lib/bootstrap/dist/js/bootstrap.js - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/lib/bootstrap/dist/js/bootstrap.js - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/5.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/main_banner_text.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/main_banner_text.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/arrow-right.svg'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/arrow-right.svg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/arrow-right.svg'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/arrow-right.svg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/arrow-right.svg - 200 538 image/svg+xml 1.0321ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/arrow-right.svg - 200 538 image/svg+xml 0.9947ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/4.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/main_banner_text.png - 200 7034 image/png 0.9942ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/js/site.js?v=Ynfdc1vuMNOWZfqTj4N3SPcebazoGXiIPgtfE-b2TO4 - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/js/site.js?v=Ynfdc1vuMNOWZfqTj4N3SPcebazoGXiIPgtfE-b2TO4 - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/4.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/3.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/js/site.js'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/js/site.js'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/js/site.js?v=Ynfdc1vuMNOWZfqTj4N3SPcebazoGXiIPgtfE-b2TO4 - 200 34 text/javascript 1.8017ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/5.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/5.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/3.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/5.png - 200 193666 image/png 2.1730ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/6.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/lib/jquery/jquery.js'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/lib/jquery/jquery.js'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/lib/jquery/jquery.js - 200 293671 text/javascript 4.1621ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/2.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/1.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.js'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/lib/bootstrap/dist/js/bootstrap.js'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/lib/bootstrap/dist/js/bootstrap.js - 200 75484 text/javascript 3.3851ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/2.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/4.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/4.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/4.png - 200 136812 image/png 2.6878ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/5.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/5.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.js'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/lib/bootstrap/dist/js/bootstrap.js'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/lib/jquery/jquery.js'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/lib/jquery/jquery.js'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/lib/bootstrap/dist/js/bootstrap.js - 200 75484 text/javascript 4.1622ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/lib/jquery/jquery.js - 200 293671 text/javascript 5.2257ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/6.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/6.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/6.png - 200 172114 image/png 1.5267ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/5.png - 200 193666 image/png 4.2773ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/1.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/4.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/4.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/4.png - 200 136812 image/png 3.5303ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/2.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/2.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/2.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/2.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/3.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/3.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/js/site.js'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/js/site.js'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/2.png - 200 29667 image/png 1.4912ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/js/site.js?v=Ynfdc1vuMNOWZfqTj4N3SPcebazoGXiIPgtfE-b2TO4 - 200 34 text/javascript 4.1798ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/3.png - 200 161539 image/png 3.1053ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/2.png - 200 29667 image/png 1.9214ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/9.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/8.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/7.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/1.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/1.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/1.png - 200 140894 image/png 2.0392ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/7.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/8.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/6.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/1.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/1.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/1.png - 200 140894 image/png 1.3997ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/3.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/3.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/9.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/3.png - 200 161539 image/png 3.3428ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/10.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/products/10.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/6.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/6.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/6.png - 200 172114 image/png 0.4805ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/9.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/9.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/9.png - 200 29085 image/png 0.5077ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/9.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/9.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/8.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/8.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/8.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/8.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/8.png - 200 161269 image/png 0.8490ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/8.png - 200 161269 image/png 1.0014ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/9.png - 200 29085 image/png 1.0068ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/7.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/7.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/7.png - 200 169275 image/png 1.1380ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/7.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/7.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/7.png - 200 169275 image/png 1.0857ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/10.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/10.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/10.png - 200 193658 image/png 1.1681ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/10.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/products/10.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/products/10.png - 200 193658 image/png 1.1706ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/main_banner.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/main_banner.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/arrow-down.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/images/arrow-down.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/arrow-down.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/arrow-down.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/arrow-down.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/arrow-down.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/arrow-down.png - 200 1015 image/png 0.5009ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/arrow-down.png - 200 1015 image/png 0.5465ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/main_banner.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/main_banner.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/main_banner.png'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/images/main_banner.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/main_banner.png - 200 689540 image/png 2.1569ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/images/main_banner.png - 200 689540 image/png 2.1535ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/fonts/Montserrat-Regular.woff - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/fonts/Montserrat-Regular.woff - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/fonts/Montserrat-Bold.woff - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:55768/fonts/Montserrat-Bold.woff - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/fonts/Montserrat-Regular.woff'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/fonts/Montserrat-Regular.woff'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/fonts/Montserrat-Bold.woff'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/fonts/Montserrat-Bold.woff'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/fonts/Montserrat-Regular.woff'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/fonts/Montserrat-Regular.woff'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/fonts/Montserrat-Regular.woff - 200 17284 application/font-woff 1.3654ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/fonts/Montserrat-Regular.woff - 200 17284 application/font-woff 1.4820ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/fonts/Montserrat-Bold.woff - 200 17348 application/font-woff 1.2993ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/fonts/Montserrat-Bold.woff'. Physical path: '/Users/dev/work/projects/eShopOnWeb/src/Web/wwwroot/fonts/Montserrat-Bold.woff'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:55768/fonts/Montserrat-Bold.woff - 200 17348 application/font-woff 1.5617ms
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...

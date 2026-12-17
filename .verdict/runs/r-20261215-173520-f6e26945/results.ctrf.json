@@ -1,0 +1,128 @@
+{
+  "reportFormat": "CTRF",
+  "specVersion": "0.0.0",
+  "results": {
+    "tool": {
+      "name": "verdict",
+      "version": "0.0.0-dev+aff7a5d26874",
+      "extra": {
+        "adapters": [
+          "dotnet"
+        ]
+      }
+    },
+    "summary": {
+      "tests": 5,
+      "passed": 3,
+      "failed": 2,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1797384921120,
+      "stop": 1797384952934
+    },
+    "tests": [
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#PlacedOrderIsChargedDiscountedTotalGivenSave10",
+        "status": "failed",
+        "duration": 1301,
+        "message": "Assert.Equal() Failure: Strings differ\n           ↓ (pos 0)\nExpected: \"7.65\"\nActual:   \"8.50\"\n           ↑ (pos 0)",
+        "trace": "at Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.PlacedOrderIsChargedDiscountedTotalGivenSave10() in /Users/dev/work/projects/eShopOnWeb/tests/FunctionalTests/Web/Pages/Basket/PromoCodeTest.cs:line 48\n--- End of stack trace from previous location ---",
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#PlacedOrderIsChargedDiscountedTotalGivenSave10",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": []
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+        "status": "passed",
+        "duration": 16,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": []
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+        "status": "passed",
+        "duration": 14,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": []
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+        "status": "passed",
+        "duration": 14,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": []
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+        "status": "failed",
+        "duration": 6405,
+        "message": "Microsoft.Playwright.PlaywrightAssertionException : Locator expected to contain text '$ 7.65'\nBut was: '\n                1\n                12/15/2026 5:35:47 PM -08:00\n                $ 8.50\n                Pending\n                \n                    Detail\n                \n            ' \nCall log:\n  - Expect \"ToContainTextAsync\" Locator(\"article.esh-orders-items\") with timeout 5000ms\n  - waiting for Locator(\"article.esh-orders-items\")\n    14 × locator resolved to <article class=\"esh-orders-items row\">…</article>\n       - unexpected value \"\n                1\n                12/15/2026 5:35:47 PM -08:00\n                $ 8.50\n                Pending\n                \n                    Detail\n                \n            \"\nAria snapshot:\n- article:\n  - text: 1 12/15/2026 5:35:47 PM -08:00 $ 8.50 Pending\n  - link \"Detail\":\n    - /url: /order/detail/1",
+        "trace": "at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, FrameExpectOptions expectOptions, Object expected, String message, String title) in /_/src/Playwright/Core/AssertionsBase.cs:line 97\n   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, ExpectedTextValue[] expectedText, Object expected, String message, String title, FrameExpectOptions options) in /_/src/Playwright/Core/AssertionsBase.cs:line 69\n   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, ExpectedTextValue textValue, Object expected, String message, String title, FrameExpectOptions options) in /_/src/Playwright/Core/AssertionsBase.cs:line 61\n   at Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests.Checkout_WithValidPromoCode_ChargesDiscountedTotal() in /Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/Playwright/PromoCodeTests.cs:line 42\n   at Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests.Checkout_WithValidPromoCode_ChargesDiscountedTotal() in /Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/Playwright/PromoCodeTests.cs:line 42\n--- End of stack trace from previous location ---",
+        "suite": "e2e",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+            "suite": "e2e",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "ui",
+            "services": [
+              "web"
+            ]
+          }
+        }
+      }
+    ],
+    "extra": {
+      "verdict": {
+        "schema": "verdict.run/v1",
+        "version": "0.0.0-dev+aff7a5d26874",
+        "run_id": "r-20261215-173520-f6e26945",
+        "outcome": "failed",
+        "commit": "a38a94a946d45785856d452ed1390a12b31a4433",
+        "branch": "promo-codes-checkout",
+        "dirty": false,
+        "source": "local",
+        "started_at": "2026-12-16T01:35:21.120Z",
+        "finished_at": "2026-12-16T01:35:52.934Z",
+        "label": "new-tests"
+      }
+    }
+  }
+}

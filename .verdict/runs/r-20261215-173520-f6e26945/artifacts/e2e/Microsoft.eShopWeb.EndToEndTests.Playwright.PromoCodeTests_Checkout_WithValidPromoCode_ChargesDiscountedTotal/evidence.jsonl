@@ -1,0 +1,5 @@
+{"v":1,"kind":"ui","step":"add the mug to the basket","files":["01-add-the-mug-to-the-basket.png"],"t":"2026-12-16T01:35:46.4657040Z","data":{"action":"click","target":"[ ADD TO BASKET ]","value":null,"url":"http://localhost:61037/Basket"}}
+{"v":1,"kind":"ui","step":"apply SAVE10","files":["02-apply-save10.png"],"t":"2026-12-16T01:35:46.6365930Z","data":{"action":"fill","target":"Promo code","value":"SAVE10","url":"http://localhost:61037/Basket"}}
+{"v":1,"kind":"ui","step":"review the order at checkout","files":["03-review-the-order-at-checkout.png"],"t":"2026-12-16T01:35:46.9432370Z","data":{"action":"see","target":"Total","value":"$ 7.65","url":"http://localhost:61037/Basket/Checkout"}}
+{"v":1,"kind":"ui","step":"pay","files":["04-pay.png"],"t":"2026-12-16T01:35:47.1167870Z","data":{"action":"click","target":"[ Pay Now ]","value":null,"url":"http://localhost:61037/Basket/Success"}}
+{"v":1,"kind":"ui","step":"open My Orders","files":["05-open-my-orders.png"],"t":"2026-12-16T01:35:47.1756480Z","data":{"action":"navigate","target":null,"value":"http://localhost:61037/order/my-orders","url":"http://localhost:61037/order/my-orders"}}

@@ -1,0 +1,4630 @@
+{
+  "reportFormat": "CTRF",
+  "specVersion": "0.0.0",
+  "results": {
+    "tool": {
+      "name": "verdict",
+      "version": "0.0.0-dev+aff7a5d26874",
+      "extra": {
+        "adapters": [
+          "dotnet"
+        ]
+      }
+    },
+    "summary": {
+      "tests": 254,
+      "passed": 252,
+      "failed": 2,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1797384982688,
+      "stop": 1797385060453
+    },
+    "tests": [
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#RejectsPostWithoutAntiforgeryToken",
+        "status": "passed",
+        "duration": 883,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#RejectsPostWithoutAntiforgeryToken",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsSignInScreenOnGet",
+        "status": "passed",
+        "duration": 80,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsSignInScreenOnGet",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#IssuesHttpOnlySecureStrictAuthCookieOnSignIn",
+        "status": "passed",
+        "duration": 86,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#IssuesHttpOnlySecureStrictAuthCookieOnSignIn",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsSuccessfulSignInOnPostWithValidCredentials",
+        "status": "passed",
+        "duration": 48,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsSuccessfulSignInOnPostWithValidCredentials",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsFormWithRequestVerificationToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ReturnsFormWithRequestVerificationToken",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#GetRequestVerificationTokenExtractsTokenFromHiddenInput",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#GetRequestVerificationTokenExtractsTokenFromHiddenInput",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ShowsErrorWithoutSigningInGivenInvalidCredentials(email: \"nobody@eshop.test\", password: \"Pass@word1\")",
+        "status": "passed",
+        "duration": 3,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ShowsErrorWithoutSigningInGivenInvalidCredentials(email: \"nobody@eshop.test\", password: \"Pass@word1\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ShowsErrorWithoutSigningInGivenInvalidCredentials(email: \"demouser@eshop.test\", password: \"not-the-password\")",
+        "status": "passed",
+        "duration": 38,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#ShowsErrorWithoutSigningInGivenInvalidCredentials(email: \"demouser@eshop.test\", password: \"not-the-password\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#IssuesStrictAntiforgeryCookieOnSignInPage",
+        "status": "passed",
+        "duration": 2,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.AccountSignIn#IssuesStrictAntiforgeryCookieOnSignInPage",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsLogoutWithInvalidAntiforgeryToken",
+        "status": "passed",
+        "duration": 72,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsLogoutWithInvalidAntiforgeryToken",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#ReturnsOkGivenAnonymousUserWithAntiforgeryToken",
+        "status": "passed",
+        "duration": 3,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#ReturnsOkGivenAnonymousUserWithAntiforgeryToken",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsLogoutWithoutAntiforgeryToken",
+        "status": "passed",
+        "duration": 41,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsLogoutWithoutAntiforgeryToken",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#SignsOutSignedInUserGivenAntiforgeryToken",
+        "status": "passed",
+        "duration": 40,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#SignsOutSignedInUserGivenAntiforgeryToken",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsAnonymousLogoutWithoutAntiforgeryToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsAnonymousLogoutWithoutAntiforgeryToken",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RevokesAuthCookieSoReplayingItIsAnonymous",
+        "status": "passed",
+        "duration": 39,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RevokesAuthCookieSoReplayingItIsAnonymous",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsTokenIssuedBeforeSignIn",
+        "status": "passed",
+        "duration": 39,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.LogoutEndpointTest#RejectsTokenIssuedBeforeSignIn",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#BasketBadgeCountExcludesLineGivenItsCatalogItemWasDeleted",
+        "status": "passed",
+        "duration": 156,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#BasketBadgeCountExcludesLineGivenItsCatalogItemWasDeleted",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#BasketPageHidesLineGivenItsCatalogItemWasDeleted",
+        "status": "passed",
+        "duration": 28,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#BasketPageHidesLineGivenItsCatalogItemWasDeleted",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#CheckoutRemovesDeletedItemAndRedirectsToBasketWithoutPlacingOrder",
+        "status": "passed",
+        "duration": 157,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#CheckoutRemovesDeletedItemAndRedirectsToBasketWithoutPlacingOrder",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#CheckoutSucceedsAfterDeletedItemWasRemoved",
+        "status": "passed",
+        "duration": 139,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.DeletedCatalogItemTest#CheckoutSucceedsAfterDeletedItemWasRemoved",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#PlacedOrderIsChargedDiscountedTotalGivenSave10",
+        "status": "failed",
+        "duration": 117,
+        "message": "Assert.Equal() Failure: Strings differ\n           ↓ (pos 0)\nExpected: \"7.65\"\nActual:   \"8.50\"\n           ↑ (pos 0)",
+        "trace": "at Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.PlacedOrderIsChargedDiscountedTotalGivenSave10() in /Users/dev/work/projects/eShopOnWeb/tests/FunctionalTests/Web/Pages/Basket/PromoCodeTest.cs:line 48\n--- End of stack trace from previous location ---",
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#PlacedOrderIsChargedDiscountedTotalGivenSave10",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "target_only"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+        "status": "passed",
+        "duration": 13,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "target_only"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+        "status": "passed",
+        "duration": 13,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "target_only"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+        "status": "passed",
+        "duration": 11,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "target_only"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest#ReturnsClaimsAndTokenGivenSignedInUser",
+        "status": "passed",
+        "duration": 39,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest#ReturnsClaimsAndTokenGivenSignedInUser",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest#ReturnsAnonymousUserInfoGivenNoSignedInUser",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetCurrentUserEndpointTest#ReturnsAnonymousUserInfoGivenNoSignedInUser",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#CheckoutRedirectsToLoginGivenBasketCookieThatNamesAnotherUser",
+        "status": "passed",
+        "duration": 97,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#CheckoutRedirectsToLoginGivenBasketCookieThatNamesAnotherUser",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#IgnoresBasketCookieThatNamesAnotherUser",
+        "status": "passed",
+        "duration": 95,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#IgnoresBasketCookieThatNamesAnotherUser",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#IssuesHttpOnlySecureLaxCookieForAnonymousBasket",
+        "status": "passed",
+        "duration": 1,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketCookieTest#IssuesHttpOnlySecureLaxCookieForAnonymousBasket",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout#GetRedirectsToLoginIfNotAuthenticated",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout#GetRedirectsToLoginIfNotAuthenticated",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout#RedirectsToLoginIfNotAuthenticated",
+        "status": "passed",
+        "duration": 15,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.BasketPageCheckout#RedirectsToLoginIfNotAuthenticated",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests#EnableAuthenticatorRejectsInvalidCode",
+        "status": "passed",
+        "duration": 118,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests#EnableAuthenticatorRejectsInvalidCode",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests#EnablesAuthenticatorThenRegeneratesRecoveryCodesThenDisables2fa",
+        "status": "passed",
+        "duration": 115,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.TwoFactorAuthenticationFlowTests#EnablesAuthenticatorThenRegeneratesRecoveryCodesThenDisables2fa",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#RedirectsToBasketWithoutPlacingOrderGivenEmptyBasket",
+        "status": "passed",
+        "duration": 87,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#RedirectsToBasketWithoutPlacingOrderGivenEmptyBasket",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#EmptiesBasketAfterSuccessfulCheckout",
+        "status": "passed",
+        "duration": 111,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#EmptiesBasketAfterSuccessfulCheckout",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#SucessfullyPay",
+        "status": "passed",
+        "duration": 59,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#SucessfullyPay",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet#ShowsErrorGivenInvalidOrExpiredCode",
+        "status": "passed",
+        "duration": 44,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet#ShowsErrorGivenInvalidOrExpiredCode",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet#ShowsConfirmationGivenValidCode",
+        "status": "passed",
+        "duration": 39,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Account.ConfirmEmailOnGet#ShowsConfirmationGivenValidCode",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.HomePageOnGet#ReturnsHomePageWithProductListing",
+        "status": "passed",
+        "duration": 9,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.HomePageOnGet#ReturnsHomePageWithProductListing",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginRefusesToRemoveOnlySignInMethod",
+        "status": "passed",
+        "duration": 108,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginRefusesToRemoveOnlySignInMethod",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#SetPasswordAddsPasswordForUserWithoutOne",
+        "status": "passed",
+        "duration": 152,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#SetPasswordAddsPasswordForUserWithoutOne",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#ChangingEmailLogsTheChangeWithoutTheAddress",
+        "status": "passed",
+        "duration": 91,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#ChangingEmailLogsTheChangeWithoutTheAddress",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginRemovesExternalLoginGivenUserWithPassword",
+        "status": "passed",
+        "duration": 87,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginRemovesExternalLoginGivenUserWithPassword",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#SendVerificationEmailShowsConfirmation",
+        "status": "passed",
+        "duration": 83,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#SendVerificationEmailShowsConfirmation",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginReportsErrorGivenLoginTheUserDoesNotHave",
+        "status": "passed",
+        "duration": 81,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.AccountManagementFlowTests#RemoveLoginReportsErrorGivenLoginTheUserDoesNotHave",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsOrderHistoryGivenAuthenticatedUser",
+        "status": "passed",
+        "duration": 42,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsOrderHistoryGivenAuthenticatedUser",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsRedirectGivenAnonymousUser",
+        "status": "passed",
+        "duration": 1,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsRedirectGivenAnonymousUser",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#DetailReturnsRedirectGivenAnonymousUser",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#DetailReturnsRedirectGivenAnonymousUser",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#DetailReturnsBadRequestGivenAnotherUsersOrder",
+        "status": "passed",
+        "duration": 163,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#DetailReturnsBadRequestGivenAnotherUsersOrder",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsBadRequestGivenUnknownOrder",
+        "status": "passed",
+        "duration": 40,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ReturnsBadRequestGivenUnknownOrder",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ListsPlacedOrderWithWorkingDetailLink",
+        "status": "passed",
+        "duration": 72,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ListsPlacedOrderWithWorkingDetailLink",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#SetPasswordRedirectsToChangePasswordGivenUserWithPassword",
+        "status": "passed",
+        "duration": 41,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#SetPasswordRedirectsToChangePasswordGivenUserWithPassword",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#UpdatesPhoneNumber",
+        "status": "passed",
+        "duration": 43,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#UpdatesPhoneNumber",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ChangePasswordShowsErrorGivenWrongCurrentPassword",
+        "status": "passed",
+        "duration": 84,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ChangePasswordShowsErrorGivenWrongCurrentPassword",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#MyAccountRendersNavigationLinksToOtherManagePages",
+        "status": "passed",
+        "duration": 41,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#MyAccountRendersNavigationLinksToOtherManagePages",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ShowRecoveryCodesRedirectsWhenNoCodesWereJustGenerated",
+        "status": "passed",
+        "duration": 37,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ShowRecoveryCodesRedirectsWhenNoCodesWereJustGenerated",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RejectsPostWithoutAntiforgeryToken",
+        "status": "passed",
+        "duration": 38,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RejectsPostWithoutAntiforgeryToken",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ReturnsPageGivenSignedInUser(url: \"/manage/change-password\", expectedText: \"Change password\")",
+        "status": "passed",
+        "duration": 40,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ReturnsPageGivenSignedInUser(url: \"/manage/change-password\", expectedText: \"Change password\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ReturnsPageGivenSignedInUser(url: \"/manage/external-logins\", expectedText: \"Manage your account\")",
+        "status": "passed",
+        "duration": 40,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ReturnsPageGivenSignedInUser(url: \"/manage/external-logins\", expectedText: \"Manage your account\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ReturnsPageGivenSignedInUser(url: \"/manage/reset-authenticator\", expectedText: \"Reset authenticator key\")",
+        "status": "passed",
+        "duration": 46,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ReturnsPageGivenSignedInUser(url: \"/manage/reset-authenticator\", expectedText: \"Reset authenticator key\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ReturnsPageGivenSignedInUser(url: \"/manage/enable-authenticator\", expectedText: \"Enable authenticator\")",
+        "status": "passed",
+        "duration": 40,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ReturnsPageGivenSignedInUser(url: \"/manage/enable-authenticator\", expectedText: \"Enable authenticator\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ReturnsPageGivenSignedInUser(url: \"/manage/two-factor-authentication\", expectedText: \"Two-factor authentication\")",
+        "status": "passed",
+        "duration": 40,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ReturnsPageGivenSignedInUser(url: \"/manage/two-factor-authentication\", expectedText: \"Two-factor authentication\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ReturnsPageGivenSignedInUser(url: \"/manage/my-account\", expectedText: \"Profile\")",
+        "status": "passed",
+        "duration": 38,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#ReturnsPageGivenSignedInUser(url: \"/manage/my-account\", expectedText: \"Profile\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/enable-authenticator\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/enable-authenticator\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/show-recovery-codes\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/show-recovery-codes\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/two-factor-authentication\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/two-factor-authentication\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/reset-authenticator\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/reset-authenticator\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/change-password\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/change-password\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/generate-recovery-codes\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/generate-recovery-codes\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/external-logins\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/external-logins\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/my-account\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/my-account\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/set-password\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/set-password\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/disable-2fa\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Manage.ManagePagesTests#RedirectsAnonymousUserToLogin(url: \"/manage/disable-2fa\")",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetAntiforgeryTokenEndpointTest#ReturnsUncachedTokenAndSetsAntiforgeryCookie",
+        "status": "passed",
+        "duration": 1,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Endpoints.UserEndpoints.GetAntiforgeryTokenEndpointTest#ReturnsUncachedTokenAndSetsAntiforgeryCookie",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksInputInvalidAndEchoesValueGivenFractionalQuantity",
+        "status": "passed",
+        "duration": 16,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksInputInvalidAndEchoesValueGivenFractionalQuantity",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo0EmptyBasket",
+        "status": "passed",
+        "duration": 15,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo0EmptyBasket",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#IncrementsQuantityGivenSameItemAddedTwice",
+        "status": "passed",
+        "duration": 25,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#IncrementsQuantityGivenSameItemAddedTwice",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddsItemToBasketGivenCatalogItemId",
+        "status": "passed",
+        "duration": 10,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddsItemToBasketGivenCatalogItemId",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateLeavesAnotherBasketUntouchedGivenItsItemId",
+        "status": "passed",
+        "duration": 24,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateLeavesAnotherBasketUntouchedGivenItsItemId",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo50Successfully",
+        "status": "passed",
+        "duration": 11,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo50Successfully",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsQuantityAndShowsErrorGivenQuantityAboveMax",
+        "status": "passed",
+        "duration": 16,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsQuantityAndShowsErrorGivenQuantityAboveMax",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#RedirectsHomeWithoutAddingGivenUnknownCatalogItemId",
+        "status": "passed",
+        "duration": 18,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#RedirectsHomeWithoutAddingGivenUnknownCatalogItemId",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksInputInvalidAndEchoesValueGivenQuantityAboveMax",
+        "status": "passed",
+        "duration": 12,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksInputInvalidAndEchoesValueGivenQuantityAboveMax",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateShowsSummaryErrorAndSavesNothingGivenRepeatedLineIdWithValidQuantities",
+        "status": "passed",
+        "duration": 13,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateShowsSummaryErrorAndSavesNothingGivenRepeatedLineIdWithValidQuantities",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsQuantityGivenNegativeQuantity",
+        "status": "passed",
+        "duration": 14,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsQuantityGivenNegativeQuantity",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksOnlyTheInvalidLineAndEchoesEveryPostedValue",
+        "status": "passed",
+        "duration": 30,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateMarksOnlyTheInvalidLineAndEchoesEveryPostedValue",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddingItemAlreadyAtMaxQuantityShowsMessageAndKeepsQuantity",
+        "status": "passed",
+        "duration": 23,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#AddingItemAlreadyAtMaxQuantityShowsMessageAndKeepsQuantity",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateShowsSummaryErrorGivenInvalidLineId",
+        "status": "passed",
+        "duration": 14,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateShowsSummaryErrorGivenInvalidLineId",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsFirstValueAndErrorTogetherGivenRepeatedLineId",
+        "status": "passed",
+        "duration": 14,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateKeepsFirstValueAndErrorTogetherGivenRepeatedLineId",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateToMaxQuantitySucceeds",
+        "status": "passed",
+        "duration": 15,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateToMaxQuantitySucceeds",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#LabelsEachQuantityInputWithItsProductName",
+        "status": "passed",
+        "duration": 11,
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#LabelsEachQuantityInputWithItsProductName",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+        "status": "passed",
+        "duration": 784,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#ReturnsSuccessGivenValidNewItemAndAdminUserToken",
+        "status": "passed",
+        "duration": 77,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#ReturnsSuccessGivenValidNewItemAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#ReturnsConflictForDuplicateUserName",
+        "status": "passed",
+        "duration": 4,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#ReturnsConflictForDuplicateUserName",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#ReturnsBadRequestForMissingUserName",
+        "status": "passed",
+        "duration": 3,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#ReturnsBadRequestForMissingUserName",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#ReturnsUnauthorizedGivenNoToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#ReturnsUnauthorizedGivenNoToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#IgnoresConfirmationAndTwoFactorFlagsInRequest",
+        "status": "passed",
+        "duration": 48,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#IgnoresConfirmationAndTwoFactorFlagsInRequest",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#PersistsEditableFieldsGivenAdminUserToken",
+        "status": "passed",
+        "duration": 43,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#PersistsEditableFieldsGivenAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#StoresEmptyPhoneNumberAsNull",
+        "status": "passed",
+        "duration": 42,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#StoresEmptyPhoneNumberAsNull",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#StoresEmptyEmailAsNull",
+        "status": "passed",
+        "duration": 42,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#StoresEmptyEmailAsNull",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#ReturnsBadRequestGivenUserNameIdentityRejects",
+        "status": "passed",
+        "duration": 5,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.CreateUserEndpointTest#ReturnsBadRequestGivenUserNameIdentityRejects",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.DeleteUserEndpointTest#ReturnsNotFoundGivenInvalidIdAndAdminUserToken",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.DeleteUserEndpointTest#ReturnsNotFoundGivenInvalidIdAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.DeleteUserEndpointTest#ReturnsForbiddenGivenProductManagerToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.DeleteUserEndpointTest#ReturnsForbiddenGivenProductManagerToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.DeleteUserEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.DeleteUserEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.DeleteUserEndpointTest#ReturnsBadRequestTryingToDeleteAdminUser",
+        "status": "passed",
+        "duration": 3,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.DeleteUserEndpointTest#ReturnsBadRequestTryingToDeleteAdminUser",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.DeleteUserEndpointTest#DeletesUserGivenAdminUserToken",
+        "status": "passed",
+        "duration": 7,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.DeleteUserEndpointTest#DeletesUserGivenAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsUnauthorizedGivenNoToken",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsUnauthorizedGivenNoToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsForbiddenGivenProductManagerUserToken",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsForbiddenGivenProductManagerUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsNotFoundGivenNonExistentUserIdAndAdminUserToken",
+        "status": "passed",
+        "duration": 13,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsNotFoundGivenNonExistentUserIdAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsBadRequestGivenDefaultAdminUser",
+        "status": "passed",
+        "duration": 18,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsBadRequestGivenDefaultAdminUser",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#AddsAndRemovesRolesGivenValidUserAndAdminUserToken",
+        "status": "passed",
+        "duration": 48,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#AddsAndRemovesRolesGivenValidUserAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsBadRequestGivenUnknownRoleAndLeavesRolesUnchanged",
+        "status": "passed",
+        "duration": 42,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsBadRequestGivenUnknownRoleAndLeavesRolesUnchanged",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsBadRequestGivenRoleAlreadyAssigned",
+        "status": "passed",
+        "duration": 43,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsBadRequestGivenRoleAlreadyAssigned",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsBadRequestGivenRemovingUnassignedRoleAndDoesNotApplyAdd",
+        "status": "passed",
+        "duration": 42,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsBadRequestGivenRemovingUnassignedRoleAndDoesNotApplyAdd",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsBadRequestGivenSameRoleToAddAndRemove",
+        "status": "passed",
+        "duration": 42,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.SaveRolesForUserEndpointTest#ReturnsBadRequestGivenSameRoleToAddAndRemove",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsUnauthorizedGivenNoToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsUnauthorizedGivenNoToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsForbiddenGivenProductManagerUserToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsForbiddenGivenProductManagerUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsNotFoundGivenNonExistentUserIdAndAdminUserToken",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsNotFoundGivenNonExistentUserIdAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsUpdatedUserGivenValidUserAndAdminUserToken",
+        "status": "passed",
+        "duration": 42,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsUpdatedUserGivenValidUserAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#DoesNotExposeSensitiveIdentityFieldsGivenValidUserAndAdminUserToken",
+        "status": "passed",
+        "duration": 42,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#DoesNotExposeSensitiveIdentityFieldsGivenValidUserAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsBadRequestGivenDefaultAdminUserAndLeavesItUnchanged",
+        "status": "passed",
+        "duration": 3,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsBadRequestGivenDefaultAdminUserAndLeavesItUnchanged",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#IgnoresConfirmationFlagsInRequest",
+        "status": "passed",
+        "duration": 42,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#IgnoresConfirmationFlagsInRequest",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#KeepsEmailConfirmedGivenUnchangedEmail",
+        "status": "passed",
+        "duration": 42,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#KeepsEmailConfirmedGivenUnchangedEmail",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ResetsEmailConfirmedGivenChangedEmail",
+        "status": "passed",
+        "duration": 44,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ResetsEmailConfirmedGivenChangedEmail",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#RotatesSecurityStampGivenUserNameChange",
+        "status": "passed",
+        "duration": 53,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#RotatesSecurityStampGivenUserNameChange",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#RotatesSecurityStampGivenLockoutChangeOnly",
+        "status": "passed",
+        "duration": 43,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#RotatesSecurityStampGivenLockoutChangeOnly",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#KeepsSecurityStampGivenNoChangesAndEmptyPhoneNumber",
+        "status": "passed",
+        "duration": 46,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#KeepsSecurityStampGivenNoChangesAndEmptyPhoneNumber",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#KeepsSecurityStampGivenNoChangesAndEmptyEmail",
+        "status": "passed",
+        "duration": 43,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#KeepsSecurityStampGivenNoChangesAndEmptyEmail",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#StoresClearedEmailAsNull",
+        "status": "passed",
+        "duration": 42,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#StoresClearedEmailAsNull",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsBadRequestGivenDuplicateUserName",
+        "status": "passed",
+        "duration": 86,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsBadRequestGivenDuplicateUserName",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#UpdatesLockoutEndGivenNormalUser",
+        "status": "passed",
+        "duration": 42,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#UpdatesLockoutEndGivenNormalUser",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#PersistsChangesGivenValidChangesAndAdminUserToken",
+        "status": "passed",
+        "duration": 42,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#PersistsChangesGivenValidChangesAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsNotFoundForNullRequest",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsNotFoundForNullRequest",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsNotFoundForNullUserInRequest",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UpdateUserEndpointTest#ReturnsNotFoundForNullUserInRequest",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UserGetByIdEndpointTest#ReturnsItemGivenValidId",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UserGetByIdEndpointTest#ReturnsItemGivenValidId",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UserGetByIdEndpointTest#ReturnsNotFoundGivenInvalidId",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UserGetByIdEndpointTest#ReturnsNotFoundGivenInvalidId",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UserGetByUserNameEndpointTest#ReturnsItemGivenValidName (\"admin@eshop.test\")",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UserGetByUserNameEndpointTest#ReturnsItemGivenValidName (\"admin@eshop.test\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UserGetByUserNameEndpointTest#ReturnsItemGivenValidName (\"productmgr@eshop.test\")",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UserGetByUserNameEndpointTest#ReturnsItemGivenValidName (\"productmgr@eshop.test\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UserGetByUserNameEndpointTest#ReturnsItemGivenValidName (\"demouser@eshop.test\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UserGetByUserNameEndpointTest#ReturnsItemGivenValidName (\"demouser@eshop.test\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UserGetByUserNameEndpointTest#ReturnsNotFoundGivenInvalidName",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UserGetByUserNameEndpointTest#ReturnsNotFoundGivenInvalidName",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UserGetRolesByIdEndpointTest#ReturnsItemGivenValidId",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UserGetRolesByIdEndpointTest#ReturnsItemGivenValidId",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UserGetRolesByIdEndpointTest#ReturnsNotFoundGivenInvalidId",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UserGetRolesByIdEndpointTest#ReturnsNotFoundGivenInvalidId",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UserListEndpointTest#ReturnsUnauthorizedForAnonymousAccess",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UserListEndpointTest#ReturnsUnauthorizedForAnonymousAccess",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UserListEndpointTest#ReturnsForbiddenForGeneralAuthorizedAccess",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UserListEndpointTest#ReturnsForbiddenForGeneralAuthorizedAccess",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UserListEndpointTest#ReturnsForbiddenForProductManagerAccess",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UserListEndpointTest#ReturnsForbiddenForProductManagerAccess",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.UserManagementEndpoints.UserListEndpointTest#ReturnsSuccessAndRolesForAdministratorAccess",
+        "status": "passed",
+        "duration": 6,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.UserManagementEndpoints.UserListEndpointTest#ReturnsSuccessAndRolesForAdministratorAccess",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleMembershipEndpoints.DeleteUserFromRoleEndpointTest#ReturnsNotFoundGivenValidRoleIdAndInvalidUserIdAndAdminUserToken",
+        "status": "passed",
+        "duration": 7,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleMembershipEndpoints.DeleteUserFromRoleEndpointTest#ReturnsNotFoundGivenValidRoleIdAndInvalidUserIdAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleMembershipEndpoints.DeleteUserFromRoleEndpointTest#ReturnsNotFoundGivenInvalidRoleIdAndValidUserIdAndAdminUserToken",
+        "status": "passed",
+        "duration": 16,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleMembershipEndpoints.DeleteUserFromRoleEndpointTest#ReturnsNotFoundGivenInvalidRoleIdAndValidUserIdAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleMembershipEndpoints.DeleteUserFromRoleEndpointTest#ReturnsNoContentWhenDeletingUserFromRoleSuccessfully",
+        "status": "passed",
+        "duration": 5,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleMembershipEndpoints.DeleteUserFromRoleEndpointTest#ReturnsNoContentWhenDeletingUserFromRoleSuccessfully",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleMembershipEndpoints.RoleMembershipGetByNameEndpointTest#ReturnsMembersWithValidRoleName",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleMembershipEndpoints.RoleMembershipGetByNameEndpointTest#ReturnsMembersWithValidRoleName",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleMembershipEndpoints.RoleMembershipGetByNameEndpointTest#DoesNotExposeSensitiveIdentityFieldsForMembers",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleMembershipEndpoints.RoleMembershipGetByNameEndpointTest#DoesNotExposeSensitiveIdentityFieldsForMembers",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleMembershipEndpoints.RoleMembershipGetByNameEndpointTest#ReturnsEmptyListGivenInvalidName",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleMembershipEndpoints.RoleMembershipGetByNameEndpointTest#ReturnsEmptyListGivenInvalidName",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.CreateRoleEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.CreateRoleEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.CreateRoleEndpointTest#ReturnsSuccessGivenValidNewItemAndAdminUserToken",
+        "status": "passed",
+        "duration": 3,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.CreateRoleEndpointTest#ReturnsSuccessGivenValidNewItemAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.CreateRoleEndpointTest#ReturnsConflictForDuplicateRoleName",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.CreateRoleEndpointTest#ReturnsConflictForDuplicateRoleName",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.DeleteRoleEndpointTest#ReturnsNotFoundGivenInvalidIdAndAdminUserToken",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.DeleteRoleEndpointTest#ReturnsNotFoundGivenInvalidIdAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.DeleteRoleEndpointTest#ReturnsConflictWhenDeletingAnAssignedRole",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.DeleteRoleEndpointTest#ReturnsConflictWhenDeletingAnAssignedRole",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.DeleteRoleEndpointTest#DeletesUnassignedRoleGivenAdminUserToken",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.DeleteRoleEndpointTest#DeletesUnassignedRoleGivenAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.RoleGetByIdEndpointTest#ReturnsItemGivenValidId",
+        "status": "passed",
+        "duration": 3,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.RoleGetByIdEndpointTest#ReturnsItemGivenValidId",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.RoleGetByIdEndpointTest#ReturnsNotFoundGivenInvalidId",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.RoleGetByIdEndpointTest#ReturnsNotFoundGivenInvalidId",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.RoleListEndpointTest#ReturnsUnauthorizedForAnonymousAccess",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.RoleListEndpointTest#ReturnsUnauthorizedForAnonymousAccess",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.RoleListEndpointTest#ReturnsForbiddenForGeneralAuthorizedAccess",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.RoleListEndpointTest#ReturnsForbiddenForGeneralAuthorizedAccess",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.RoleListEndpointTest#ReturnsSuccessAndRolesForAdministratorAccess",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.RoleListEndpointTest#ReturnsSuccessAndRolesForAdministratorAccess",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsUnauthorizedGivenNoToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsUnauthorizedGivenNoToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsForbiddenGivenProductManagerUserToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsForbiddenGivenProductManagerUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsNotFoundGivenNonExistentIdAndAdminUserToken",
+        "status": "passed",
+        "duration": 8,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsNotFoundGivenNonExistentIdAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#RenamesRoleGivenValidIdAndAdminUserToken",
+        "status": "passed",
+        "duration": 4,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#RenamesRoleGivenValidIdAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsConflictGivenDuplicateNameAndAdminUserToken",
+        "status": "passed",
+        "duration": 3,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsConflictGivenDuplicateNameAndAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsBadRequestGivenInvalidNameAndAdminUserToken (\"\")",
+        "status": "passed",
+        "duration": 6,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsBadRequestGivenInvalidNameAndAdminUserToken (\"\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsBadRequestGivenInvalidNameAndAdminUserToken (null)",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsBadRequestGivenInvalidNameAndAdminUserToken (null)",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsBadRequestGivenInvalidNameAndAdminUserToken (\" \")",
+        "status": "passed",
+        "duration": 5,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsBadRequestGivenInvalidNameAndAdminUserToken (\" \")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsBadRequestGivenBuiltInRoleAndAdminUserToken (\"Administrators\")",
+        "status": "passed",
+        "duration": 3,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsBadRequestGivenBuiltInRoleAndAdminUserToken (\"Administrators\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsBadRequestGivenBuiltInRoleAndAdminUserToken (\"Product Managers\")",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#ReturnsBadRequestGivenBuiltInRoleAndAdminUserToken (\"Product Managers\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#AllowsKeepingSameNameGivenAdminUserToken",
+        "status": "passed",
+        "duration": 5,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.RoleManagementEndpoints.UpdateRoleEndpointTest#AllowsKeepingSameNameGivenAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.Middleware.ExceptionMiddlewareTest#UnexpectedExceptionReturns500WithoutExceptionMessage",
+        "status": "passed",
+        "duration": 3,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.Middleware.ExceptionMiddlewareTest#UnexpectedExceptionReturns500WithoutExceptionMessage",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.Middleware.ExceptionMiddlewareTest#DuplicateExceptionReturns409WithMessage",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.Middleware.ExceptionMiddlewareTest#DuplicateExceptionReturns409WithMessage",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.Middleware.ExceptionMiddlewareTest#RoleStillAssignedExceptionReturns409WithMessage",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.Middleware.ExceptionMiddlewareTest#RoleStillAssignedExceptionReturns409WithMessage",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogTypeEndpoints.CatalogTypeListEndpointTest#ReturnsAllSeededTypesWithNameMappedFromType",
+        "status": "passed",
+        "duration": 7,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogTypeEndpoints.CatalogTypeListEndpointTest#ReturnsAllSeededTypesWithNameMappedFromType",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemGetByIdEndpointTest#ReturnsItemGivenValidId",
+        "status": "passed",
+        "duration": 9,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemGetByIdEndpointTest#ReturnsItemGivenValidId",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemGetByIdEndpointTest#ReturnsNotFoundGivenInvalidId",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemGetByIdEndpointTest#ReturnsNotFoundGivenInvalidId",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsFirst10CatalogItems",
+        "status": "passed",
+        "duration": 19,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsFirst10CatalogItems",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsCorrectCatalogItemsGivenPageIndex1",
+        "status": "passed",
+        "duration": 5,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsCorrectCatalogItemsGivenPageIndex1",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#MapsEveryCatalogItemFieldTheSameAsGetById",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#MapsEveryCatalogItemFieldTheSameAsGetById",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsAllSeededItemsWhenPageSizeIsOmitted",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsAllSeededItemsWhenPageSizeIsOmitted",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsEmptyPageGivenPageIndexPastTheLastPage",
+        "status": "passed",
+        "duration": 3,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsEmptyPageGivenPageIndexPastTheLastPage",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#FiltersByBrandAndType",
+        "status": "passed",
+        "duration": 7,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#FiltersByBrandAndType",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsOkGivenMaxPageSize",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsOkGivenMaxPageSize",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageSize=0\")",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageSize=0\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageSize=-1\")",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageSize=-1\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageSize=101\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageSize=101\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageSize=1000000\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageSize=1000000\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageSize=10&pageIndex=-1\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageSize=10&pageIndex=-1\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageSize=100&pageIndex=100000000\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageSize=100&pageIndex=100000000\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageIndex=-5\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#ReturnsBadRequestGivenInvalidPaging (\"pageIndex=-5\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#SuccessFullMutipleParallelCall (\"catalog-items\")",
+        "status": "passed",
+        "duration": 18,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#SuccessFullMutipleParallelCall (\"catalog-items\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#SuccessFullMutipleParallelCall (\"catalog-brands\")",
+        "status": "passed",
+        "duration": 13,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#SuccessFullMutipleParallelCall (\"catalog-brands\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#SuccessFullMutipleParallelCall (\"catalog-types\")",
+        "status": "passed",
+        "duration": 7,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#SuccessFullMutipleParallelCall (\"catalog-types\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#SuccessFullMutipleParallelCall (\"catalog-items/1\")",
+        "status": "passed",
+        "duration": 9,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.CatalogItemListPagedEndpoint#SuccessFullMutipleParallelCall (\"catalog-items/1\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.DeleteCatalogItemEndpointTest#ReturnsSuccessGivenValidIdAndProductManagerUserToken",
+        "status": "passed",
+        "duration": 22,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.DeleteCatalogItemEndpointTest#ReturnsSuccessGivenValidIdAndProductManagerUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.DeleteCatalogItemEndpointTest#RemovesItemSoLaterGetAndDeleteReturnNotFound",
+        "status": "passed",
+        "duration": 3,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.DeleteCatalogItemEndpointTest#RemovesItemSoLaterGetAndDeleteReturnNotFound",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.DeleteCatalogItemEndpointTest#ReturnsNotFoundGivenInvalidIdAndProductManagerUserToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.DeleteCatalogItemEndpointTest#ReturnsNotFoundGivenInvalidIdAndProductManagerUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.DeleteCatalogItemEndpointTest#ReturnsUnauthorizedGivenNoToken",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.DeleteCatalogItemEndpointTest#ReturnsUnauthorizedGivenNoToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.DeleteCatalogItemEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.DeleteCatalogItemEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.DeleteCatalogItemEndpointTest#ReturnsForbiddenGivenAdminUserToken",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.DeleteCatalogItemEndpointTest#ReturnsForbiddenGivenAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsUnauthorizedGivenNoToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsUnauthorizedGivenNoToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsForbiddenGivenAdminUserToken",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsForbiddenGivenAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsNotFoundGivenNonExistentIdAndProductManagerUserToken",
+        "status": "passed",
+        "duration": 4,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsNotFoundGivenNonExistentIdAndProductManagerUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#UpdatesItemGivenValidChangesAndProductManagerUserToken",
+        "status": "passed",
+        "duration": 7,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#UpdatesItemGivenValidChangesAndProductManagerUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",\"\")",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",\"\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",null)",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",null)",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",\" \")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",\" \")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",\"this name is longer than the fifty character limit!\")",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",\"this name is longer than the fifty character limit!\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Description\",\"\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Description\",\"\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Description\",null)",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Description\",null)",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Description\",\" \")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Description\",\" \")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Price\",\"0\")",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Price\",\"0\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Price\",\"-1\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Price\",\"-1\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Price\",\"10000000000000000\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Price\",\"10000000000000000\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"CatalogBrandId\",\"0\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"CatalogBrandId\",\"0\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"CatalogTypeId\",\"0\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"CatalogTypeId\",\"0\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Id\",\"0\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Id\",\"0\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#UpdatesItemGivenNameAtMaxLength",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#UpdatesItemGivenNameAtMaxLength",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenNonExistentBrand",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenNonExistentBrand",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenNonExistentType",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogItemEndpoints.UpdateCatalogItemEndpointTest#ReturnsBadRequestGivenNonExistentType",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.CatalogBrandEndpoints.CatalogBrandListEndpointTest#ReturnsAllSeededBrandsWithNameMappedFromBrand",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.CatalogBrandEndpoints.CatalogBrandListEndpointTest#ReturnsAllSeededBrandsWithNameMappedFromBrand",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.AuthenticateEndpoint#ReturnsExpectedResultGivenCredentials (\"demouser@eshop.test\",\"Pass@word1\",True)",
+        "status": "passed",
+        "duration": 52,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.AuthenticateEndpoint#ReturnsExpectedResultGivenCredentials (\"demouser@eshop.test\",\"Pass@word1\",True)",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.AuthenticateEndpoint#ReturnsExpectedResultGivenCredentials (\"demouser@eshop.test\",\"badpassword\",False)",
+        "status": "passed",
+        "duration": 41,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.AuthenticateEndpoint#ReturnsExpectedResultGivenCredentials (\"demouser@eshop.test\",\"badpassword\",False)",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.AuthenticateEndpoint#ReturnsExpectedResultGivenCredentials (\"baduser@eshop.test\",\"badpassword\",False)",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.AuthenticateEndpoint#ReturnsExpectedResultGivenCredentials (\"baduser@eshop.test\",\"badpassword\",False)",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.AuthenticateEndpoint#UsesLowercaseUsernameInRequestAndResponseJson",
+        "status": "passed",
+        "duration": 41,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.AuthenticateEndpoint#UsesLowercaseUsernameInRequestAndResponseJson",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsForbiddenGivenNormalUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsForbiddenGivenAdminUserToken",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsForbiddenGivenAdminUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsSuccessGivenValidNewItemAndProductManagerUserToken",
+        "status": "passed",
+        "duration": 2,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsSuccessGivenValidNewItemAndProductManagerUserToken",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsConflictGivenDuplicateItemName",
+        "status": "passed",
+        "duration": 5,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsConflictGivenDuplicateItemName",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",\"\")",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",\"\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",null)",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",null)",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",\" \")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",\" \")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",\"this name is longer than the fifty character limit!\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Name\",\"this name is longer than the fifty character limit!\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Description\",\"\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Description\",\"\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Description\",null)",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Description\",null)",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Description\",\" \")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Description\",\" \")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Price\",\"0\")",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Price\",\"0\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Price\",\"-1\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Price\",\"-1\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Price\",\"10000000000000000\")",
+        "status": "passed",
+        "duration": 0,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"Price\",\"10000000000000000\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"CatalogBrandId\",\"0\")",
+        "status": "passed",
+        "duration": 3,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"CatalogBrandId\",\"0\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"CatalogTypeId\",\"0\")",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"CatalogTypeId\",\"0\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"CatalogBrandId\",\"9999\")",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"CatalogBrandId\",\"9999\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"CatalogTypeId\",\"9999\")",
+        "status": "passed",
+        "duration": 1,
+        "suite": "publicapi",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:PublicApiIntegrationTests.AuthEndpoints.CreateCatalogItemEndpointTest#ReturnsBadRequestGivenInvalidField (\"CatalogTypeId\",\"9999\")",
+            "suite": "publicapi",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": [],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+        "status": "passed",
+        "duration": 464,
+        "suite": "e2e",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.SmokeTests#HomePage_ShowsExpectedProductData",
+            "suite": "e2e",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "ui",
+            "services": [
+              "web"
+            ],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+        "status": "passed",
+        "duration": 570,
+        "suite": "e2e",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.CatalogTests#HomePage_ShowsCatalog",
+            "suite": "e2e",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "ui",
+            "services": [
+              "web"
+            ],
+            "parity": "same",
+            "origin_status": "passed"
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+        "status": "failed",
+        "duration": 6442,
+        "message": "Microsoft.Playwright.PlaywrightAssertionException : Locator expected to contain text '$ 7.65'\nBut was: '\n                1\n                12/15/2026 5:36:55 PM -08:00\n                $ 8.50\n                Pending\n                \n                    Detail\n                \n            ' \nCall log:\n  - Expect \"ToContainTextAsync\" Locator(\"article.esh-orders-items\") with timeout 5000ms\n  - waiting for Locator(\"article.esh-orders-items\")\n    14 × locator resolved to <article class=\"esh-orders-items row\">…</article>\n       - unexpected value \"\n                1\n                12/15/2026 5:36:55 PM -08:00\n                $ 8.50\n                Pending\n                \n                    Detail\n                \n            \"\nAria snapshot:\n- article:\n  - text: 1 12/15/2026 5:36:55 PM -08:00 $ 8.50 Pending\n  - link \"Detail\":\n    - /url: /order/detail/1",
+        "trace": "at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, FrameExpectOptions expectOptions, Object expected, String message, String title) in /_/src/Playwright/Core/AssertionsBase.cs:line 97\n   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, ExpectedTextValue[] expectedText, Object expected, String message, String title, FrameExpectOptions options) in /_/src/Playwright/Core/AssertionsBase.cs:line 69\n   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, ExpectedTextValue textValue, Object expected, String message, String title, FrameExpectOptions options) in /_/src/Playwright/Core/AssertionsBase.cs:line 61\n   at Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests.Checkout_WithValidPromoCode_ChargesDiscountedTotal() in /Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/Playwright/PromoCodeTests.cs:line 42\n   at Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests.Checkout_WithValidPromoCode_ChargesDiscountedTotal() in /Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/Playwright/PromoCodeTests.cs:line 42\n--- End of stack trace from previous location ---",
+        "suite": "e2e",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+            "suite": "e2e",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "ui",
+            "services": [
+              "web"
+            ],
+            "parity": "target_only"
+          }
+        }
+      }
+    ],
+    "extra": {
+      "verdict": {
+        "schema": "verdict.run/v1",
+        "version": "0.0.0-dev+aff7a5d26874",
+        "run_id": "r-20261215-173622-194ac8dd",
+        "outcome": "failed",
+        "commit": "a38a94a946d45785856d452ed1390a12b31a4433",
+        "branch": "promo-codes-checkout",
+        "dirty": false,
+        "source": "local",
+        "started_at": "2026-12-16T01:36:22.688Z",
+        "finished_at": "2026-12-16T01:37:40.453Z",
+        "label": "verify-1",
+        "against": {
+          "ref": "demo-base",
+          "outcome": "passed",
+          "parity": {
+            "same": 249,
+            "differs": 0,
+            "not_comparable": 0,
+            "origin_only": 0,
+            "target_only": 5
+          }
+        }
+      }
+    }
+  }
+}

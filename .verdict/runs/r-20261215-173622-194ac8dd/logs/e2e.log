@@ -1,0 +1,135 @@
+$ dotnet build tests/EndToEndTests/EndToEndTests.csproj && pwsh tests/EndToEndTests/bin/Debug/net11.0/playwright.ps1 install --only-shell chromium
+  Determining projects to restore...
+/Users/dev/work/projects/eShopOnWeb/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item. [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+  All projects are up-to-date for restore.
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+/Users/dev/work/projects/eShopOnWeb/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+  BlazorShared -> /Users/dev/work/projects/eShopOnWeb/src/BlazorShared/bin/Debug/net11.0/BlazorShared.dll
+  eShopWeb.AspireServiceDefaults -> /Users/dev/work/projects/eShopOnWeb/src/eShopWeb.AspireServiceDefaults/bin/Debug/net11.0/eShopWeb.AspireServiceDefaults.dll
+  ApplicationCore -> /Users/dev/work/projects/eShopOnWeb/src/ApplicationCore/bin/Debug/net11.0/ApplicationCore.dll
+  Infrastructure -> /Users/dev/work/projects/eShopOnWeb/src/Infrastructure/bin/Debug/net11.0/Infrastructure.dll
+  BlazorAdmin -> /Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/bin/Debug/net11.0/BlazorAdmin.dll
+  BlazorAdmin (Blazor output) -> /Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/bin/Debug/net11.0/wwwroot
+  Web -> /Users/dev/work/projects/eShopOnWeb/src/Web/bin/Debug/net11.0/Web.dll
+  EndToEndTests -> /Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/bin/Debug/net11.0/EndToEndTests.dll
+
+Build succeeded.
+
+/Users/dev/work/projects/eShopOnWeb/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item. [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+/Users/dev/work/projects/eShopOnWeb/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+    22 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:04.08
+$ dotnet test --project tests/EndToEndTests/EndToEndTests.csproj --filter 'FullyQualifiedName!~BasketTests.Cart_AddItem_ShowsExpectedTotal' --report-xunit-trx --results-directory /Users/dev/work/projects/eShopOnWeb/.verdict/runs/r-20261215-173622-194ac8dd/reports/e2e
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item. [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj]
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/EndToEndTests.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+/Users/dev/work/projects/eShopOnWeb/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/Users/dev/work/projects/eShopOnWeb/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+Running tests from /Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/bin/Debug/net11.0/EndToEndTests.dll (net11.0|arm64)
+failed Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests.Checkout_WithValidPromoCode_ChargesDiscountedTotal (6s 442ms)
+  from /Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/bin/Debug/net11.0/EndToEndTests.dll (net11.0|arm64)
+  Xunit.MicrosoftTestingPlatform.XunitException: Microsoft.Playwright.PlaywrightAssertionException : Locator expected to contain text '$ 7.65'
+  But was: '
+                  1
+                  12/15/2026 5:36:55 PM -08:00
+                  $ 8.50
+                  Pending
+                  
+                      Detail
+                  
+              ' 
+  Call log:
+    - Expect "ToContainTextAsync" Locator("article.esh-orders-items") with timeout 5000ms
+    - waiting for Locator("article.esh-orders-items")
+      14 × locator resolved to <article class="esh-orders-items row">…</article>
+         - unexpected value "
+                  1
+                  12/15/2026 5:36:55 PM -08:00
+                  $ 8.50
+                  Pending
+                  
+                      Detail
+                  
+              "
+  Aria snapshot:
+  - article:
+    - text: 1 12/15/2026 5:36:55 PM -08:00 $ 8.50 Pending
+    - link "Detail":
+      - /url: /order/detail/1
+    at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, FrameExpectOptions expectOptions, Object expected, String message, String title) in /_/src/Playwright/Core/AssertionsBase.cs:97
+    at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, ExpectedTextValue[] expectedText, Object expected, String message, String title, FrameExpectOptions options) in /_/src/Playwright/Core/AssertionsBase.cs:69
+    at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, ExpectedTextValue textValue, Object expected, String message, String title, FrameExpectOptions options) in /_/src/Playwright/Core/AssertionsBase.cs:61
+    at Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests.Checkout_WithValidPromoCode_ChargesDiscountedTotal() in /Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/Playwright/PromoCodeTests.cs:42
+    at Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests.Checkout_WithValidPromoCode_ChargesDiscountedTotal() in /Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/Playwright/PromoCodeTests.cs:42
+    --- End of stack trace from previous location ---
+/Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/bin/Debug/net11.0/EndToEndTests.dll (net11.0|arm64) failed with 1 error(s) [+2/x1/?0] (7s 370ms)
+Exit code: 2
+
+  In process file artifacts produced:
+    - /Users/dev/work/projects/eShopOnWeb/.verdict/runs/r-20261215-173622-194ac8dd/reports/e2e/dev_dev-mac_2026-12-16_01_36_54.242598.trx
+
+Test run summary: Failed!
+  total: 3
+  failed: 1
+  succeeded: 2
+  skipped: 0
+  duration: 7s 669ms
+Test run completed with non-success exit code: 2. At least one test failed. See: https://aka.ms/testingplatform/exitcodes

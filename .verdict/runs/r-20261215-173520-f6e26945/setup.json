@@ -1,0 +1,110 @@
+{
+  "configs": [
+    ".verdict/verdict.toml"
+  ],
+  "services": [
+    {
+      "name": "web",
+      "cwd": ".",
+      "url": "http://localhost:${PORT}",
+      "setup": "dotnet build src/Web/Web.csproj",
+      "start": "dotnet run --no-build --no-launch-profile --project src/Web/Web.csproj --urls http://localhost:${PORT}",
+      "ready": "${self.url}/home_page_health_check",
+      "dependsOn": [],
+      "env": {
+        "UseOnlyInMemoryDatabase": "true",
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  ],
+  "suites": [
+    {
+      "name": "functional",
+      "kind": "api",
+      "adapter": "dotnet",
+      "cwd": ".",
+      "cmd": "dotnet test --project tests/FunctionalTests/FunctionalTests.csproj",
+      "services": "none: the tests host the app",
+      "env": {}
+    },
+    {
+      "name": "publicapi",
+      "kind": "api",
+      "adapter": "dotnet",
+      "cwd": ".",
+      "cmd": "dotnet test --project tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj --filter 'FullyQualifiedName!~PublicApiIntegrationTests.DependencyTests'",
+      "services": "none: the tests host the app",
+      "env": {}
+    },
+    {
+      "name": "e2e",
+      "kind": "ui",
+      "adapter": "dotnet",
+      "cwd": ".",
+      "setup": "dotnet build tests/EndToEndTests/EndToEndTests.csproj && pwsh tests/EndToEndTests/bin/Debug/net11.0/playwright.ps1 install --only-shell chromium",
+      "cmd": "dotnet test --project tests/EndToEndTests/EndToEndTests.csproj --filter 'FullyQualifiedName!~BasketTests.Cart_AddItem_ShowsExpectedTotal'",
+      "services": "web",
+      "env": {
+        "E2E_BASE_URL": "${web.url}"
+      }
+    }
+  ],
+  "required": [],
+  "decisions": [
+    {
+      "file": ".verdict/verdict.toml",
+      "line": 1,
+      "text": "eShopOnWeb functional suites: in-process HTML (functional), in-process API (publicapi), Playwright against the running Web app (e2e)."
+    },
+    {
+      "file": ".verdict/verdict.toml",
+      "line": 8,
+      "text": "sqlserver: not needed, UseOnlyInMemoryDatabase=true (the seed runs at startup)"
+    },
+    {
+      "file": ".verdict/verdict.toml",
+      "line": 9,
+      "text": "publicapi service: not started, the publicapi suite hosts PublicApi in-process"
+    },
+    {
+      "file": ".verdict/verdict.toml",
+      "line": 15,
+      "text": "the basket cookie is Secure; browsers accept it from http://localhost only"
+    },
+    {
+      "file": ".verdict/verdict.toml",
+      "line": 25,
+      "text": "WebApplicationFactory hosts the app in the test process"
+    },
+    {
+      "file": ".verdict/verdict.toml",
+      "line": 28,
+      "text": "tests/PublicApiIntegrationTests/DependencyTests.cs: left out, checks assembly references, not the app"
+    },
+    {
+      "file": ".verdict/verdict.toml",
+      "line": 35,
+      "text": "WebApplicationFactory hosts PublicApi in the test process"
+    },
+    {
+      "file": ".verdict/verdict.toml",
+      "line": 38,
+      "text": "workaround: BasketTests#Cart_AddItem_ShowsExpectedTotal is a permanently skipped failure demo; verdict check picks it as its capture probe and errors"
+    },
+    {
+      "file": ".verdict/verdict.toml",
+      "line": 50,
+      "text": "tests/AppHostTests: left out, inspects the Aspire app model without starting the app"
+    },
+    {
+      "file": ".verdict/verdict.toml",
+      "line": 51,
+      "text": "tests/IntegrationTests, tests/UnitTests, tests/PublicApiUnitTests: unit and integration, run by the project's own build"
+    }
+  ],
+  "warnings": [],
+  "run": {
+    "stallMs": 300000,
+    "unresponsiveMs": 120000
+  }
+}

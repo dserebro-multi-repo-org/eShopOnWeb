@@ -1,0 +1,689 @@
+$ dotnet build src/Web/Web.csproj
+  Determining projects to restore...
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item. [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+  Restored /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorShared/BlazorShared.csproj (in 35 ms).
+  Restored /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/ApplicationCore/ApplicationCore.csproj (in 48 ms).
+  Restored /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/eShopWeb.AspireServiceDefaults/eShopWeb.AspireServiceDefaults.csproj (in 70 ms).
+  Restored /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Infrastructure/Infrastructure.csproj (in 71 ms).
+  Restored /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj (in 84 ms).
+  Restored /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj (in 174 ms).
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+  BlazorShared -> /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorShared/bin/Debug/net11.0/BlazorShared.dll
+  eShopWeb.AspireServiceDefaults -> /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/eShopWeb.AspireServiceDefaults/bin/Debug/net11.0/eShopWeb.AspireServiceDefaults.dll
+  ApplicationCore -> /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/ApplicationCore/bin/Debug/net11.0/ApplicationCore.dll
+  Infrastructure -> /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Infrastructure/bin/Debug/net11.0/Infrastructure.dll
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/Shared/RedirectToLogin.razor(10,9): warning BL0016: JS interop call 'InvokeVoidAsync' is not guarded with a try/catch block. [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/Shared/MainLayout.razor(30,39): warning BL0013: 'MainLayout' calls GetAuthenticationStateAsync on AuthenticationStateProvider without subscribing to the AuthenticationStateChanged event. This may result in using stale authentication state. [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/Pages/RolePage/Details.razor(126,9): warning BL0012: StateHasChanged is unnecessary in method 'RefreshMembers' and can be removed. [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj]
+  BlazorAdmin -> /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/bin/Debug/net11.0/BlazorAdmin.dll
+  BlazorAdmin (Blazor output) -> /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/bin/Debug/net11.0/wwwroot
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Extensions/WebApplicationExtensions.cs(70,13): warning ASPDEPR011: 'WebAssemblyNetDebugProxyAppBuilderExtensions.UseWebAssemblyDebugging(IApplicationBuilder)' is obsolete: 'UseWebAssemblyDebugging is obsolete and should be removed along with any inspectUri configurations. Blazor WebAssembly debugging is now launched directly by Visual Studio and Visual Studio Code.' (https://aka.ms/aspnet/deprecate/011) [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj]
+  Web -> /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/bin/Debug/net11.0/Web.dll
+
+Build succeeded.
+
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item. [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Infrastructure/Infrastructure.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Infrastructure/Infrastructure.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/ApplicationCore/ApplicationCore.csproj : warning NU1510: PackageReference Microsoft.Extensions.Logging.Abstractions will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1902: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj : warning NU1903: Package 'Microsoft.Extensions.Identity.Core' 11.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/Shared/RedirectToLogin.razor(10,9): warning BL0016: JS interop call 'InvokeVoidAsync' is not guarded with a try/catch block. [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/Shared/MainLayout.razor(30,39): warning BL0013: 'MainLayout' calls GetAuthenticationStateAsync on AuthenticationStateProvider without subscribing to the AuthenticationStateChanged event. This may result in using stale authentication state. [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/Pages/RolePage/Details.razor(126,9): warning BL0012: StateHasChanged is unnecessary in method 'RefreshMembers' and can be removed. [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/BlazorAdmin/BlazorAdmin.csproj]
+/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Extensions/WebApplicationExtensions.cs(70,13): warning ASPDEPR011: 'WebAssemblyNetDebugProxyAppBuilderExtensions.UseWebAssemblyDebugging(IApplicationBuilder)' is obsolete: 'UseWebAssemblyDebugging is obsolete and should be removed along with any inspectUri configurations. Blazor WebAssembly debugging is now launched directly by Visual Studio and Visual Studio Code.' (https://aka.ms/aspnet/deprecate/011) [/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/Web.csproj]
+    18 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.04
+$ dotnet run --no-build --no-launch-profile --project src/Web/Web.csproj --urls http://localhost:62194
+info: Web[0]
+      App created...
+info: Web[0]
+      Seeding Database...
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 5 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 4 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 12 entities to in-memory store.
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '/Users/dev/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 2 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 2 entities to in-memory store.
+info: Web[0]
+      Adding Development middleware...
+info: FastEndpoints.StartupTimer[1]
+      Registered 3 endpoints in 586 milliseconds.
+info: Web[0]
+      LAUNCHING
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:62194
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/home_page_health_check - - -
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Health checks'
+info: System.Net.Http.HttpClient.Default.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:62194/
+dbug: Polly[1]
+      Resilience pipeline executing. Source: '-standard/', Operation Key: '(null)'
+info: System.Net.Http.HttpClient.Default.ClientHandler[100]
+      Sending HTTP request GET http://localhost:62194/
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/ - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint '/Index'
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[103]
+      Route matched with {page = "/Index", area = ""}. Executing page /Index
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[105]
+      Executing handler method Microsoft.eShopWeb.Web.Pages.IndexModel.OnGet - ModelState is Valid
+info: Microsoft.eShopWeb.Web.Services.CatalogViewModelService[0]
+      GetCatalogItems called.
+info: Microsoft.eShopWeb.Web.Services.CatalogViewModelService[0]
+      GetBrands called.
+info: Microsoft.eShopWeb.Web.Services.CatalogViewModelService[0]
+      GetTypes called.
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[108]
+      Executed handler method OnGet, returned result .
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[107]
+      Executing an implicit handler method - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[109]
+      Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[104]
+      Executed page /Index in 115.8183ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint '/Index'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/ - 200 - text/html;+charset=utf-8 129.0456ms
+info: System.Net.Http.HttpClient.Default.ClientHandler[101]
+      Received HTTP response headers after 142.5626ms - 200
+info: Polly[3]
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 156.7046ms
+dbug: Polly[2]
+      Resilience pipeline executed. Source: '-standard/', Operation Key: '', Result: '200', Execution Time: 166.5604ms
+info: System.Net.Http.HttpClient.Default.LogicalHandler[101]
+      End processing HTTP request after 180.9607ms - 200
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Health checks'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/home_page_health_check - 200 - text/plain 224.7902ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/home_page_health_check - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Health checks'
+info: System.Net.Http.HttpClient.Default.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:62194/
+dbug: Polly[1]
+      Resilience pipeline executing. Source: '-standard/', Operation Key: '(null)'
+info: System.Net.Http.HttpClient.Default.ClientHandler[100]
+      Sending HTTP request GET http://localhost:62194/
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/ - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint '/Index'
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[103]
+      Route matched with {page = "/Index", area = ""}. Executing page /Index
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[105]
+      Executing handler method Microsoft.eShopWeb.Web.Pages.IndexModel.OnGet - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[108]
+      Executed handler method OnGet, returned result .
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[107]
+      Executing an implicit handler method - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[109]
+      Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[104]
+      Executed page /Index in 16.2487ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint '/Index'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/ - 200 - text/html;+charset=utf-8 16.7113ms
+info: System.Net.Http.HttpClient.Default.ClientHandler[101]
+      Received HTTP response headers after 17.5387ms - 200
+info: Polly[3]
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 17.7376ms
+dbug: Polly[2]
+      Resilience pipeline executed. Source: '-standard/', Operation Key: '', Result: '200', Execution Time: 17.8221ms
+info: System.Net.Http.HttpClient.Default.LogicalHandler[101]
+      End processing HTTP request after 17.9001ms - 200
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Health checks'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/home_page_health_check - 200 - text/plain 20.7416ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/home_page_health_check - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Health checks'
+info: System.Net.Http.HttpClient.Default.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:62194/
+dbug: Polly[1]
+      Resilience pipeline executing. Source: '-standard/', Operation Key: '(null)'
+info: System.Net.Http.HttpClient.Default.ClientHandler[100]
+      Sending HTTP request GET http://localhost:62194/
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/ - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint '/Index'
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[103]
+      Route matched with {page = "/Index", area = ""}. Executing page /Index
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[105]
+      Executing handler method Microsoft.eShopWeb.Web.Pages.IndexModel.OnGet - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[108]
+      Executed handler method OnGet, returned result .
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[107]
+      Executing an implicit handler method - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[109]
+      Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[104]
+      Executed page /Index in 11.8808ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint '/Index'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/ - 200 - text/html;+charset=utf-8 12.1750ms
+info: System.Net.Http.HttpClient.Default.ClientHandler[101]
+      Received HTTP response headers after 12.4815ms - 200
+info: Polly[3]
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 12.5887ms
+dbug: Polly[2]
+      Resilience pipeline executed. Source: '-standard/', Operation Key: '', Result: '200', Execution Time: 12.656ms
+info: System.Net.Http.HttpClient.Default.LogicalHandler[101]
+      End processing HTTP request after 12.7173ms - 200
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Health checks'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/home_page_health_check - 200 - text/plain 13.3607ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/home_page_health_check - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Health checks'
+info: System.Net.Http.HttpClient.Default.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:62194/
+dbug: Polly[1]
+      Resilience pipeline executing. Source: '-standard/', Operation Key: '(null)'
+info: System.Net.Http.HttpClient.Default.ClientHandler[100]
+      Sending HTTP request GET http://localhost:62194/
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/ - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint '/Index'
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[103]
+      Route matched with {page = "/Index", area = ""}. Executing page /Index
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[105]
+      Executing handler method Microsoft.eShopWeb.Web.Pages.IndexModel.OnGet - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[108]
+      Executed handler method OnGet, returned result .
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[107]
+      Executing an implicit handler method - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[109]
+      Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[104]
+      Executed page /Index in 10.1849ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint '/Index'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/ - 200 - text/html;+charset=utf-8 10.5202ms
+info: System.Net.Http.HttpClient.Default.ClientHandler[101]
+      Received HTTP response headers after 11.916ms - 200
+info: Polly[3]
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 12.0589ms
+dbug: Polly[2]
+      Resilience pipeline executed. Source: '-standard/', Operation Key: '', Result: '200', Execution Time: 12.1439ms
+info: System.Net.Http.HttpClient.Default.LogicalHandler[101]
+      End processing HTTP request after 12.2617ms - 200
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Health checks'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/home_page_health_check - 200 - text/plain 13.2409ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/ - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/ - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint '/Index'
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[103]
+      Route matched with {page = "/Index", area = ""}. Executing page /Index
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint '/Index'
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[103]
+      Route matched with {page = "/Index", area = ""}. Executing page /Index
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[105]
+      Executing handler method Microsoft.eShopWeb.Web.Pages.IndexModel.OnGet - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[108]
+      Executed handler method OnGet, returned result .
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[105]
+      Executing handler method Microsoft.eShopWeb.Web.Pages.IndexModel.OnGet - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[107]
+      Executing an implicit handler method - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[108]
+      Executed handler method OnGet, returned result .
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[109]
+      Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[107]
+      Executing an implicit handler method - ModelState is Valid
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[109]
+      Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[104]
+      Executed page /Index in 7.7682ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint '/Index'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/ - 200 - text/html;+charset=utf-8 8.1302ms
+info: Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker[104]
+      Executed page /Index in 7.9956ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint '/Index'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/ - 200 - text/html;+charset=utf-8 8.3876ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/lib/bootstrap/dist/css/bootstrap.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/app.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/app.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/lib/bootstrap/dist/css/bootstrap.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/app.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/app.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/shared/components/header/header.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/shared/components/header/header.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/shared/components/identity/identity.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/shared/components/identity/identity.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/shared/components/pager/pager.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/shared/components/pager/pager.css - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/app.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/app.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/app.component.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/app.component.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/app.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/app.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/app.css - 200 1638 text/css 3.7831ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/app.component.css - 200 405 text/css 2.6712ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/shared/components/pager/pager.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/shared/components/pager/pager.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/app.component.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/app.component.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/shared/components/header/header.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/shared/components/header/header.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/shared/components/pager/pager.css - 200 513 text/css 2.8027ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/app.component.css - 200 405 text/css 4.3739ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/shared/components/header/header.css - 200 318 text/css 3.2653ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/app.css - 200 1638 text/css 3.0677ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/basket/basket.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/orders/orders.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/basket/basket.component.css - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/basket/basket.component.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/basket/basket.component.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/basket/basket.component.css - 200 1348 text/css 0.3806ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/shared/components/identity/identity.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/shared/components/identity/identity.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/shared/components/identity/identity.css - 200 877 text/css 3.4767ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/lib/jquery/jquery.js - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/catalog/catalog.component.css - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/basket/basket.component.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/basket/basket.component.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/shared/components/pager/pager.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/shared/components/pager/pager.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/orders/orders.component.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/orders/orders.component.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/basket/basket.component.css - 200 1348 text/css 0.5539ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/shared/components/pager/pager.css - 200 513 text/css 3.4420ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/orders/orders.component.css - 200 1365 text/css 0.6713ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/lib/jquery/jquery.js - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/basket/basket-status/basket-status.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/orders/orders.component.css - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/shared/components/header/header.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/shared/components/header/header.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/shared/components/header/header.css - 200 318 text/css 4.1381ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/catalog/catalog.component.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/catalog/catalog.component.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/catalog/catalog.component.css - 200 2519 text/css 0.6077ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/orders/orders.component.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/orders/orders.component.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/shared/components/identity/identity.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/shared/components/identity/identity.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/brand.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/shared/components/identity/identity.css - 200 877 text/css 4.1922ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/orders/orders.component.css - 200 1365 text/css 0.2972ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/basket/basket-status/basket-status.component.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/basket/basket-status/basket-status.component.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/basket/basket-status/basket-status.component.css - 200 1028 text/css 0.3737ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/catalog/catalog.component.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/css/basket/basket-status/basket-status.component.css - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/catalog/catalog.component.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/catalog/catalog.component.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/catalog/catalog.component.css - 200 2519 text/css 0.2085ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/cart.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/brand.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/css/basket/basket-status/basket-status.component.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/css/basket/basket-status/basket-status.component.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/brand.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/brand.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/brand.png - 200 3535 image/png 0.7585ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/css/basket/basket-status/basket-status.component.css - 200 1028 text/css 0.8097ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/main_banner_text.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/cart.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/cart.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/cart.png - 200 1532 image/png 1.0419ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/5.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/main_banner_text.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/main_banner_text.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/main_banner_text.png - 200 7034 image/png 0.5665ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/brand.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/brand.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/5.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/arrow-right.svg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/brand.png - 200 3535 image/png 1.4195ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/cart.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/arrow-right.svg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/main_banner_text.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/cart.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/cart.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/cart.png - 200 1532 image/png 0.3611ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/main_banner_text.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/main_banner_text.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/main_banner_text.png - 200 7034 image/png 0.2540ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/arrow-right.svg'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/arrow-right.svg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/lib/bootstrap/dist/js/bootstrap.js - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/arrow-right.svg - 200 538 image/svg+xml 0.4715ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/arrow-right.svg'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/arrow-right.svg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/arrow-right.svg - 200 538 image/svg+xml 0.5210ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/4.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/5.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/5.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/5.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/5.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/5.png - 200 193666 image/png 1.4338ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/5.png - 200 193666 image/png 1.3922ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.js'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/lib/bootstrap/dist/js/bootstrap.js'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/lib/bootstrap/dist/js/bootstrap.js - 200 75484 text/javascript 1.1844ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/lib/bootstrap/dist/css/bootstrap.css'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.css'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/lib/bootstrap/dist/css/bootstrap.css'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/lib/bootstrap/dist/css/bootstrap.css - 200 145933 text/css 9.3304ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/lib/bootstrap/dist/js/bootstrap.js - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/js/site.js?v=Ynfdc1vuMNOWZfqTj4N3SPcebazoGXiIPgtfE-b2TO4 - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/lib/jquery/jquery.js'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/lib/jquery/jquery.js'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/lib/jquery/jquery.js - 200 293671 text/javascript 4.8376ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/js/site.js?v=Ynfdc1vuMNOWZfqTj4N3SPcebazoGXiIPgtfE-b2TO4 - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/1.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.js'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/lib/bootstrap/dist/js/bootstrap.js'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/lib/bootstrap/dist/css/bootstrap.css - 200 145933 text/css 9.8195ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/4.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/lib/bootstrap/dist/js/bootstrap.js - 200 75484 text/javascript 0.8096ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/2.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/3.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/3.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/2.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/6.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/js/site.js'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/js/site.js'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/js/site.js?v=Ynfdc1vuMNOWZfqTj4N3SPcebazoGXiIPgtfE-b2TO4 - 200 34 text/javascript 0.9990ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/js/site.js'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/js/site.js'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/lib/jquery/jquery.js'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/lib/jquery/jquery.js'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/js/site.js?v=Ynfdc1vuMNOWZfqTj4N3SPcebazoGXiIPgtfE-b2TO4 - 200 34 text/javascript 2.1977ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/lib/jquery/jquery.js - 200 293671 text/javascript 5.0527ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/2.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/2.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/2.png - 200 29667 image/png 1.1181ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/1.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/1.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/2.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/2.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/2.png - 200 29667 image/png 1.0891ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/1.png - 200 140894 image/png 1.4779ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/1.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/4.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/4.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/4.png - 200 136812 image/png 1.6616ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/4.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/4.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/4.png - 200 136812 image/png 3.4501ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/1.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/1.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/1.png - 200 140894 image/png 0.5548ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/6.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/7.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/8.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/7.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/3.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/3.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/3.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/3.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/3.png - 200 161539 image/png 2.3715ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/3.png - 200 161539 image/png 2.4411ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/9.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/9.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/10.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/10.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/products/8.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/6.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/6.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/9.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/9.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/9.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/9.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/6.png - 200 172114 image/png 1.9294ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/9.png - 200 29085 image/png 1.4475ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/9.png - 200 29085 image/png 1.5134ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/6.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/6.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/6.png - 200 172114 image/png 3.7940ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/8.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/8.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/7.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/7.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/8.png - 200 161269 image/png 1.5659ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/7.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/7.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/7.png - 200 169275 image/png 2.1431ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/7.png - 200 169275 image/png 2.0695ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/10.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/10.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/10.png - 200 193658 image/png 1.6852ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/8.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/8.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/8.png - 200 161269 image/png 2.3652ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/10.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/products/10.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/products/10.png - 200 193658 image/png 2.1512ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/arrow-down.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/main_banner.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/main_banner.png - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/images/arrow-down.png - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/arrow-down.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/arrow-down.png'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/arrow-down.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/arrow-down.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/arrow-down.png - 200 1015 image/png 0.4904ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/arrow-down.png - 200 1015 image/png 0.5028ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/main_banner.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/main_banner.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/main_banner.png - 200 689540 image/png 2.3831ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/main_banner.png'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/images/main_banner.png'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/images/main_banner.png - 200 689540 image/png 2.4110ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/fonts/Montserrat-Bold.woff - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/fonts/Montserrat-Bold.woff - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/fonts/Montserrat-Regular.woff - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:62194/fonts/Montserrat-Regular.woff - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/fonts/Montserrat-Bold.woff'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/fonts/Montserrat-Bold.woff'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/fonts/Montserrat-Regular.woff'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/fonts/Montserrat-Regular.woff'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/fonts/Montserrat-Regular.woff - 200 17284 application/font-woff 1.8467ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/fonts/Montserrat-Regular.woff'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/fonts/Montserrat-Regular.woff'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/fonts/Montserrat-Regular.woff - 200 17284 application/font-woff 2.0180ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/fonts/Montserrat-Bold.woff'. Physical path: '/private/var/folders/tt/rrqm3mrd2x7g_xwnjmk2fhfh0000gn/T/verdict-against-xFNgwA/src/Web/wwwroot/fonts/Montserrat-Bold.woff'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/fonts/Montserrat-Bold.woff - 200 17348 application/font-woff 2.2227ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:62194/fonts/Montserrat-Bold.woff - 200 17348 application/font-woff 2.3585ms
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...

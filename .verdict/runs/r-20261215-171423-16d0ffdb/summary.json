@@ -1,0 +1,124 @@
+{
+  "schema": "verdict.summary/v1",
+  "verdict_version": "0.0.0-dev+aff7a5d26874",
+  "run_id": "r-20261215-171423-16d0ffdb",
+  "label": "baseline",
+  "source": "local",
+  "provenance": {
+    "repos": [
+      {
+        "name": "eShopOnWeb",
+        "remote": "git@github.com:dserebro-multi-repo-org/eShopOnWeb.git",
+        "commit": "ea5a234fcb9406ed589772d456acc6ca0119ab09",
+        "branch": "verdict-demo",
+        "base": "79f36d3a25d6de53f4b93a6ede49a4b2d5f4315d"
+      }
+    ],
+    "verdict_version": "0.0.0-dev+aff7a5d26874",
+    "where": "local",
+    "started_by": {
+      "name": "dev",
+      "agent": {
+        "name": "claude",
+        "session": "d53000f7-e124-4f03-9b76-cf2704720e2f"
+      }
+    },
+    "follows": "r-20261213-105012-08b3",
+    "plan_hash": null
+  },
+  "outcome": "passed",
+  "scope": "full",
+  "selected": null,
+  "started_at": "2026-12-16T01:14:23.071Z",
+  "finished_at": "2026-12-16T01:14:57.014Z",
+  "verdict": "All 249 tests pass.",
+  "against": null,
+  "repos": [
+    {
+      "name": "eShopOnWeb",
+      "path": ".",
+      "commit": "ea5a234fcb9406ed589772d456acc6ca0119ab09",
+      "branch": "verdict-demo",
+      "dirty": false,
+      "against": null,
+      "change": {
+        "base": "79f36d3a25d6de53f4b93a6ede49a4b2d5f4315d",
+        "base_label": "origin/main",
+        "commits": 1,
+        "files": 9
+      }
+    }
+  ],
+  "counts": {
+    "tests": {
+      "total": 249,
+      "passed": 249,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0
+    },
+    "parity": null,
+    "plan": null
+  },
+  "suites": [
+    {
+      "name": "functional",
+      "repo": null,
+      "side": "target",
+      "kind": "api",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 87,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 9552
+    },
+    {
+      "name": "publicapi",
+      "repo": null,
+      "side": "target",
+      "kind": "api",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 160,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 8300
+    },
+    {
+      "name": "e2e",
+      "repo": null,
+      "side": "target",
+      "kind": "ui",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 9858
+    }
+  ],
+  "plan": null,
+  "plan_warnings": [],
+  "needs_person": {
+    "total": 0,
+    "items": []
+  },
+  "diagnosis": null
+}

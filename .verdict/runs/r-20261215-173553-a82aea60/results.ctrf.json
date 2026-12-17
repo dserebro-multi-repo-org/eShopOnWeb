@@ -1,0 +1,134 @@
+{
+  "reportFormat": "CTRF",
+  "specVersion": "0.0.0",
+  "results": {
+    "tool": {
+      "name": "verdict",
+      "version": "0.0.0-dev+aff7a5d26874",
+      "extra": {
+        "adapters": [
+          "dotnet"
+        ]
+      }
+    },
+    "summary": {
+      "tests": 5,
+      "passed": 0,
+      "failed": 5,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1797384953748,
+      "stop": 1797384981856
+    },
+    "tests": [
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#PlacedOrderIsChargedDiscountedTotalGivenSave10",
+        "status": "failed",
+        "duration": 1244,
+        "message": "Assert.Equal() Failure: Strings differ\n           ↓ (pos 0)\nExpected: \"7.65\"\nActual:   \"\"",
+        "trace": "at Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.PlacedOrderIsChargedDiscountedTotalGivenSave10() in /Users/dev/work/projects/eShopOnWeb/tests/FunctionalTests/Web/Pages/Basket/PromoCodeTest.cs:line 38\n--- End of stack trace from previous location ---",
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#PlacedOrderIsChargedDiscountedTotalGivenSave10",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": []
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+        "status": "failed",
+        "duration": 37,
+        "message": "Assert.Contains() Failure: Sub-string not found\nString:    \"<!DOCTYPE html>\\n<html>\\n<head>\\n    <meta charset=\"u\"···\nNot found: \"Unknown promo code.\"",
+        "trace": "at Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.ApplyPromoShowsErrorGivenUnknownCode() in /Users/dev/work/projects/eShopOnWeb/tests/FunctionalTests/Web/Pages/Basket/PromoCodeTest.cs:line 74\n--- End of stack trace from previous location ---",
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": []
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+        "status": "failed",
+        "duration": 24,
+        "message": "Assert.Equal() Failure: Strings differ\n           ↓ (pos 0)\nExpected: \"8.50\"\nActual:   \"\"",
+        "trace": "at Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.ApplyPromoTakesTenPercentOffGivenSave10() in /Users/dev/work/projects/eShopOnWeb/tests/FunctionalTests/Web/Pages/Basket/PromoCodeTest.cs:line 24\n--- End of stack trace from previous location ---",
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": []
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+        "status": "failed",
+        "duration": 20,
+        "message": "Assert.Contains() Failure: Sub-string not found\nString:    \"<!DOCTYPE html>\\n<html>\\n<head>\\n    <meta charset=\"u\"···\nNot found: \"This promo code has expired.\"",
+        "trace": "at Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.ApplyPromoShowsExpiredMessageGivenExpiredCode() in /Users/dev/work/projects/eShopOnWeb/tests/FunctionalTests/Web/Pages/Basket/PromoCodeTest.cs:line 60\n--- End of stack trace from previous location ---",
+        "suite": "functional",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode",
+            "suite": "functional",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "api",
+            "services": []
+          }
+        }
+      },
+      {
+        "name": "Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+        "status": "failed",
+        "duration": 5676,
+        "message": "Microsoft.Playwright.PlaywrightAssertionException : Locator expected to have text\nError: element(s) not found '$ 8.50'\nBut was: 'null' \nCall log:\n  - Expect \"ToHaveTextAsync\" GetByTestId(\"basket-total\") with timeout 5000ms\n  - waiting for GetByTestId(\"basket-total\")\nAria snapshot:\n- banner:\n  - article:\n    - link \"eShop On Web\":\n      - /url: /\n      - img \"eShop On Web\"\n    - link \"Login\":\n      - /url: /Identity/Account/Login\n    - link \"1\":\n      - /url: /Basket\n      - img\n      - text: \"1\"\n- img\n- article: Product Price Quantity Cost\n- article:\n  - img\n  - text: .NET Black & White Mug $ 8.50 Quantity for .NET Black & White Mug\n  - spinbutton \"Quantity for .NET Black & White Mug\": \"1\"\n  - text: $ 8.50\n- article: Total\n- article: $ 8.50\n- article\n- link \"[ Continue Shopping ]\":\n  - /url: /\n- button \"[ Update ]\"\n- link \"[ Checkout ]\":\n  - /url: /Basket/Checkout\n- contentinfo:\n  - article: e-ShopOnWeb. All rights reserved",
+        "trace": "at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, FrameExpectOptions expectOptions, Object expected, String message, String title) in /_/src/Playwright/Core/AssertionsBase.cs:line 97\n   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, ExpectedTextValue[] expectedText, Object expected, String message, String title, FrameExpectOptions options) in /_/src/Playwright/Core/AssertionsBase.cs:line 69\n   at Microsoft.Playwright.Core.AssertionsBase.ExpectImplAsync(String expression, ExpectedTextValue textValue, Object expected, String message, String title, FrameExpectOptions options) in /_/src/Playwright/Core/AssertionsBase.cs:line 61\n   at Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests.Checkout_WithValidPromoCode_ChargesDiscountedTotal() in /Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/Playwright/PromoCodeTests.cs:line 18\n   at Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests.Checkout_WithValidPromoCode_ChargesDiscountedTotal() in /Users/dev/work/projects/eShopOnWeb/tests/EndToEndTests/Playwright/PromoCodeTests.cs:line 42\n--- End of stack trace from previous location ---",
+        "suite": "e2e",
+        "extra": {
+          "verdict": {
+            "id": "dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal",
+            "suite": "e2e",
+            "adapter": "dotnet",
+            "obtained": "report",
+            "kind": "ui",
+            "services": [
+              "web"
+            ]
+          }
+        }
+      }
+    ],
+    "extra": {
+      "verdict": {
+        "schema": "verdict.run/v1",
+        "version": "0.0.0-dev+aff7a5d26874",
+        "run_id": "r-20261215-173553-a82aea60",
+        "outcome": "failed",
+        "commit": "a38a94a946d45785856d452ed1390a12b31a4433",
+        "branch": "promo-codes-checkout",
+        "dirty": true,
+        "source": "local",
+        "started_at": "2026-12-16T01:35:53.748Z",
+        "finished_at": "2026-12-16T01:36:21.856Z",
+        "label": "without-change"
+      }
+    }
+  }
+}

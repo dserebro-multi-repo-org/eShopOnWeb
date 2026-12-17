@@ -1,0 +1,18 @@
+{"t":"2026-12-16T01:35:20.850Z","type":"run_started","label":"new-tests","commit":"a38a94a946d45785856d452ed1390a12b31a4433"}
+{"t":"2026-12-16T01:35:21.121Z","type":"phase","phase":"deps"}
+{"t":"2026-12-16T01:35:21.122Z","type":"phase","phase":"boot"}
+{"t":"2026-12-16T01:35:21.202Z","type":"setup_started","service":"web","cmd":"dotnet build src/Web/Web.csproj"}
+{"t":"2026-12-16T01:35:26.718Z","type":"service_started","service":"web","pid":94938,"port":61037,"cmd":"dotnet run --no-build --no-launch-profile --project src/Web/Web.csproj --urls http://localhost:61037"}
+{"t":"2026-12-16T01:35:29.605Z","type":"service_ready","service":"web","url":"http://localhost:61037","ms":8483}
+{"t":"2026-12-16T01:35:29.606Z","type":"phase","phase":"suite"}
+{"t":"2026-12-16T01:35:29.607Z","type":"suite_started","suite":"functional","cmd":"dotnet test --project tests/FunctionalTests/FunctionalTests.csproj --filter 'FullyQualifiedName=Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.ApplyPromoTakesTenPercentOffGivenSave10|FullyQualifiedName=Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.PlacedOrderIsChargedDiscountedTotalGivenSave10|FullyQualifiedName=Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.ApplyPromoShowsExpiredMessageGivenExpiredCode|FullyQualifiedName=Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest.ApplyPromoShowsErrorGivenUnknownCode' --report-xunit-trx --results-directory /Users/dev/work/projects/eShopOnWeb/.verdict/runs/r-20261215-173520-f6e26945/reports/functional","origin":false}
+{"t":"2026-12-16T01:35:36.831Z","type":"suite_finished","suite":"functional","state":"failed","exit_code":2,"end":"exit","passed":3,"failed":1,"ms":7224}
+{"t":"2026-12-16T01:35:36.831Z","type":"test_finished","suite":"functional","id":"dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#PlacedOrderIsChargedDiscountedTotalGivenSave10","status":"failed","ms":1301}
+{"t":"2026-12-16T01:35:36.831Z","type":"test_finished","suite":"functional","id":"dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode","status":"passed","ms":16}
+{"t":"2026-12-16T01:35:36.831Z","type":"test_finished","suite":"functional","id":"dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10","status":"passed","ms":14}
+{"t":"2026-12-16T01:35:36.832Z","type":"test_finished","suite":"functional","id":"dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode","status":"passed","ms":14}
+{"t":"2026-12-16T01:35:41.659Z","type":"suite_started","suite":"e2e","cmd":"dotnet test --project tests/EndToEndTests/EndToEndTests.csproj --filter '(FullyQualifiedName!~BasketTests.Cart_AddItem_ShowsExpectedTotal)&(FullyQualifiedName=Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests.Checkout_WithValidPromoCode_ChargesDiscountedTotal)' --report-xunit-trx --results-directory /Users/dev/work/projects/eShopOnWeb/.verdict/runs/r-20261215-173520-f6e26945/reports/e2e","origin":false}
+{"t":"2026-12-16T01:35:52.831Z","type":"suite_finished","suite":"e2e","state":"failed","exit_code":2,"end":"exit","passed":0,"failed":1,"ms":15978}
+{"t":"2026-12-16T01:35:52.832Z","type":"test_finished","suite":"e2e","id":"dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal","status":"failed","ms":6405}
+{"t":"2026-12-16T01:35:52.934Z","type":"phase","phase":"report"}
+{"t":"2026-12-16T01:35:52.935Z","type":"run_finished","outcome":"failed","summary":{"tests":5,"passed":3,"failed":2,"skipped":0,"pending":0,"other":0}}

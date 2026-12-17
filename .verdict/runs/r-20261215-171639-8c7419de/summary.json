@@ -1,0 +1,187 @@
+{
+  "schema": "verdict.summary/v1",
+  "verdict_version": "0.0.0-dev+aff7a5d26874",
+  "run_id": "r-20261215-171639-8c7419de",
+  "label": "existing-tests",
+  "source": "local",
+  "provenance": {
+    "repos": [
+      {
+        "name": "eShopOnWeb",
+        "remote": "git@github.com:dserebro-multi-repo-org/eShopOnWeb.git",
+        "commit": "af2c0445b42b44bc728ed2e6b32aeb5864b7863b",
+        "branch": "promo-codes-checkout",
+        "base": "ea5a234fcb9406ed589772d456acc6ca0119ab09"
+      }
+    ],
+    "verdict_version": "0.0.0-dev+aff7a5d26874",
+    "where": "local",
+    "started_by": {
+      "name": "dev",
+      "agent": {
+        "name": "claude",
+        "session": "d53000f7-e124-4f03-9b76-cf2704720e2f"
+      }
+    },
+    "follows": null,
+    "plan_hash": null
+  },
+  "outcome": "passed",
+  "scope": "full",
+  "selected": null,
+  "started_at": "2026-12-16T01:16:39.737Z",
+  "finished_at": "2026-12-16T01:17:47.696Z",
+  "verdict": "All 249 tests pass with the same result as the base.",
+  "against": {
+    "ref": "demo-base",
+    "outcome": "passed"
+  },
+  "repos": [
+    {
+      "name": "eShopOnWeb",
+      "path": ".",
+      "commit": "af2c0445b42b44bc728ed2e6b32aeb5864b7863b",
+      "branch": "promo-codes-checkout",
+      "dirty": false,
+      "against": {
+        "ref": "demo-base",
+        "commit": "ea5a234fcb9406ed589772d456acc6ca0119ab09"
+      },
+      "change": {
+        "base": "ea5a234fcb9406ed589772d456acc6ca0119ab09",
+        "base_label": "demo-base",
+        "commits": 1,
+        "files": 8
+      }
+    }
+  ],
+  "counts": {
+    "tests": {
+      "total": 249,
+      "passed": 249,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0
+    },
+    "parity": {
+      "same": 249,
+      "differs": 0,
+      "not_comparable": 0,
+      "origin_only": 0,
+      "target_only": 0
+    },
+    "plan": null
+  },
+  "suites": [
+    {
+      "name": "functional",
+      "repo": null,
+      "side": "target",
+      "kind": "api",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 87,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 9133
+    },
+    {
+      "name": "publicapi",
+      "repo": null,
+      "side": "target",
+      "kind": "api",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 160,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 6407
+    },
+    {
+      "name": "e2e",
+      "repo": null,
+      "side": "target",
+      "kind": "ui",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 9439
+    },
+    {
+      "name": "functional",
+      "repo": null,
+      "side": "origin",
+      "kind": "api",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 87,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 11090
+    },
+    {
+      "name": "publicapi",
+      "repo": null,
+      "side": "origin",
+      "kind": "api",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 160,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 8951
+    },
+    {
+      "name": "e2e",
+      "repo": null,
+      "side": "origin",
+      "kind": "ui",
+      "adapter": "dotnet",
+      "state": "passed",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "missing": 0,
+      "exit_code": 0,
+      "cause": null,
+      "note": null,
+      "duration_ms": 11660
+    }
+  ],
+  "plan": null,
+  "plan_warnings": [],
+  "needs_person": {
+    "total": 0,
+    "items": []
+  },
+  "diagnosis": null
+}

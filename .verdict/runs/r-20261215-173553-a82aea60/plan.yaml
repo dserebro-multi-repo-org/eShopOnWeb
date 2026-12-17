@@ -1,0 +1,41 @@
+version: 1
+source: "user request: 'Add promo codes: a shopper enters a code in the basket, a valid code takes a percentage off the order, an expired or unknown code shows an error.'"
+items:
+  - id: P1
+    behavior: "Applying a valid promo code on the basket page lowers the total"
+    expect: "With one .NET Black & White Mug ($8.50) and code SAVE10, the basket page shows subtotal $ 8.50, a promo line for SAVE10 and total $ 7.65; the code stays applied when the basket is reloaded"
+    kind: new
+    source: "user request: 'a shopper enters a code in the basket, a valid code takes a percentage off'"
+    tests:
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoTakesTenPercentOffGivenSave10"
+  - id: P2
+    behavior: "An order placed with a valid promo code is charged the discounted total"
+    expect: "With one mug and SAVE10, checkout shows total $ 7.65, and after paying, the order in My Orders has total $ 7.65, not $ 8.50"
+    kind: new
+    source: "user request: 'a valid code takes a percentage off the order'"
+    tests:
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#PlacedOrderIsChargedDiscountedTotalGivenSave10"
+      - "e2e:dotnet:Microsoft.eShopWeb.EndToEndTests.Playwright.PromoCodeTests#Checkout_WithValidPromoCode_ChargesDiscountedTotal"
+  - id: P3
+    behavior: "An expired promo code is rejected with a message"
+    expect: "Posting EXPIRED20 shows 'This promo code has expired.' and the total stays $ 8.50"
+    kind: new
+    source: "user request: 'an expired or unknown code shows an error'"
+    tests:
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsExpiredMessageGivenExpiredCode"
+  - id: P4
+    behavior: "An unknown promo code shows an error"
+    expect: "Posting a code the shop doesn't have shows 'Unknown promo code.' and the total stays $ 8.50"
+    kind: new
+    source: "user request: 'an expired or unknown code shows an error'"
+    tests:
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.PromoCodeTest#ApplyPromoShowsErrorGivenUnknownCode"
+  - id: P5
+    behavior: "Without a promo code, basket totals and checkout behave as on the base"
+    expect: "49 mugs cost $ 416.50 in the basket; paying for a basket places the order, empties the basket and lists the order in My Orders"
+    kind: parity
+    tests:
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.IndexTest#OnPostUpdateTo50Successfully"
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#SucessfullyPay"
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Basket.CheckoutTest#EmptiesBasketAfterSuccessfulCheckout"
+      - "functional:dotnet:Microsoft.eShopWeb.FunctionalTests.Web.Pages.Order.MyOrdersOnGet#ListsPlacedOrderWithWorkingDetailLink"

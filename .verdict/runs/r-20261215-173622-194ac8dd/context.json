@@ -1,0 +1,98 @@
+{
+  "selected": false,
+  "change": {
+    "base": "ea5a234fcb9406ed589772d456acc6ca0119ab09",
+    "baseLabel": "demo-base",
+    "commits": [
+      {
+        "sha": "af2c044",
+        "subject": "Add promo codes to basket and checkout",
+        "body": "Shoppers can enter a promo code on the basket page. SAVE10 takes 10% off;\nEXPIRED20 has expired and shows \"This promo code has expired.\"; any other code\nshows \"Unknown promo code.\"\n\nThe code is kept in a cookie, so it survives signing in. Basket and checkout\nboth show the promo line and the discounted total, and the code is cleared once\nthe order is placed.\n\nTests: unit tests for the totals and the code validation."
+      },
+      {
+        "sha": "a38a94a",
+        "subject": "Test promo codes from the basket to the placed order",
+        "body": "The verdict test plan, 4 functional tests (PromoCodeTest) and an e2e test\n(PromoCodeTests). Two of them pay with SAVE10 and read the order's total back\nfrom My Orders."
+      }
+    ],
+    "files": [
+      {
+        "path": ".verdict/plan.yaml",
+        "added": 41,
+        "deleted": 0,
+        "role": "verdict"
+      },
+      {
+        "path": "src/Web/Pages/Basket/BasketItemViewModel.cs",
+        "added": 3,
+        "deleted": 0,
+        "role": "app"
+      },
+      {
+        "path": "src/Web/Pages/Basket/BasketViewModel.cs",
+        "added": 11,
+        "deleted": 4,
+        "role": "app"
+      },
+      {
+        "path": "src/Web/Pages/Basket/Checkout.cshtml",
+        "added": 10,
+        "deleted": 2,
+        "role": "app"
+      },
+      {
+        "path": "src/Web/Pages/Basket/Checkout.cshtml.cs",
+        "added": 2,
+        "deleted": 1,
+        "role": "app"
+      },
+      {
+        "path": "src/Web/Pages/Basket/Index.cshtml",
+        "added": 33,
+        "deleted": 2,
+        "role": "app"
+      },
+      {
+        "path": "src/Web/Pages/Basket/Index.cshtml.cs",
+        "added": 22,
+        "deleted": 4,
+        "role": "app"
+      },
+      {
+        "path": "src/Web/PromoCodes.cs",
+        "added": 48,
+        "deleted": 0,
+        "role": "app"
+      },
+      {
+        "path": "tests/EndToEndTests/Playwright/PromoCodeTests.cs",
+        "added": 44,
+        "deleted": 0,
+        "role": "test"
+      },
+      {
+        "path": "tests/FunctionalTests/Web/Pages/Basket/PromoCodeTest.cs",
+        "added": 87,
+        "deleted": 0,
+        "role": "test"
+      },
+      {
+        "path": "tests/UnitTests/Web/Pages/Basket/BasketViewModelTotals.cs",
+        "added": 41,
+        "deleted": 0,
+        "role": "test"
+      }
+    ]
+  },
+  "lint": {
+    "files": [
+      "tests/FunctionalTests/Web/Pages/Basket/PromoCodeTest.cs",
+      "tests/EndToEndTests/Playwright/PromoCodeTests.cs",
+      "tests/FunctionalTests/Web/Pages/Basket/IndexTest.cs",
+      "tests/FunctionalTests/Web/Pages/Basket/CheckoutTest.cs",
+      "tests/FunctionalTests/Web/Pages/Order/MyOrdersOnGet.cs"
+    ],
+    "tests": 31,
+    "findings": []
+  }
+}

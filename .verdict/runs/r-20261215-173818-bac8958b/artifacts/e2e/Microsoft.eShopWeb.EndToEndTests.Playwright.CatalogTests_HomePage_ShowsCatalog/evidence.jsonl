@@ -1,0 +1,2 @@
+{"v":1,"kind":"ui","step":"open the catalog","files":["01-open-the-catalog.png"],"t":"2026-12-16T01:38:56.9389930Z","data":{"action":"navigate","target":null,"value":"http://localhost:61966","url":"http://localhost:61966/"}}
+{"v":1,"kind":"ui","step":"see the Add to basket button","files":["02-see-the-add-to-basket-button.png"],"t":"2026-12-16T01:38:57.0827930Z","data":{"action":"see","target":"[ ADD TO BASKET ]","value":null,"url":"http://localhost:61966/"}}
