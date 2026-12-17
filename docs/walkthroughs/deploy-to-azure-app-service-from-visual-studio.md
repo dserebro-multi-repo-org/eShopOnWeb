@@ -87,4 +87,4 @@ At this point, you should be able to refresh the site and see it loaded with dat
 
 ## Notes
 
-- You may need to ensure you have the [Bundler and Minifier extension](https://docs.microsoft.com/en-us/aspnet/core/client-side/bundling-and-minification) installed in Visual Studio, otherwise your CSS may not be minified and referenced correctly in the deployed version of the application. Alternately, you can modify `_Layout.cshtml` to use app.css instead of `app.css.min` in Production.
+- The Web project no longer uses a CSS/JS bundler; individual CSS/JS files are served with `asp-append-version` cache busting. See [Front-end assets]({{ site.baseurl }}/front-end-assets).
