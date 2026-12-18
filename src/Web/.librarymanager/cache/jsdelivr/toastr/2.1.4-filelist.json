@@ -1,0 +1,455 @@
+{
+	"default": "/toastr.min.js",
+	"files": [
+		{
+			"name": "/.gitattributes",
+			"hash": "CSy3h/oz41ysQROiOtTmLZhWp6CAMxZ17Gb264x+evw=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 425
+		},
+		{
+			"name": "/.jscsrc",
+			"hash": "lRN1wdbw6qgEs2rD46BSb1A7iB1AxPj0hA7xJshgZcU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2339
+		},
+		{
+			"name": "/.jshintrc",
+			"hash": "2vBo/1rp7DOw2dkgnGW+vBbvCULHsK08Y2n+p6AHL0g=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1221
+		},
+		{
+			"name": "/.npmignore",
+			"hash": "Ry0a7dWzNwQIpWm32vZktjXsNabSFpRi1PN85/RXPjg=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 654
+		},
+		{
+			"name": "/.travis.yml",
+			"hash": "TJtSdYdPnO+cVDvirHCoSi/dWryLLQJhjjYUJyhRqnc=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 207
+		},
+		{
+			"name": "/build/toastr.css",
+			"hash": "He3QEBKoL/nMXlVsoM7S2C2kjFQqS5L+mgA+F8LpG+U=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 7575
+		},
+		{
+			"name": "/build/toastr.js.map",
+			"hash": "nRbxbT2OMR+pVY0F1YTTON6te+8/bDRLNNEFXtkWbbM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 25633
+		},
+		{
+			"name": "/build/toastr.min.css",
+			"hash": "R91pD48xW+oHbpJYGn5xR0Q7tMhH4xOrWn1QqMRINtA=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 6454
+		},
+		{
+			"name": "/build/toastr.min.js",
+			"hash": "Hgwq1OBpJ276HUP9H3VJkSv9ZCGRGQN+JldPJ8pNcUM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 5251
+		},
+		{
+			"name": "/CHANGELOG.md",
+			"hash": "CrT52x9DwsE2OdfK2RuXaWafYCva0DmbykYQtNTLWmg=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 5889
+		},
+		{
+			"name": "/demo.html",
+			"hash": "VmX1icV+e6O3ZW9VMR8lJ5gCF7GzNhfNU1F52k8KPEg=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 15716
+		},
+		{
+			"name": "/gulpfile.js",
+			"hash": "fp5s0Fd49ca1SAbkBrAAGtRrOaUM5Edo0NZvfHI/yDk=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 4402
+		},
+		{
+			"name": "/karma.conf.js",
+			"hash": "NtwE6m1Sj59kq0On+QxAuZrjrTD+ebRUj1HbgaEiyAc=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2072
+		},
+		{
+			"name": "/nuget/content/content/toastr.css",
+			"hash": "yqaLlSPdBBAiOrnyGLsCXJghdoYKrHGz5rKNFvRQ44g=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 6757
+		},
+		{
+			"name": "/nuget/content/content/toastr.less",
+			"hash": "T/FaiBQCkGQuy1CRzMkG15dIuor7yspA5qYysZaO+8Y=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 6245
+		},
+		{
+			"name": "/nuget/content/content/toastr.min.css",
+			"hash": "Vhq3KIfhRb53atAyH9VaZuq54u6QkeYvo6ED0xwSbv4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 5420
+		},
+		{
+			"name": "/nuget/content/content/toastr.scss",
+			"hash": "N4UyczLHrTuIUZjnEToGQMW+H1JIVAf2gK0ydCkDAT8=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 6767
+		},
+		{
+			"name": "/nuget/content/scripts/toastr.js",
+			"hash": "JY54viHjCXvM9feKDen3DzKinfG/o0h2oTB/ZT1Qs+w=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 12301
+		},
+		{
+			"name": "/nuget/content/scripts/toastr.min.js",
+			"hash": "eWWHeBV8A6jnpIGuSh5u9sZJ7GoU69CkRsLiNXJpNu8=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 3695
+		},
+		{
+			"name": "/nuget/content/scripts/toastr.min.js.map",
+			"hash": "eOp+QXSxuBL6apIgBAqSCL4i1DPDhHr0gvmZqcdGI/k=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 7471
+		},
+		{
+			"name": "/nuget/toastr.1.0.0.nupkg",
+			"hash": "RNgb0OnkO59Wel7zQZH7VDw4nWN+bYJxrx+ndaxMdd0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 7341
+		},
+		{
+			"name": "/nuget/toastr.1.0.0.nuspec",
+			"hash": "YPZdRHuE2eoH50jXsM1aZPDnimQdfa4MxFz9XHdGaF8=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1577
+		},
+		{
+			"name": "/nuget/toastr.1.0.1.nupkg",
+			"hash": "Rko59ukOgn6Uv7t3VanBoDjNVghUYbaHEKb0FCLJOE0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 7745
+		},
+		{
+			"name": "/nuget/toastr.1.0.1.nuspec",
+			"hash": "QNChE9ukKa3fPL280/sJFD6kkM83plEoLjCM5sii47U=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 3764
+		},
+		{
+			"name": "/nuget/toastr.1.0.2.nupkg",
+			"hash": "d01Qcp1wwT+ZW7uJl+alBpGtoQAr7NaIdO2g8YfY1Ks=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 7794
+		},
+		{
+			"name": "/nuget/toastr.1.0.2.nuspec",
+			"hash": "3l+7mI+4CgaBvA/NO0e02o3zkQTjJ2QWZwvaxgG14uc=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 3914
+		},
+		{
+			"name": "/nuget/toastr.1.0.3.nupkg",
+			"hash": "9PiyZtYX8OKPJTU8j9ZmQkYYqvejUNEb2LI8EguPoXY=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 7761
+		},
+		{
+			"name": "/nuget/toastr.1.0.3.nuspec",
+			"hash": "136vc57kqP09tGxMEua2hZ9tMVOR5RC5VtUid+BtUNY=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1934
+		},
+		{
+			"name": "/nuget/toastr.1.1.0.nupkg",
+			"hash": "w5fTmdb4BAixkLzPTeEwIMU3TVKePc8402MRwfFfdfI=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 7789
+		},
+		{
+			"name": "/nuget/toastr.1.1.0.nuspec",
+			"hash": "oSOl7XP0wv+4fSuQot7zY16A/eWJJyqM0V2JAYwtT0Q=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1894
+		},
+		{
+			"name": "/nuget/toastr.1.1.1.nupkg",
+			"hash": "hiJqhsuOt9ICTHRgz7Bgc2uCl29Z+vQIm+oNA3zTmVU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 7789
+		},
+		{
+			"name": "/nuget/toastr.1.1.1.nuspec",
+			"hash": "3mNscxABihotQ5RJDZLLNojNRhUdTV57x3pJ5K2/QIo=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1894
+		},
+		{
+			"name": "/nuget/toastr.1.1.2.nupkg",
+			"hash": "tCrsgKKNbjhi4U9cdI1yMEjVEuG9szCRCeTw89Ld0Ro=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 7850
+		},
+		{
+			"name": "/nuget/toastr.1.1.2.nuspec",
+			"hash": "zPrqjtqmJo+KJo0+rLpXML+dbGot0k4LiV+JzDfZlzA=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1917
+		},
+		{
+			"name": "/nuget/toastr.1.1.3.nupkg",
+			"hash": "k9gZSj5+DLYJmh2QSo5vaRSAl/sMD352TPmDS/sE2W8=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 11781
+		},
+		{
+			"name": "/nuget/toastr.1.1.4.1.nupkg",
+			"hash": "DzSMGLurllbjzlUmjQsMEH2CC7giUXuIuCzIsLX4gt4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 11768
+		},
+		{
+			"name": "/nuget/toastr.1.1.4.1.nuspec",
+			"hash": "Xf1Ua7r5CNbrvHXYKv+Wl9QbkPyQKZ0zpObRpUgQc4I=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2217
+		},
+		{
+			"name": "/nuget/toastr.1.1.4.2.nupkg",
+			"hash": "9zxm06RiFxA4Ff1MpwIjaGkiqMWqWs1IybgVsAN5rb4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 11772
+		},
+		{
+			"name": "/nuget/toastr.1.1.4.2.nuspec",
+			"hash": "RSzvWsiTDPpklb2nRUUj1pt9dHqrb1l8ZtEHnVfJH60=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2273
+		},
+		{
+			"name": "/nuget/toastr.1.1.4.nupkg",
+			"hash": "kWOcS7GrRlF1SytusqgCSmXTsVoeypBTPKMVX+P/gsk=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 11802
+		},
+		{
+			"name": "/nuget/toastr.1.1.4.nuspec",
+			"hash": "RpKkYRjq3RGuiIN8EsvRLKQVz22hrh1RzfzUaZvWIRA=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2215
+		},
+		{
+			"name": "/nuget/toastr.1.1.5.nupkg",
+			"hash": "FT8pv954tblLn4TTsbeSff4g+HqXwmFEgsCKXOPYv1Y=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 11634
+		},
+		{
+			"name": "/nuget/toastr.1.1.5.nuspec",
+			"hash": "g1MZlU7iXVYZ2lsZdsh4cwzpUqDihTDKkijbwM/6I/M=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1919
+		},
+		{
+			"name": "/nuget/toastr.1.2.0.nupkg",
+			"hash": "khhXy0Ac6ra65RzAZKmY0gDVEWvrymp1X/6AoQZx/68=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 11716
+		},
+		{
+			"name": "/nuget/toastr.1.2.0.nuspec",
+			"hash": "NU9qPP1BF0qzUJlBHv1AG6F6/KeJVUnjJVoxx9T7Vbk=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1928
+		},
+		{
+			"name": "/nuget/toastr.1.2.1.nupkg",
+			"hash": "M2m9nmH+DQE4KiG2qCXOxZchjDyUR1HHbIbwGM6fLu0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 11728
+		},
+		{
+			"name": "/nuget/toastr.1.2.1.nuspec",
+			"hash": "Fix1ZzkOhSCt3WbddIxeoHqSv/+7u9JNFvAnZQHhMqQ=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1928
+		},
+		{
+			"name": "/nuget/toastr.1.2.2.nupkg",
+			"hash": "GsetEnPDo3oyrm9dnQg0+cqbcKqtKSRDmj9dqTJaWaM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 11719
+		},
+		{
+			"name": "/nuget/toastr.1.2.2.nuspec",
+			"hash": "XXI2JSGsE3/T7oDxm/PRZg9Yqy8fGNveJcqvUVGbt/8=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1928
+		},
+		{
+			"name": "/nuget/toastr.1.3.0.nupkg",
+			"hash": "vHQ+RJitck/cv8so6rQaxIXDKwQDXOLvXaCGdrnOTmE=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 15020
+		},
+		{
+			"name": "/nuget/toastr.1.3.0.nuspec",
+			"hash": "GwjGKi4c+jkEKRkWXektr4Ulv+hnZgnIlouXYyYaR/0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2366
+		},
+		{
+			"name": "/nuget/toastr.1.3.1.nupkg",
+			"hash": "pnkTOhf2hiCJbGeEe/SE/I7N9L2bwJMW6n4PCqfAz+E=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 15568
+		},
+		{
+			"name": "/nuget/toastr.1.3.1.nuspec",
+			"hash": "2xvV/YTNbVunPouQYIXu+Ox96Wng9dTRjvAGBERsRcE=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2888
+		},
+		{
+			"name": "/nuget/toastr.2.0.0-rc1.nupkg",
+			"hash": "LIq8zteRsf/TYcVQr0dLKZULZnnlrTZwccLj0/HYl1U=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 19421
+		},
+		{
+			"name": "/nuget/toastr.2.0.0-rc1.nuspec",
+			"hash": "Q8z8FrnPO0a9RfYq8D+T/zVB/YpVmdmtvcGyjEaDLSQ=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2399
+		},
+		{
+			"name": "/nuget/toastr.2.0.1.nupkg",
+			"hash": "d3BeO2V9A7sfv4EmUefum+e6JYNHa/1QBe0QdZYVi7o=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 19400
+		},
+		{
+			"name": "/nuget/toastr.2.0.1.nuspec",
+			"hash": "0lHtDuHkHQeWRJXCnneef/gvyhM7N2ndEBYQ8hOkRaw=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2395
+		},
+		{
+			"name": "/nuget/toastr.2.0.2.nupkg",
+			"hash": "hy3aY0aaQ7z0YZLYC149StGnlNOhj2VzpUXcPOAvJZM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 23037
+		},
+		{
+			"name": "/nuget/toastr.2.0.2.nuspec",
+			"hash": "h/alOuc89U7RKkTIej87T48ZRlDYRLAYhTvDnBjdWrM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2176
+		},
+		{
+			"name": "/nuget/toastr.2.0.3.nupkg",
+			"hash": "BrwBo39VPvTnh2XdAxhRMRGy64TJESmcGtvpBphj2cY=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 23027
+		},
+		{
+			"name": "/nuget/toastr.2.0.3.nuspec",
+			"hash": "273OXEArog9g8U/VscxHpkbhIZDsSBIjfmwUoAdZnjE=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2176
+		},
+		{
+			"name": "/package.json",
+			"hash": "WPChrGzOELysR7YImJby1O8nFTpTMTPQ+6xAwWYjNcs=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1788
+		},
+		{
+			"name": "/package-lock.json",
+			"hash": "wPsaPKqpCDucnga1Ch832hp67MrU+LBteuIp0jn58SM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 245021
+		},
+		{
+			"name": "/README.md",
+			"hash": "Qh9eEsmGY8DxonOPoBl4OWaKHto107tOdk9P0DTXfwk=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 7317
+		},
+		{
+			"name": "/release checklist.md",
+			"hash": "/MKMc8j7znRokENaz4S4jAxsEH+8jnH10PNqg59y7Pw=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 626
+		},
+		{
+			"name": "/tests/qunit/qunit.css",
+			"hash": "T+dIErDoPYm78Pg6lo9RMSCzfsJ0lgo+dF2AF/N6424=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 4668
+		},
+		{
+			"name": "/tests/qunit/qunit.js",
+			"hash": "/ZMKPm3JXsJWNRZ1Q46qyZU/I9yUUnD3tie/7dSO/T0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 58796
+		},
+		{
+			"name": "/tests/toastr-tests.html",
+			"hash": "nSt+YVIx4fnuj9yXX9W0Wl9K59Hk660v8Px/GyB5XwY=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 765
+		},
+		{
+			"name": "/tests/unit/qunit-helper.js",
+			"hash": "Qr6HTaKu/kZgpaTzykBASi1Ctm9bqEguO9an5uSg4eM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 274
+		},
+		{
+			"name": "/tests/unit/toastr-tests.js",
+			"hash": "vqI45VUfKX3wxriTk4NeOC+rs0EGO7X0LD0FcwOuHgg=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 30351
+		},
+		{
+			"name": "/tests/unit/x.js",
+			"hash": "6ieP/utUfr/93Bbc8qiNmascdIps+Tq5behMhTIzhg0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 82
+		},
+		{
+			"name": "/toastr.js",
+			"hash": "8PmSDcl6NFP33Q7FtUMVPPWyuAjkf6AsustpdYyXXXA=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 17728
+		},
+		{
+			"name": "/toastr.less",
+			"hash": "ucaE9syXaSjC1aJifPOH3a5AW+FnbGh3yE/W6jvoMaE=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 7356
+		},
+		{
+			"name": "/toastr.scss",
+			"hash": "XLVZ/WML+5gGZNJmxYNuaKaG7F4HtGKweHEvOQIZFE8=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 6940
+		},
+		{
+			"name": "/toastr-icon.png",
+			"hash": "sTIAthUx1rzsUEsN9+8mKJ/YjIXDU8caw2tUwmURGeI=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 25510
+		}
+	]
+}

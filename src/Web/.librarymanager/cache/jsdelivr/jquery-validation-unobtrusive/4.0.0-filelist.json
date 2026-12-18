@@ -1,0 +1,35 @@
+{
+	"default": "/dist/jquery.validate.unobtrusive.min.js",
+	"files": [
+		{
+			"name": "/dist/jquery.validate.unobtrusive.js",
+			"hash": "xJbBMLGhYbXlPrrrddrSVmduyF6KEtbxEsYxw7hYZV4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 19820
+		},
+		{
+			"name": "/dist/jquery.validate.unobtrusive.min.js",
+			"hash": "RFWFWIIPsjB4DucR4jqwxTWw13ZmtI+s6tVR2LJmZXk=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 5831
+		},
+		{
+			"name": "/LICENSE.txt",
+			"hash": "16aFlqtpsG9RyieKZUUUjkJpqTgcJtWXwT312I4Iz1s=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1139
+		},
+		{
+			"name": "/package.json",
+			"hash": "VMsWSz4yZUG9mh5QAlJGg68sd2xqT6Bv61L2+ggzchk=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1292
+		},
+		{
+			"name": "/README.md",
+			"hash": "sIYKbobSz7vEWyOOln8/KHXbiE2Iqpn1xKfDB3nHmB0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 809
+		}
+	]
+}

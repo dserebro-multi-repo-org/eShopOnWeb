@@ -1,0 +1,755 @@
+{
+	"default": "/dist/jquery.min.js",
+	"files": [
+		{
+			"name": "/AUTHORS.txt",
+			"hash": "1zzSL2WDjA/DA3oIguvhNhxuhWVUEH7i71zQivPAdLk=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 14077
+		},
+		{
+			"name": "/bower.json",
+			"hash": "gOOJjukzNHufmoTD2V03ez88xkQj+aVN99PG1FpqrVo=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 190
+		},
+		{
+			"name": "/dist/jquery.js",
+			"hash": "eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 285314
+		},
+		{
+			"name": "/dist/jquery.min.js",
+			"hash": "/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 87533
+		},
+		{
+			"name": "/dist/jquery.min.map",
+			"hash": "z3TVHGLSmRiZiRMOu0I7MEU1Mv3ImI2OK3GxuRZagLg=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 134755
+		},
+		{
+			"name": "/dist/jquery.slim.js",
+			"hash": "UgvvN8vBkgO0luPSUl2s8TIlOSYRoGFAX4jlCIm9Adc=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 232015
+		},
+		{
+			"name": "/dist/jquery.slim.min.js",
+			"hash": "kmHvs0B+OpCW5GVHUNjv9rOmY0IvSIRcf7zGUDTDQM8=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 70264
+		},
+		{
+			"name": "/dist/jquery.slim.min.map",
+			"hash": "9FYmcgtx8qZo1OPPiPt/BJ/sz0EI8SRNUYsFLZDEEt4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 107143
+		},
+		{
+			"name": "/LICENSE.txt",
+			"hash": "1Nuevm8p9RaOrEWtcT8FViOsXQ3NW6ktoj1lCuASAg0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1097
+		},
+		{
+			"name": "/package.json",
+			"hash": "4KeUHWLkc7q6PX5HC78jLVZzahiTaWdNY1PgAaVi8zw=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 3782
+		},
+		{
+			"name": "/README.md",
+			"hash": "nxlibJtrCpRhmNZCXxQfbusLjqwjZM0yVDGyTgX/nzI=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1950
+		},
+		{
+			"name": "/src/ajax.js",
+			"hash": "fEh+3jlXDMkkX4KCJQfpikyzrgYDZzkd/8ohYOvSiw8=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 22924
+		},
+		{
+			"name": "/src/ajax/jsonp.js",
+			"hash": "VhbXyUs7CVi4zkt2vsJZQDrYL/fa97hPMmjk0U2+0SY=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2753
+		},
+		{
+			"name": "/src/ajax/load.js",
+			"hash": "E/w7IKRRf7ScdUBFu4bqMuHTSoqbfR9n1oWWpe9pacM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1904
+		},
+		{
+			"name": "/src/ajax/script.js",
+			"hash": "93Tx77kab+4X8GLiyjLh9aGoNJ0SgBczEw2y5pRePpU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1637
+		},
+		{
+			"name": "/src/ajax/var/location.js",
+			"hash": "NDHedxtpSVFey+vX5TvRRJoD+G06/QcbDyh0s9SVHTM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 67
+		},
+		{
+			"name": "/src/ajax/var/nonce.js",
+			"hash": "QRkQqlaDsTyB9RjVD6CwFxRIvWQDiz6N6UsIkdHbuBA=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 72
+		},
+		{
+			"name": "/src/ajax/var/rquery.js",
+			"hash": "YYVkpdDrXsZjhfFtWDCRTSiLpkr1vp4GyCkT3yM7cwU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 60
+		},
+		{
+			"name": "/src/ajax/xhr.js",
+			"hash": "cW7GxcQW+7C1lQy8UKnmErxfLNQljkHCbc942rrmOAM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 4355
+		},
+		{
+			"name": "/src/attributes.js",
+			"hash": "mE2ygHkKZyKTqrdtEvX4O+gG8kAAVMny3B18lVC88iQ=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 217
+		},
+		{
+			"name": "/src/attributes/attr.js",
+			"hash": "59feTynWAT7CgZSWhHSyic7628bGiEUAS1bCKnK/+hg=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 3272
+		},
+		{
+			"name": "/src/attributes/classes.js",
+			"hash": "I/hS8F43glrG6XOJeHfA/FNJJn3ikMbyZEniotZCpnU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 4527
+		},
+		{
+			"name": "/src/attributes/prop.js",
+			"hash": "K0a6tJVXO3Eq3XQy4ZjMpCDJhYlHa+cMtjIrqcODDR4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2857
+		},
+		{
+			"name": "/src/attributes/support.js",
+			"hash": "rf7gspjppZWRRAFLjo37xtL47HF47KkA6y4ByDxCGro=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 786
+		},
+		{
+			"name": "/src/attributes/val.js",
+			"hash": "iVD/tMU7YOno6TawkKdtX0G5pdxuQoIlYgO3DUoRYf8=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 4261
+		},
+		{
+			"name": "/src/callbacks.js",
+			"hash": "4tvMCMKre12/X1YtVa6p+qsRKAuX3DF9cwVO0Yh/cmU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 5552
+		},
+		{
+			"name": "/src/core.js",
+			"hash": "C8NLxw5vlAXov4GZbynPrx4Z4f1/uFXYO4IXpZZUkpI=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 10181
+		},
+		{
+			"name": "/src/core/access.js",
+			"hash": "yL5IraumlPZeArOjnjHXxhmcEmlvbBF3YrEhg4nKhM0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1314
+		},
+		{
+			"name": "/src/core/camelCase.js",
+			"hash": "4dDcSpEXPura4IWiWNsuxkSPDkmcu9+Ad9+5c6XNhfU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 550
+		},
+		{
+			"name": "/src/core/DOMEval.js",
+			"hash": "0zpwvlD+0LU02Xat2fS0X908fEnt9s6aqJzNxfVkrWo=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1160
+		},
+		{
+			"name": "/src/core/init.js",
+			"hash": "zt3xKbCe7tZMRmSd3d+K243FT+sf/Y55hSG3SM/Sxn4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 3345
+		},
+		{
+			"name": "/src/core/isAttached.js",
+			"hash": "8W9qrqRSterxlzYebSDNIxAnuvz1AaRAUay3Ws/jcPU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 798
+		},
+		{
+			"name": "/src/core/nodeName.js",
+			"hash": "wr8FTTf4Xjrumc17c98zMwN+Foy2n9MjFR9FZ3LMPVI=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 176
+		},
+		{
+			"name": "/src/core/parseHTML.js",
+			"hash": "wodUQ/n+zMpSiZPrEfVSdjYmFPztugB/fZ3yyg7+aeo=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1604
+		},
+		{
+			"name": "/src/core/parseXML.js",
+			"hash": "zdX/6jJdPXN0uLW0bTBO8rpE0WPcsKSVf8W5Av2jPvs=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 739
+		},
+		{
+			"name": "/src/core/ready.js",
+			"hash": "d9XBF6G844KdjAIl+GbgTnSA496Ezg/uI80iPkEqVVM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2101
+		},
+		{
+			"name": "/src/core/ready-no-deferred.js",
+			"hash": "WTOZf+1K9dmdl2nfWA+olfmiSGuvktozHpy8IpboP8c=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2268
+		},
+		{
+			"name": "/src/core/readyException.js",
+			"hash": "LirlI4fo/drRWco6AIbAFGCkKr9DzSULnuMHXuFGASI=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 168
+		},
+		{
+			"name": "/src/core/stripAndCollapse.js",
+			"hash": "hhpC3nE2O3Z7+oAyD7VPZDntNrVASOiiewWtQxW/CnM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 362
+		},
+		{
+			"name": "/src/core/support.js",
+			"hash": "/LKKQwLjjtDPHLOhIIzldxHIU841KQFYR6llmeM/fpA=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 631
+		},
+		{
+			"name": "/src/core/toType.js",
+			"hash": "EZjmklhe/ZXR3Ud3Icu/W46ZhYZK1yf2H0g63caI2+c=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 379
+		},
+		{
+			"name": "/src/core/var/rhtml.js",
+			"hash": "jl7H79JFEGt6uUMb5jRIxplZaU1c8kvP7FQYK+lXUZg=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 64
+		},
+		{
+			"name": "/src/core/var/rsingleTag.js",
+			"hash": "khqMyBhhPHfIlvAExAS7hS1xKMWz19QwUK1Ce2wiLfU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 244
+		},
+		{
+			"name": "/src/css.js",
+			"hash": "Hz/rT97giCTXJgZHyh/xRms4X6KrFxKRrtaMDIHL6M0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 14536
+		},
+		{
+			"name": "/src/css/addGetHookIf.js",
+			"hash": "SAsfHAPbzd+mgSmJvk0pan+zmiTDjq6wb2RRruZOk88=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 530
+		},
+		{
+			"name": "/src/css/adjustCSS.js",
+			"hash": "1jOz14fz9mH8DdBlTvRFFvbpGume8Tw3l6cW2amu42I=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2002
+		},
+		{
+			"name": "/src/css/curCSS.js",
+			"hash": "mlj2zztwetf8cjaMYUnxWeptORNp0KIX4iN+s/oydTk=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 3305
+		},
+		{
+			"name": "/src/css/finalPropName.js",
+			"hash": "HhI7kKfWyYuqgk3eK2xB2rf2nfaE4QN9hXKEPL9eFtw=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 870
+		},
+		{
+			"name": "/src/css/hiddenVisibleSelectors.js",
+			"hash": "OK2VDpvtXiPtSfnaRDblna+WvlUGLyucjkRRvzVyjMI=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 317
+		},
+		{
+			"name": "/src/css/showHide.js",
+			"hash": "9r/4gVnvqiEZcEMLGjPOsK5k6Gsu1NaW16V3ExJNTww=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2304
+		},
+		{
+			"name": "/src/css/support.js",
+			"hash": "CVmBa01wFYt6upYjvvbeAyaCIfgHpMDKfeo4ghzyVak=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 4854
+		},
+		{
+			"name": "/src/css/var/cssExpand.js",
+			"hash": "pIru3vFVcHriTVkaJfRTIbpQad/DepyNFaBjiZ7FAz4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 88
+		},
+		{
+			"name": "/src/css/var/getStyles.js",
+			"hash": "dxoVIYyPiykzozLUau3R/Xbjugn+dm+wF+PSQUyquSo=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 409
+		},
+		{
+			"name": "/src/css/var/isHiddenWithinTree.js",
+			"hash": "+JafLo9iMfZyr/SWdAjGEjftUquTa2xS66ig/m18pUI=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1284
+		},
+		{
+			"name": "/src/css/var/rboxStyle.js",
+			"hash": "zGVzgK01nEM+WhD1wDzh8661wnRk4PSC+/rf9xNrXhg=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 123
+		},
+		{
+			"name": "/src/css/var/rcustomProp.js",
+			"hash": "/igD9qHEU3g1j2owrBdUm8SlwGLd637DbHP1ZHnOwqk=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 57
+		},
+		{
+			"name": "/src/css/var/rnumnonpx.js",
+			"hash": "LRluEam5e7bSDtWkIOjy2IwvPnHyDrB6UE5D0DAC9as=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 131
+		},
+		{
+			"name": "/src/css/var/swap.js",
+			"hash": "rnYr9PTTnladiC6GDyNB1IWx8lHf/zTCuv+ecEzH58A=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 501
+		},
+		{
+			"name": "/src/data.js",
+			"hash": "PwKBGLu5Z7J4goPlQgQTEHUOTGwEGGU57XSoJEopuUM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 4325
+		},
+		{
+			"name": "/src/data/Data.js",
+			"hash": "krbiq6tN69ZzZ8j6RsteQZKU6gTm7v4Mwmf2wxzPFNg=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 3956
+		},
+		{
+			"name": "/src/data/var/acceptData.js",
+			"hash": "35uwg+OJk5cSTc7P7t5DWnbHmfRRVw3fma2nnvsfo3Q=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 318
+		},
+		{
+			"name": "/src/data/var/dataPriv.js",
+			"hash": "GYc6ClSbTNsgg7nP5rfdebXdUJ9n/b46cHZgpEJBcIU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 84
+		},
+		{
+			"name": "/src/data/var/dataUser.js",
+			"hash": "GYc6ClSbTNsgg7nP5rfdebXdUJ9n/b46cHZgpEJBcIU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 84
+		},
+		{
+			"name": "/src/deferred.js",
+			"hash": "9HsWccVR4p8hRAoj71UBjNHeBfl/iao120nd6JPDc/4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 11376
+		},
+		{
+			"name": "/src/deferred/exceptionHook.js",
+			"hash": "e7LI7TRsHK4Voz/7AC1UCu0M6nk27hzZuzEVH/CN+GI=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 830
+		},
+		{
+			"name": "/src/deprecated.js",
+			"hash": "V6f931ECfvZJ9SrG9Sme9SHv60qmgYuaym7TVnbkw/w=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2406
+		},
+		{
+			"name": "/src/deprecated/ajax-event-alias.js",
+			"hash": "LGMmobvS65SYvJ3qxWY4+PHlGJU/o7B0tzulUOMT0iA=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 296
+		},
+		{
+			"name": "/src/deprecated/event.js",
+			"hash": "m2FGp5fYEKe2K+Z9WwLVsbYDBirRq+uxQWAQ7QQZS40=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1160
+		},
+		{
+			"name": "/src/dimensions.js",
+			"hash": "izggf3FRXK7Wk9fayGxsSJ8D/xhlTyA2uU6mPpjvIfI=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1756
+		},
+		{
+			"name": "/src/effects.js",
+			"hash": "SlGtUXE35f6SY0VtaZ3ErwmhjEj1qhTurIK+j0CRhXY=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 17417
+		},
+		{
+			"name": "/src/effects/animatedSelector.js",
+			"hash": "UNp+ly+E+UZTulYgpD9AefrP4tJnzxuBbGe7v4AX6Wg=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 244
+		},
+		{
+			"name": "/src/effects/Tween.js",
+			"hash": "/yUB6ZKuBNHl34pYQ0mpyRvmwyysWmeBWMyueyk4nRs=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 3291
+		},
+		{
+			"name": "/src/event.js",
+			"hash": "+fYSz9dsG6eV7DfdGt/8aFzGBKSX1UO01SzoXA5MzW4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 27927
+		},
+		{
+			"name": "/src/event/trigger.js",
+			"hash": "/zQyja/QAmBoGEv+btAYxklo9bPGbsiW7xVXoA1V9Gw=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 5438
+		},
+		{
+			"name": "/src/exports/amd.js",
+			"hash": "QlfltqSbRAmFDQxEzYJo4hRtmiZIEPIUwah/R0Y666c=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1024
+		},
+		{
+			"name": "/src/exports/global.js",
+			"hash": "6hRtq0mMde4NDBlO8j59EfBms7XJjHwQ1c0dHNqQLJM=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 628
+		},
+		{
+			"name": "/src/jquery.js",
+			"hash": "fc9O2J+6kIzhYnKmr4mZLqD7gcP9zUFwqsRoaxiTl1U=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 626
+		},
+		{
+			"name": "/src/manipulation.js",
+			"hash": "MEe+Yj8xwHkPqIvKRwsIodzW/QwSeUl1O/CzYqkXZCE=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 12686
+		},
+		{
+			"name": "/src/manipulation/_evalUrl.js",
+			"hash": "xtnY4zLoQ5RE8QlnSdmFKhXsqxmaZbII6ht92pzKzY4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 690
+		},
+		{
+			"name": "/src/manipulation/buildFragment.js",
+			"hash": "hDwdevty2+zN90uV/f83bNoVV9W5CSNBxmYu97mCAyo=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2490
+		},
+		{
+			"name": "/src/manipulation/getAll.js",
+			"hash": "NLujANIpF46XIzoSkVDCQ66Buu8h6lqKRfryQJty+Q0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 654
+		},
+		{
+			"name": "/src/manipulation/setGlobalEval.js",
+			"hash": "3L0phZ69PK1s3g+xxSf1D5X7nx+IiCnFEW3zT3ezDIw=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 381
+		},
+		{
+			"name": "/src/manipulation/support.js",
+			"hash": "7nBwCuaa02UgxUff5u4k3pgJv+/y/Mbll+Ip4p9UxKc=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1244
+		},
+		{
+			"name": "/src/manipulation/var/rscriptType.js",
+			"hash": "xzoVGObmf4ukpDZEvP9yMPEvBa7+PbQ5MskKlinMsVE=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 92
+		},
+		{
+			"name": "/src/manipulation/var/rtagName.js",
+			"hash": "//ZK/tgd6BvYzYNxezDkOQ4X6GnSq0h5CrT3Z3f9zhs=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 304
+		},
+		{
+			"name": "/src/manipulation/wrapMap.js",
+			"hash": "ORYFpanXUcIbxA5kmrukpuGNWaB6+5AnQYKLBNPleSI=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 823
+		},
+		{
+			"name": "/src/offset.js",
+			"hash": "0Bap2860VFLOIlJaX26jqZ9PjueyMeREUlYHTqi3iJQ=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 6828
+		},
+		{
+			"name": "/src/queue.js",
+			"hash": "lQp6mzg7TypmtdCCngVWqXUBJ6ka4lh4/t8hTpF6fmg=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 3091
+		},
+		{
+			"name": "/src/queue/delay.js",
+			"hash": "ODsm9rcI6iL5KdKdJ8mZbxh/OuTRSJp8i7TRtyQx2Cw=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 534
+		},
+		{
+			"name": "/src/selector.js",
+			"hash": "Dik7wBHOpppyYR60gRoAgslYD993Rhk3tLW/woW2wXg=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 60394
+		},
+		{
+			"name": "/src/selector/contains.js",
+			"hash": "rjV9s32N8wIpiLz8gJmxTpCetemCvSRlkAAhrQI6uKo=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 418
+		},
+		{
+			"name": "/src/selector/escapeSelector.js",
+			"hash": "bsWBpsSqTjLDvgmNTTIYyCeHj6c8jvgajt3a1ZVq1A4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 773
+		},
+		{
+			"name": "/src/selector-native.js",
+			"hash": "uZCHwulG3uHZCQ24zkC0B7+3pB/a7cvzufcOjgnL7iY=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 5167
+		},
+		{
+			"name": "/src/serialize.js",
+			"hash": "2vCowHgy+xA8RzkiiyoxPYBDZLUB/gU1uXkKmel/Iu4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 3236
+		},
+		{
+			"name": "/src/traversing.js",
+			"hash": "G5VNDDBEJRm4eD6rKDE1B2y+L2dbhLE2ckhm8rZ3ixA=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 4697
+		},
+		{
+			"name": "/src/traversing/findFilter.js",
+			"hash": "6JpaMMZHQjK5B1OveqKZgLVWPvbhxQh2D/2pVnmmsRo=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 2352
+		},
+		{
+			"name": "/src/traversing/var/dir.js",
+			"hash": "Rjovcv9nhs+cmbOtOeoMt3c6+e47ehttatQUdJH2jgU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 371
+		},
+		{
+			"name": "/src/traversing/var/rneedsContext.js",
+			"hash": "kMoDVjTLFo7G5Tk+NnDLP+9nrwiptZqHhe+cTZlivx8=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 128
+		},
+		{
+			"name": "/src/traversing/var/siblings.js",
+			"hash": "CPV8/Yh3Z5jQZ9Bjm73+hCLAVfihd/RaxGpkxfx502k=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 218
+		},
+		{
+			"name": "/src/var/arr.js",
+			"hash": "KqEQ5OYuLmuBJfEmhHxBnmpGpv1pR72PM0lNLMZ/CW0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 54
+		},
+		{
+			"name": "/src/var/class2type.js",
+			"hash": "MBPUIrJOxf7O2ci6pO1SDfVrDRjea/k2462G4VW2GTE=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 82
+		},
+		{
+			"name": "/src/var/document.js",
+			"hash": "+gND7PEyGjy4zMBPzDjNx5L80bv+rMbglBOyjehkLEc=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 67
+		},
+		{
+			"name": "/src/var/documentElement.js",
+			"hash": "UGnuEkSzjDDd72APy/FSv8HCuN4a6f/C3wXPIG0J6UQ=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 105
+		},
+		{
+			"name": "/src/var/flat.js",
+			"hash": "1nOV9o4uzd1Wwp2V0cKm2MaYNXf7zOmZjV1rUanE4zY=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 372
+		},
+		{
+			"name": "/src/var/fnToString.js",
+			"hash": "w2Smaz/FOStIVIVyE0Tmd5XPR1RS6P1FrdIYSK+yquo=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 92
+		},
+		{
+			"name": "/src/var/getProto.js",
+			"hash": "TkAAWmLMCc10fZJz/1iv0Q6oAYT+lzoGIjfex9NX6rU=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 73
+		},
+		{
+			"name": "/src/var/hasOwn.js",
+			"hash": "sQe5oZPwd2LkibqEj0FCDN4m6E+OCg8K0dCZyrQZsgk=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 110
+		},
+		{
+			"name": "/src/var/indexOf.js",
+			"hash": "QzhziawYimalbpg88AATiw4B+xiRGNLjRgKhv7FYKtE=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 82
+		},
+		{
+			"name": "/src/var/isFunction.js",
+			"hash": "QD2bS0kCT2OWpZsh+fvTOiuSgEuI28ncdAi6ia9KnGw=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 674
+		},
+		{
+			"name": "/src/var/isWindow.js",
+			"hash": "87bJYkMxAREhW0dXpBB4pgbRcjs3/b70wDmOCjQCBbo=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 126
+		},
+		{
+			"name": "/src/var/ObjectFunctionString.js",
+			"hash": "8ymI7EWwkjEMYhd3a6kSAO5G6KzCub9YqCT5pkxF1Ys=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 110
+		},
+		{
+			"name": "/src/var/pnum.js",
+			"hash": "Y403VoUQRLqYLZ1H953nd9UmAAOYNqril0kh0rVdR5U=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 100
+		},
+		{
+			"name": "/src/var/pop.js",
+			"hash": "7LEFh8UX87rO0E8gWPqTTgMJ6oKoTD6oxWduqEpZbpE=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 78
+		},
+		{
+			"name": "/src/var/push.js",
+			"hash": "ck7pyeuPlYAyci/q04Mo2sVNY1yGEIDGHu3LpGm/tEs=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 79
+		},
+		{
+			"name": "/src/var/rcheckableType.js",
+			"hash": "849PQpl513CvAi45KAyBwZvQYuApovHVrzG3SyKDRWk=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 79
+		},
+		{
+			"name": "/src/var/rcssNum.js",
+			"hash": "nV8R+j8wlF0LiI89UHWox6X7xk6cUiHsB1nu3rkJE0Y=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 136
+		},
+		{
+			"name": "/src/var/rnothtmlwhite.js",
+			"hash": "3H4lGanl/njZn/e17m1k0Tf6Zp6XESWJ1mRWm+zyWg4=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 202
+		},
+		{
+			"name": "/src/var/rtrimCSS.js",
+			"hash": "nc2bSe542NuoQThHtc1BhNLWlx3Q90lldvIkbMyttx8=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 174
+		},
+		{
+			"name": "/src/var/slice.js",
+			"hash": "RbB/TiVS4EzuMeF4djnrI+R+rh5L9OeQBL3M7+TJT9E=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 80
+		},
+		{
+			"name": "/src/var/sort.js",
+			"hash": "yWWDs/8WRe29Oef/nwpnA/FfhzdPkRxy5G+rlEpfLe0=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 79
+		},
+		{
+			"name": "/src/var/splice.js",
+			"hash": "it1g+Tid9uD+kzXMOqtrNPLr9f8J7XU+HMAdm0+KJwQ=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 81
+		},
+		{
+			"name": "/src/var/support.js",
+			"hash": "XMPzWuHe844wqbTSY/bOQ3IZ9b56nPMk8ibURLfrL2Y=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 117
+		},
+		{
+			"name": "/src/var/toString.js",
+			"hash": "Hh87skomwwu+CRIhgHuB57r89HwLkosBnbCADzaaLe8=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 104
+		},
+		{
+			"name": "/src/var/whitespace.js",
+			"hash": "voPiWP3dTMW51hHd5Mypv0kbNvX/2NXkBDAIIztcSus=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 125
+		},
+		{
+			"name": "/src/wrap.js",
+			"hash": "+VE7+oOJoDc8KAoIrsjCOvi4qOLRjeCs7WhDbWCq860=",
+			"time": "1985-10-26T08:15:00.000Z",
+			"size": 1477
+		}
+	]
+}
