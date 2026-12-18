@@ -3,18 +3,25 @@
   "defaultProvider": "cdnjs",
   "libraries": [
     {
-      "library": "jquery@3.6.3",
-      "destination": "wwwroot/lib/jquery/"
+      "library": "jquery@3.7.1",
+      "destination": "wwwroot/lib/jquery/",
+      "files": [
+        "jquery.js",
+        "jquery.min.js",
+        "jquery.min.map"
+      ]
     },
     {
-      "library": "twitter-bootstrap@3.4.1",
+      "library": "bootstrap@5.3.9",
       "files": [
         "css/bootstrap.css",
         "css/bootstrap.css.map",
         "css/bootstrap.min.css",
         "css/bootstrap.min.css.map",
-        "js/bootstrap.js",
-        "js/bootstrap.min.js"
+        "js/bootstrap.bundle.js",
+        "js/bootstrap.bundle.js.map",
+        "js/bootstrap.bundle.min.js",
+        "js/bootstrap.bundle.min.js.map"
       ],
       "destination": "wwwroot/lib/bootstrap/dist/"
     },
@@ -23,7 +30,7 @@
       "destination": "wwwroot/lib/jquery-validation-unobtrusive/"
     },
     {
-      "library": "jquery-validate@1.19.5",
+      "library": "jquery-validate@1.20.1",
       "destination": "wwwroot/lib/jquery-validate/",
       "files": [
         "jquery.validate.min.js",
@@ -33,14 +40,6 @@
     {
       "library": "toastr.js@2.1.4",
       "destination": "wwwroot/lib/toastr/"
-    },
-    {
-      "library": "aspnet-signalr@1.0.27",
-      "files": [
-        "signalr.js",
-        "signalr.min.js"
-      ],
-      "destination": "wwwroot/lib/@aspnet/signalr/dist/browser/"
     }
   ]
 }
