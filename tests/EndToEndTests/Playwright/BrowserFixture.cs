@@ -119,6 +119,7 @@ public sealed class BrowserFixture : IAsyncLifetime
         // Use the in-memory database so the site doesn't need SQL Server
         // (these tests start Web directly, not through the Aspire AppHost).
         startInfo.Environment["UseOnlyInMemoryDatabase"] = "true";
+        startInfo.Environment["ASPNETCORE_ENVIRONMENT"] = "Development";
 
         _webProcess = Process.Start(startInfo) ?? throw new InvalidOperationException("Failed to start Web app process.");
 
