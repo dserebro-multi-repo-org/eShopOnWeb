@@ -141,7 +141,7 @@ public class IndexTest(TestApplication factory)
         var basketPage = await AddItemToBasketAsync(_client);
         var itemId = GetId(basketPage);
 
-        Assert.Contains($@"<label for=""basket-quantity-{itemId}"" class=""sr-only"">Quantity for {MugProductNameHtml}</label>", basketPage);
+        Assert.Contains($@"<label for=""basket-quantity-{itemId}"" class=""visually-hidden"">Quantity for {MugProductNameHtml}</label>", basketPage);
         var input = GetQuantityInput(basketPage, itemId);
         Assert.DoesNotContain("aria-invalid", input);
         Assert.DoesNotContain("aria-describedby", input);
@@ -284,7 +284,7 @@ public class IndexTest(TestApplication factory)
 
     /// <summary>The product name in the label of the basket's <paramref name="line"/>-th quantity input.</summary>
     private static string GetProductNameHtml(string basketPage, int line) =>
-        Regex.Matches(basketPage, @"class=""sr-only"">Quantity for (.*?)</label>")[line].Groups[1].Value;
+        Regex.Matches(basketPage, @"class=""visually-hidden"">Quantity for (.*?)</label>")[line].Groups[1].Value;
 
     private static List<string> GetLineIds(string basketPage) =>
         Regex.Matches(basketPage, @"name=""Items\[\d+\]\.Id"" value=""(\d+)""").Select(m => m.Groups[1].Value).ToList();

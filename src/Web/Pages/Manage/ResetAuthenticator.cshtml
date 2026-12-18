@@ -8,7 +8,7 @@
 <h4>@ViewData["Title"]</h4>
 <div class="alert alert-warning" role="alert">
     <p>
-        <span class="glyphicon glyphicon-warning-sign" aria-hidden="true"></span>
+        <partial name="_WarningIcon" />
         <strong>If you reset your authenticator key your authenticator app will not work until you reconfigure it.</strong>
     </p>
     <p>
@@ -17,7 +17,7 @@
     </p>
 </div>
 <div>
-    <form method="post" class="form-group">
+    <form method="post" class="mb-3">
         <button class="btn btn-danger" type="submit">Reset authenticator key</button>
     </form>
 </div>

@@ -153,7 +153,7 @@ a, .btn-link {
     overflow: hidden !important;
 }
 
-.toast {
+.admin-toast {
     display: none;
     padding: 1.5rem;
     color: #fff;
@@ -165,26 +165,26 @@ a, .btn-link {
     left: 50%;
 }
 
-.toast-icon {
+.admin-toast-icon {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 01rem;
+    padding: 0 1rem;
     font-size: 2.5rem;
 }
 
-.toast-body {
+.admin-toast-body {
     display: flex;
     flex-direction: column;
     flex: 1;
     padding-left: 1rem;
 }
 
-.toast-body p {
+.admin-toast-body p {
     margin-bottom: 0;
 }
 
-.toast-visible {
+.admin-toast-visible {
     display: flex;
     flex-direction: row;
     animation: fadein 1.5s;

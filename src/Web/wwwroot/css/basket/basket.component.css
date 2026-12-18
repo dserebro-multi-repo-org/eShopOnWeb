@@ -30,6 +30,9 @@
   .esh-basket-input {
     line-height: 1rem;
     width: 100%; }
+  .esh-basket-input[aria-invalid="true"] {
+    border-color: #dc3545;
+    outline-color: #dc3545; }
   .esh-basket-checkout {
     background-color: #83D01B;
     border: 0;

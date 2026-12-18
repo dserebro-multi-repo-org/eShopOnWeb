@@ -5,30 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@ViewData["Title"] - Microsoft.eShopOnWeb</title>
     <environment names="Development,Docker">
-        <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.css" />
-        <link rel="stylesheet" href="~/css/app.css" />
-        <link rel="stylesheet" href="~/css/app.component.css" />
-        <link rel="stylesheet" href="~/css/shared/components/header/header.css" />
-        <link rel="stylesheet" href="~/css/shared/components/identity/identity.css" />
-        <link rel="stylesheet" href="~/css/shared/components/pager/pager.css" />
-        <link rel="stylesheet" href="~/css/basket/basket.component.css" />
-        <link rel="stylesheet" href="~/css/basket/basket-status/basket-status.component.css" />
-        <link rel="stylesheet" href="~/css/catalog/catalog.component.css" />
-        <link rel="stylesheet" href="~/css/orders/orders.component.css" />
+        <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.css" asp-append-version="true" />
     </environment>
     <environment names="Staging,Production">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.0.0-alpha.5/css/bootstrap.min.css"
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
               asp-fallback-href="~/lib/bootstrap/dist/css/bootstrap.min.css"
-              asp-fallback-test-class="sr-only" asp-fallback-test-property="position" asp-fallback-test-value="absolute" />
-        <link rel="stylesheet" href="~/css/site.min.css" asp-append-version="true" />
+              asp-fallback-test-class="visually-hidden" asp-fallback-test-property="position" asp-fallback-test-value="absolute"
+              crossorigin="anonymous"
+              integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" />
     </environment>
+    <link rel="stylesheet" href="~/css/app.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/app.component.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/shared/components/header/header.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/shared/components/identity/identity.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/shared/components/pager/pager.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/basket/basket.component.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/basket/basket-status/basket-status.component.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/catalog/catalog.component.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/orders/orders.component.css" asp-append-version="true" />
 </head>
 <body>
     <div class="esh-app-wrapper">
         <header class="esh-app-header">
             <div class="container">
                 <article class="row">
-                    <section class="col-lg-7 col-md-6 col-xs-12">
+                    <section class="col-lg-7 col-md-6 col-12">
                         <a asp-area="" asp-page="/Index">
                             <img src="~/images/brand.png" alt="eShop On Web" />
                         </a>
@@ -43,28 +44,31 @@
                 <article class="row">
                     <section class="col-sm-6"></section>
                     <section class="col-sm-6">
-                        <div class="esh-app-footer-text hidden-xs"> e-ShopOnWeb. All rights reserved </div>
+                        <div class="esh-app-footer-text d-none d-sm-block"> e-ShopOnWeb. All rights reserved </div>
                     </section>
                 </article>
             </div>
         </footer>
     </div>
     <environment names="Development,Docker">
-        <script src="~/lib/jquery/jquery.js"></script>
-        <script src="~/lib/bootstrap/dist/js/bootstrap.js"></script>
-        <script src="~/js/site.js" asp-append-version="true"></script>
+        <script src="~/lib/jquery/dist/jquery.js"></script>
+        <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.js"></script>
     </environment>
     <environment names="Staging,Production">
-        <script src="https://ajax.aspnetcdn.com/ajax/jquery/jquery-2.2.0.min.js"
+        <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"
                 asp-fallback-src="~/lib/jquery/dist/jquery.min.js"
-                asp-fallback-test="window.jQuery">
+                asp-fallback-test="window.jQuery"
+                crossorigin="anonymous"
+                integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs">
         </script>
-        <script src="https://ajax.aspnetcdn.com/ajax/bootstrap/3.3.6/bootstrap.min.js"
-                asp-fallback-src="~/lib/bootstrap/dist/js/bootstrap.min.js"
-                asp-fallback-test="window.jQuery && window.jQuery.fn && window.jQuery.fn.modal">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+                asp-fallback-src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+                asp-fallback-test="window.bootstrap && window.bootstrap.Modal"
+                crossorigin="anonymous"
+                integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu">
         </script>
-        <script src="~/js/site.min.js" asp-append-version="true"></script>
     </environment>
+    <script src="~/js/site.js" asp-append-version="true"></script>
     @RenderSection("scripts", required: false)
 </body>
 </html>

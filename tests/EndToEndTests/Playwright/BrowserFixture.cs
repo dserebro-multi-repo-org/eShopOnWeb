@@ -104,13 +104,14 @@ public sealed class BrowserFixture : IAsyncLifetime
 
     private async Task<string> StartWebAppAsync(string solutionRoot)
     {
-        const string baseUrl = "https://localhost:5001";
+        // Each fixture instance (one per test class) needs its own port.
+        string baseUrl = $"http://localhost:{GetFreePort()}";
         string webProject = Path.Combine(solutionRoot, "src", "Web", "Web.csproj");
 
         var startInfo = new ProcessStartInfo
         {
             FileName = "dotnet",
-            Arguments = $"run --no-build --project \"{webProject}\"",
+            Arguments = $"run --no-build --no-launch-profile --project \"{webProject}\" --urls {baseUrl}",
             WorkingDirectory = solutionRoot,
             UseShellExecute = false,
             RedirectStandardOutput = true,
@@ -119,6 +120,7 @@ public sealed class BrowserFixture : IAsyncLifetime
         // Use the in-memory database so the site doesn't need SQL Server
         // (these tests start Web directly, not through the Aspire AppHost).
         startInfo.Environment["UseOnlyInMemoryDatabase"] = "true";
+        startInfo.Environment["ASPNETCORE_ENVIRONMENT"] = "Development";
 
         _webProcess = Process.Start(startInfo) ?? throw new InvalidOperationException("Failed to start Web app process.");
 
@@ -161,6 +163,15 @@ public sealed class BrowserFixture : IAsyncLifetime
         }
 
         throw new TimeoutException($"Web app did not start within {timeout.TotalSeconds} seconds.");
+    }
+
+    private static int GetFreePort()
+    {
+        var listener = new System.Net.Sockets.TcpListener(System.Net.IPAddress.Loopback, 0);
+        listener.Start();
+        int port = ((System.Net.IPEndPoint)listener.LocalEndpoint).Port;
+        listener.Stop();
+        return port;
     }
 
     private static string SanitizePathSegment(string value)
