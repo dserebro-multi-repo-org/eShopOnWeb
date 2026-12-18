@@ -13,9 +13,7 @@
                 <DataAnnotationsValidator />
                 <div class="modal-header">
                     <h5 class="modal-title" id="exampleModalLabel">Create</h5>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" @onclick="Close">
-                        <span aria-hidden="true">&times;</span>
-                    </button>
+                    <button type="button" class="btn-close" aria-label="Close" @onclick="Close"></button>
                 </div>
                 <div class="modal-body">
                     @if (_item == null)
@@ -27,8 +25,8 @@
                         <div class="container">
                             <div class="row">                               
                                 <div class="col-md-12">
-                                    <div class="form-group">
-                                        <label class="control-label col-md-6">Name</label>
+                                    <div class="mb-3">
+                                        <label class="form-label col-md-6">Name</label>
                                         <div class="col-md-12">
                                             <InputText class="form-control" @bind-Value="_item.Name" />
                                             <ValidationMessage For="(() => _item.Name)" />
@@ -40,7 +38,7 @@
                     }
                 </div>
                 <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-dismiss="modal" @onclick="Close">Cancel</button>
+                    <button type="button" class="btn btn-secondary" @onclick="Close">Cancel</button>
                     <button type="submit" class="btn btn-primary">
                         Create
                     </button>

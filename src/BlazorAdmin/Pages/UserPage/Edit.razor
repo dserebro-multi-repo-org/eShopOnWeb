@@ -21,58 +21,60 @@
                 <EditForm Model="_item" OnValidSubmit="@SaveClick">
                     <div class="modal-header">
                         <h5 class="modal-title" id="exampleModalLabel">Edit @_item.UserName</h5>
-                        <button type="button" class="close" data-dismiss="modal" aria-label="Close" @onclick="Close">
-                            <span aria-hidden="true">&times;</span>
-                        </button>
+                        <button type="button" class="btn-close" aria-label="Close" @onclick="Close"></button>
                     </div>
                     <div class="modal-body">
                         <div class="container">
                             <div class="row">
                                 <div class="col-md-12">
                                     <!-- User Information -->
-                                    <div class="form-group row">
-                                        <label for="UserName" class="control-label col-md-6">Username</label>
+                                    <div class="mb-3 row">
+                                        <label for="UserName" class="form-label col-md-6">Username</label>
                                         <div class="col-md-6">
                                             <InputText id="UserName" class="form-control" @bind-Value="_item.UserName" />
                                             <ValidationMessage For="@(() => _item.UserName)" class="text-danger" />
                                         </div>
                                     </div>
 
-                                    <div class="form-group row">
-                                        <label for="Email" class="control-label col-md-6">Email</label>
+                                    <div class="mb-3 row">
+                                        <label for="Email" class="form-label col-md-6">Email</label>
                                         <div class="col-md-6">
                                             <InputText id="Email" class="form-control" @bind-Value="_item.Email" />
                                             <ValidationMessage For="@(() => _item.Email)" class="text-danger" />
                                         </div>
                                     </div>
 
-                                    <div class="form-group row">
-                                        <label for="PhoneNumber" class="control-label col-md-6">Phone Number</label>
+                                    <div class="mb-3 row">
+                                        <label for="PhoneNumber" class="form-label col-md-6">Phone Number</label>
                                         <div class="col-md-6">
                                             <InputText id="PhoneNumber" class="form-control" @bind-Value="_item.PhoneNumber" />
                                             <ValidationMessage For="@(() => _item.PhoneNumber)" class="text-danger" />
                                         </div>
                                     </div>
 
-                                    <div class="form-group row form-check">
+                                    <div class="mb-3 row">
                                         <div class="col-md-6">
+                                            <div class="form-check">
                                             @* Read-only: set by the email confirmation flow, and reset when the email changes. *@
                                             <InputCheckbox id="EmailConfirmed" class="form-check-input" @bind-Value="_item.EmailConfirmed" disabled aria-describedby="EmailConfirmedHelp" />
                                             <label for="EmailConfirmed" class="form-check-label">Email Confirmed</label>
-                                            <small id="EmailConfirmedHelp" class="form-text text-muted">Set when the user confirms their email.</small>
+                                            <small id="EmailConfirmedHelp" class="form-text">Set when the user confirms their email.</small>
+                                            </div>
                                         </div>
                                     </div>
 
-                                    <div class="form-group row form-check">
+                                    <div class="mb-3 row">
                                         <div class="col-md-6">
+                                            <div class="form-check">
                                             @* Read-only: users turn two-factor authentication on or off themselves. *@
                                             <InputCheckbox id="TwoFactorEnabled" class="form-check-input" @bind-Value="_item.TwoFactorEnabled" disabled aria-describedby="TwoFactorEnabledHelp" />
                                             <label for="TwoFactorEnabled" class="form-check-label">Two-Factor Authentication Enabled</label>
-                                            <small id="TwoFactorEnabledHelp" class="form-text text-muted">Managed by the user.</small>
+                                            <small id="TwoFactorEnabledHelp" class="form-text">Managed by the user.</small>
+                                            </div>
                                         </div>
                                     </div>
-                                    <div class="form-group row">
-                                        <label for="LockoutEnd" class="control-label col-md-6">Lockout Until</label>
+                                    <div class="mb-3 row">
+                                        <label for="LockoutEnd" class="form-label col-md-6">Lockout Until</label>
                                         <div class="col-md-6">
                                             <InputDate id="LockoutEnd" class="form-control" @bind-Value="_item.LockoutEnd" />
                                             <ValidationMessage For="@(() => _item.LockoutEnd)" class="text-danger" />
@@ -90,10 +92,12 @@
                         {
                             @foreach (var role in _roles)
                             {
-                                <div class="form-group row form-check">
+                                <div class="mb-3 row">
                                     <div class="col-md-6">
+                                        <div class="form-check">
                                         <input type="checkbox" id="@role" class="form-check-input" checked="@_selectedRoles[role.Name]" @onchange="(e) => UpdateRoleSelectedState(role.Name, (bool)((ChangeEventArgs)e).Value)" />
                                         <label class="form-check-label" for="@role">@role</label>
+                                        </div>
                                     </div>
                                 </div>
                             }
@@ -101,7 +105,7 @@
 
                     </div>
                     <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-dismiss="modal" @onclick="Close">Cancel</button>
+                        <button type="button" class="btn btn-secondary" @onclick="Close">Cancel</button>
                         <button type="submit" class="btn btn-primary">
                             Save
                         </button>
