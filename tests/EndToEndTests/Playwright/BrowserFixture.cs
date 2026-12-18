@@ -104,7 +104,8 @@ public sealed class BrowserFixture : IAsyncLifetime
 
     private async Task<string> StartWebAppAsync(string solutionRoot)
     {
-        const string baseUrl = "http://localhost:5001";
+        // Each fixture instance (one per test class) needs its own port.
+        string baseUrl = $"http://localhost:{GetFreePort()}";
         string webProject = Path.Combine(solutionRoot, "src", "Web", "Web.csproj");
 
         var startInfo = new ProcessStartInfo
@@ -162,6 +163,15 @@ public sealed class BrowserFixture : IAsyncLifetime
         }
 
         throw new TimeoutException($"Web app did not start within {timeout.TotalSeconds} seconds.");
+    }
+
+    private static int GetFreePort()
+    {
+        var listener = new System.Net.Sockets.TcpListener(System.Net.IPAddress.Loopback, 0);
+        listener.Start();
+        int port = ((System.Net.IPEndPoint)listener.LocalEndpoint).Port;
+        listener.Stop();
+        return port;
     }
 
     private static string SanitizePathSegment(string value)
