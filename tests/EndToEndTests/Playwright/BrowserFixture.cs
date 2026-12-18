@@ -104,13 +104,13 @@ public sealed class BrowserFixture : IAsyncLifetime
 
     private async Task<string> StartWebAppAsync(string solutionRoot)
     {
-        const string baseUrl = "https://localhost:5001";
+        const string baseUrl = "http://localhost:5001";
         string webProject = Path.Combine(solutionRoot, "src", "Web", "Web.csproj");
 
         var startInfo = new ProcessStartInfo
         {
             FileName = "dotnet",
-            Arguments = $"run --no-build --project \"{webProject}\"",
+            Arguments = $"run --no-build --no-launch-profile --project \"{webProject}\" --urls {baseUrl}",
             WorkingDirectory = solutionRoot,
             UseShellExecute = false,
             RedirectStandardOutput = true,
