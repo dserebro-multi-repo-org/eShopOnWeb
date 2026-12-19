@@ -18,7 +18,7 @@ public sealed class ShopFlowTests(BrowserFixture browserFixture) : IClassFixture
 
         await Expect(page).ToHaveTitleAsync("Basket - Microsoft.eShopOnWeb");
         await Expect(page.Locator("input.esh-basket-input")).ToHaveCountAsync(1);
-        await Expect(page.Locator(".esh-basket-items")).ToContainTextAsync("$");
+        await Expect(page.Locator(".esh-basket-items").First).ToContainTextAsync("$");
         await browserFixture.RecordAsync(page, "see", "basket");
     }
 
