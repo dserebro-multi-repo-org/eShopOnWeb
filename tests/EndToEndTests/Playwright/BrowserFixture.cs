@@ -1,5 +1,6 @@
-﻿using System.Diagnostics;
+using System.Diagnostics;
 using System.Net.Http;
+using System.Text.Json;
 using Microsoft.Playwright;
 using Xunit;
 
@@ -33,13 +34,66 @@ public sealed class BrowserFixture : IAsyncLifetime
         ArtifactsRootPath = Path.Combine(_solutionRoot, "TestResults", "PlaywrightArtifacts");
         Directory.CreateDirectory(ArtifactsRootPath);
 
-        BaseUrl = await StartWebAppAsync(_solutionRoot);
+        // Under Verdict the app is already running: use it instead of starting a copy.
+        string? verdictUrl = Environment.GetEnvironmentVariable("VERDICT_APP_URL");
+        BaseUrl = string.IsNullOrWhiteSpace(verdictUrl)
+            ? await StartWebAppAsync(_solutionRoot)
+            : verdictUrl.TrimEnd('/');
 
         _playwright = await Microsoft.Playwright.Playwright.CreateAsync();
         Browser = await _playwright.Chromium.LaunchAsync(new BrowserTypeLaunchOptions
         {
             Headless = true
         });
+    }
+
+    private static string? EvidenceFolder()
+    {
+        string? root = Environment.GetEnvironmentVariable("VERDICT_ARTIFACTS");
+        string? test = TestContext.Current.Test?.TestDisplayName;
+        if (string.IsNullOrEmpty(root) || string.IsNullOrEmpty(test))
+        {
+            return null;
+        }
+
+        string folder = Path.Combine(root, System.Text.RegularExpressions.Regex.Replace(test, "[^A-Za-z0-9_.@-]", "_"));
+        Directory.CreateDirectory(folder);
+        return folder;
+    }
+
+    /// <summary>Opens a context; under Verdict (VERDICT_EVIDENCE) it also records video of the test.</summary>
+    public Task<IBrowserContext> NewContextAsync()
+    {
+        var options = new BrowserNewContextOptions { IgnoreHTTPSErrors = true };
+        string? folder = Environment.GetEnvironmentVariable("VERDICT_EVIDENCE") is null ? null : EvidenceFolder();
+        if (folder is not null)
+        {
+            options.RecordVideoDir = folder;
+        }
+
+        return Browser.NewContextAsync(options);
+    }
+
+    /// <summary>Appends a ui observation with a screenshot to the test's Verdict evidence; no-op outside Verdict.</summary>
+    public async Task RecordAsync(IPage page, string action, string step)
+    {
+        string? folder = EvidenceFolder();
+        if (folder is null)
+        {
+            return;
+        }
+
+        string file = $"{step.Replace(' ', '_')}.png";
+        await page.ScreenshotAsync(new PageScreenshotOptions { Path = Path.Combine(folder, file) });
+        string line = JsonSerializer.Serialize(new
+        {
+            v = 1,
+            kind = "ui",
+            data = new { action, url = page.Url },
+            step,
+            files = new[] { file }
+        });
+        await File.AppendAllTextAsync(Path.Combine(folder, "evidence.jsonl"), line + "\n");
     }
 
     public async Task<(IBrowserContext Context, string OutputDirectory)> CreateDebugContextAsync(string testName)

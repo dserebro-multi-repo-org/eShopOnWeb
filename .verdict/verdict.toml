@@ -24,7 +24,7 @@ name = "e2e"
 kind = "ui"
 adapter = "dotnet"
 cwd = "."
-cmd = "dotnet test --project tests/EndToEndTests/EndToEndTests.csproj"
+cmd = "PLAYWRIGHT_BROWSERS_PATH=\"${PLAYWRIGHT_BROWSERS_PATH:-$(eval echo ~$(id -un))/Library/Caches/ms-playwright}\" DOTNET_CLI_TELEMETRY_OPTOUT=1 TESTINGPLATFORM_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 PATH=/opt/homebrew/bin:$PATH dotnet test --project tests/EndToEndTests/EndToEndTests.csproj"
 service = ["app"]
 timeout = "20m"
 
