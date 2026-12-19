@@ -1,6 +1,4 @@
-﻿@import url('open-iconic/font/css/open-iconic-bootstrap.min.css');
-
-html, body {
+﻿html, body {
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
 
@@ -57,11 +55,11 @@ a, .btn-link {
         font-size: 1.1rem;
     }
 
-    .sidebar .oi {
-        width: 2rem;
-        font-size: 1.1rem;
-        vertical-align: text-top;
-        top: -2px;
+    .sidebar .nav-icon {
+        width: 1.1rem;
+        height: 1.1rem;
+        margin-right: 0.9rem;
+        flex-shrink: 0;
     }
 
     .sidebar .nav-item {
@@ -153,7 +151,7 @@ a, .btn-link {
     overflow: hidden !important;
 }
 
-.toast {
+.esh-toast {
     display: none;
     padding: 1.5rem;
     color: #fff;
@@ -165,26 +163,26 @@ a, .btn-link {
     left: 50%;
 }
 
-.toast-icon {
+.esh-toast-icon {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 01rem;
+    padding: 0 1rem;
     font-size: 2.5rem;
 }
 
-.toast-body {
+.esh-toast-body {
     display: flex;
     flex-direction: column;
     flex: 1;
     padding-left: 1rem;
 }
 
-.toast-body p {
+.esh-toast-body p {
     margin-bottom: 0;
 }
 
-.toast-visible {
+.esh-toast-visible {
     display: flex;
     flex-direction: row;
     animation: fadein 1.5s;
