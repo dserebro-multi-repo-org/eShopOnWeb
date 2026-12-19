@@ -1,0 +1,34 @@
+version = 1
+
+[env]
+file = ".verdict/.env"
+required = []
+
+# Morph's workspace file gives no port for the services; the lifecycle scripts fix them.
+[[service]]
+name = "app"
+ports = "5106"
+ready = { http = "http://localhost:5106/", timeout = "300s" }
+
+[[service]]
+name = "app-origin"
+ports = "5107"
+ready = { http = "http://localhost:5107/", timeout = "300s" }
+
+# tests/EndToEndTests: browser tests drive the app Verdict started ($VERDICT_APP_URL); the fixture
+# starts its own copy only outside Verdict.
+# tests/FunctionalTests, tests/PublicApiIntegrationTests: left out, they host the app in-process
+# (WebApplicationFactory), so they cannot be compared with the original app.
+[[suite]]
+name = "e2e"
+kind = "ui"
+adapter = "dotnet"
+cwd = "."
+cmd = "dotnet test --project tests/EndToEndTests/EndToEndTests.csproj"
+service = ["app"]
+timeout = "20m"
+
+[run]
+stall_timeout = "5m"
+heartbeat = "60s"
+keep_runs = 10
