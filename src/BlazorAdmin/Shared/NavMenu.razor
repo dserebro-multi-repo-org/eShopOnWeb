@@ -1,5 +1,5 @@
 ﻿@inherits BlazorAdmin.Helpers.BlazorComponent
-<div class="top-row pl-4 navbar navbar-dark">
+<div class="top-row ps-4 navbar" data-bs-theme="dark">
     <a class="navbar-brand" href="">eShopOnWeb Admin</a>
     <button class="navbar-toggler" @onclick="ToggleNavMenu">
         <span class="navbar-toggler-icon"></span>
@@ -10,33 +10,33 @@
     <ul class="nav flex-column">
         <li class="nav-item px-3">
             <NavLink class="nav-link" href="admin" Match="NavLinkMatch.All">
-                <span class="oi oi-home" aria-hidden="true"></span> Home
+                <svg class="nav-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 1 0 8h2v7h4v-4h4v4h4V8h2z"/></svg> Home
             </NavLink>
         </li>
         <AuthorizeView>
             <Authorized>
                 <li class="nav-item px-3">
                     <NavLink class="nav-link" href="manage/my-account" Match="NavLinkMatch.All">
-                        <span class="oi oi-person" aria-hidden="true"></span>                         @context.User.Identity.Name
+                        <svg class="nav-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="8" cy="4.5" r="3.5"/><path d="M1 15c0-3.9 3.1-6 7-6s7 2.1 7 6z"/></svg>                         @context.User.Identity.Name
 
                     </NavLink>
                 </li>
                 <AuthorizeView Context="IdentityManagement" Roles=@BlazorShared.Authorization.Constants.Roles.ADMINISTRATORS>
                     <li class="nav-item px-3">
                         <NavLink class="nav-link" href="roles">
-                            <span class="oi oi-person" aria-hidden="true"></span> Roles
+                            <svg class="nav-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="8" cy="4.5" r="3.5"/><path d="M1 15c0-3.9 3.1-6 7-6s7 2.1 7 6z"/></svg> Roles
                         </NavLink>
                     </li>
                     <li class="nav-item px-3">
                         <NavLink class="nav-link" href="users">
-                            <span class="oi oi-person" aria-hidden="true"></span> Users
+                            <svg class="nav-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="8" cy="4.5" r="3.5"/><path d="M1 15c0-3.9 3.1-6 7-6s7 2.1 7 6z"/></svg> Users
                         </NavLink>
                     </li>
                 </AuthorizeView>
 
                 <li class="nav-item px-3">
                         <NavLink class="nav-link" href="logout">
-                            <span class="oi oi-account-logout" aria-hidden="true"></span> Logout
+                            <svg class="nav-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2 1h6v2H4v10h4v2H2z"/><path d="M9 4l4 4-4 4V9H5V7h4z"/></svg> Logout
                         </NavLink>
                 </li>
             </Authorized>

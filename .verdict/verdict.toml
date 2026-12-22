@@ -1,0 +1,13 @@
+version = 1
+
+# Storefront browser tests that drive the app verdict boots (VERDICT_APP_URL) instead of starting their own.
+[[suite]]
+name = "frontend"
+kind = "ui"
+adapter = "dotnet"
+cwd = "."
+cmd = "bash .verdict/run-frontend.sh"
+setup = "bash -c 'activate-env dotnet && dotnet build tests/EndToEndTests/EndToEndTests.csproj'"
+service = ["app"]
+env = { VERDICT_APP_URL = "${app.url}", PLAYWRIGHT_BROWSERS_PATH = "/Users/dserebro/Library/Caches/ms-playwright" }
+timeout = "20m"
