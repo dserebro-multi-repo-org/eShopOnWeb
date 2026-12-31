@@ -2,11 +2,11 @@
 
 @namespace BlazorAdmin.Shared
 
-<div class="toast @(IsVisible ? "toast-visible" : null) @BackgroundCssClass">
-    <div class="toast-icon">
+<div class="esh-toast @(IsVisible ? "esh-toast-visible" : null) @BackgroundCssClass">
+    <div class="esh-toast-icon">
         <i class="fa fa-@IconCssClass" aria-hidden="true"></i>
     </div>
-    <div class="toast-body">
+    <div class="esh-toast-body">
         <h5>@Heading</h5>
         <p>@Message</p>
     </div>

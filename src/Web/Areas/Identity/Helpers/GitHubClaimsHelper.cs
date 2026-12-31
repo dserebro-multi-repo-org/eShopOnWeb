@@ -1,9 +1,9 @@
 ﻿using System.Net.Http.Headers;
 using System.Security.Claims;
+using System.Text.Json;
 using Ardalis.GuardClauses;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.OAuth;
-using Newtonsoft.Json.Linq;
 
 namespace Microsoft.eShopWeb.Web.Areas.Identity.Helpers;
 
@@ -29,15 +29,15 @@ public class GitHubClaimsHelper
             var response = await context.Backchannel.SendAsync(request, context.HttpContext.RequestAborted);
             response.EnsureSuccessStatusCode();
 
-            var user = JObject.Parse(await response.Content.ReadAsStringAsync());
-            AddClaims(context, user);
+            using var user = JsonDocument.Parse(await response.Content.ReadAsStringAsync());
+            AddClaims(context, user.RootElement);
         }
     }
 
-    private static void AddClaims(OAuthCreatingTicketContext context, JObject user)
+    private static void AddClaims(OAuthCreatingTicketContext context, JsonElement user)
     {
         Guard.Against.Null(context.Identity);
-        var identifier = user.Value<string>("id");
+        var identifier = GetString(user, "id");
         if (!string.IsNullOrEmpty(identifier))
         {
             context.Identity.AddClaim(new Claim(
@@ -45,7 +45,7 @@ public class GitHubClaimsHelper
                 ClaimValueTypes.String, context.Options.ClaimsIssuer));
         }
 
-        var userName = user.Value<string>("login");
+        var userName = GetString(user, "login");
         if (!string.IsNullOrEmpty(userName))
         {
             context.Identity.AddClaim(new Claim(
@@ -53,7 +53,7 @@ public class GitHubClaimsHelper
                 ClaimValueTypes.String, context.Options.ClaimsIssuer));
         }
 
-        var name = user.Value<string>("name");
+        var name = GetString(user, "name");
         if (!string.IsNullOrEmpty(name))
         {
             context.Identity.AddClaim(new Claim(
@@ -61,12 +61,27 @@ public class GitHubClaimsHelper
                 ClaimValueTypes.String, context.Options.ClaimsIssuer));
         }
 
-        var link = user.Value<string>("url");
+        var link = GetString(user, "url");
         if (!string.IsNullOrEmpty(link))
         {
             context.Identity.AddClaim(new Claim(
                 "urn:github:url", link,
                 ClaimValueTypes.String, context.Options.ClaimsIssuer));
         }
+    }
+
+    private static string? GetString(JsonElement user, string propertyName)
+    {
+        if (!user.TryGetProperty(propertyName, out var value))
+        {
+            return null;
+        }
+
+        return value.ValueKind switch
+        {
+            JsonValueKind.String => value.GetString(),
+            JsonValueKind.Number => value.GetRawText(),
+            _ => null,
+        };
     }
 }
