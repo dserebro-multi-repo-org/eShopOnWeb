@@ -21,9 +21,7 @@
             {
                 <div class="modal-header">
                     <h5 class="modal-title" id="exampleModalLabel">Delete @_item.Role.Name</h5>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" @onclick="Close">
-                        <span aria-hidden="true">&times;</span>
-                    </button>
+                    <button type="button" class="btn-close" aria-label="Close" @onclick="Close"></button>
                 </div>
                 <div class="modal-body">
                     <div class="container">
@@ -35,7 +33,7 @@
                     </div>
                 </div>
                 <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-dismiss="modal" @onclick="Close">Cancel</button>
+                    <button type="button" class="btn btn-secondary" @onclick="Close">Cancel</button>
                     <button class="btn btn-danger" @onclick="() => DeleteClick(_item.Role.Id)">
                         Delete
                     </button>
