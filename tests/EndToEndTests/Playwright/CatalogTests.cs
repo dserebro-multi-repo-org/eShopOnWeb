@@ -1,4 +1,4 @@
-﻿using Microsoft.eShopWeb.EndToEndTests.Playwright.Pages;
+using Microsoft.eShopWeb.EndToEndTests.Playwright.Pages;
 using Microsoft.Playwright;
 using Xunit;
 using static Microsoft.Playwright.Assertions;
@@ -10,10 +10,7 @@ public sealed class CatalogTests(BrowserFixture browserFixture) : IClassFixture<
     [Fact]
     public async Task HomePage_ShowsCatalog()
     {
-        await using IBrowserContext context = await browserFixture.Browser.NewContextAsync(new BrowserNewContextOptions
-        {
-            IgnoreHTTPSErrors = true
-        });
+        await using IBrowserContext context = await browserFixture.NewContextAsync();
         IPage page = await context.NewPageAsync();
 
         var catalogPage = new CatalogPage(page);
@@ -22,5 +19,6 @@ public sealed class CatalogTests(BrowserFixture browserFixture) : IClassFixture<
 
         await catalogPage.AssertPageTitleAsync();
         await Expect(catalogPage.AddToBasketButton).ToBeVisibleAsync();
+        await browserFixture.RecordAsync(page, "see", "catalog");
     }
 }
